@@ -873,7 +873,10 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
     if mode == "practices":
         ref_v = versions[0]
         rv = results[ref_v]
-        dup_pmdco = duplicates_of(ref_v)
+        # duplicates only among the ontology's own terms: terms of bundled third-party ontologies (e.g. NFDIcore) that
+        # share a label with a PMDco term are not the ontology's doing
+        own_ns = own_namespaces(meta["ontology_iri"], own_entities, own)
+        dup_pmdco = [d_ for d_ in duplicates_of(ref_v) if any(d_["iri"].startswith(n_) for n_ in own_ns)]
         design = []
         self_minted = set(meta["own_pmd_namespace_terms"])
 
@@ -895,7 +898,6 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
         issue("contradiction", "high", f"Contradicts PMDco {ref_v}", len(contra), contra)
         # own statements about PMDco terms, sorted out (see DESIGN_WHY): external links, local equivalences (fine),
         # and the rest, which either already follows from PMDco (restated) or changes the meaning of the terms
-        own_ns = own_namespaces(meta["ontology_iri"], own_entities, own)
 
         def external(x):
             return (isinstance(x, URIRef) and not str(x).startswith(BUILTIN) and x not in ref.terms and not is_pmd(x)
