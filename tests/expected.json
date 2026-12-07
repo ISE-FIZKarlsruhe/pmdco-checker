@@ -1,0 +1,359 @@
+{
+ "_comment": "Expected results per test file. versions: allowed compatibility results per PMDco version (fits, deprecated, does not fit, no pmdco). contradictions: reference ontologies that must (must_include) or must not (none) show a contradiction. compared_with / not_compared: reference ontologies that must (not) be merged with the upload (on a PMDco version both are built on or fit). practices: design-issue keys the best-practices check must report ([] = none). practices_absent: design-issue keys that must not appear.",
+ "01-compatible.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits"
+   ],
+   "3.1.0": [
+    "fits"
+   ],
+   "3.1.1": [
+    "fits"
+   ],
+   "3.1.2": [
+    "fits"
+   ]
+  },
+  "uses_pmdco": true,
+  "contradictions": "none",
+  "practices": []
+ },
+ "02-deprecated.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits"
+   ],
+   "3.1.0": [
+    "deprecated"
+   ],
+   "3.1.1": [
+    "deprecated"
+   ],
+   "3.1.2": [
+    "deprecated"
+   ]
+  },
+  "uses_pmdco": true,
+  "contradictions": "none",
+  "practices": [
+   "deprecated"
+  ]
+ },
+ "03-missing-term.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits"
+   ],
+   "3.1.0": [
+    "fits"
+   ],
+   "3.1.1": [
+    "fits"
+   ],
+   "3.1.2": [
+    "fits"
+   ]
+  },
+  "uses_pmdco": true,
+  "contradictions": "none",
+  "practices": [
+   "missing"
+  ]
+ },
+ "04-newer-term.ttl": {
+  "versions": {
+   "3.0.0": [
+    "does not fit"
+   ],
+   "3.1.0": [
+    "fits"
+   ],
+   "3.1.1": [
+    "fits"
+   ],
+   "3.1.2": [
+    "fits"
+   ]
+  },
+  "uses_pmdco": true,
+  "contradictions": "none",
+  "practices": []
+ },
+ "05-type-conflict.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits"
+   ],
+   "3.1.0": [
+    "fits"
+   ],
+   "3.1.1": [
+    "fits"
+   ],
+   "3.1.2": [
+    "fits"
+   ]
+  },
+  "uses_pmdco": true,
+  "contradictions": "none",
+  "practices": [
+   "type"
+  ]
+ },
+ "06-force-as-realizable.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits"
+   ],
+   "3.1.0": [
+    "does not fit"
+   ],
+   "3.1.1": [
+    "does not fit"
+   ],
+   "3.1.2": [
+    "fits"
+   ]
+  },
+  "uses_pmdco": true
+ },
+ "07-unsatisfiable.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits",
+    "does not fit"
+   ],
+   "3.1.0": [
+    "fits",
+    "does not fit"
+   ],
+   "3.1.1": [
+    "fits",
+    "does not fit"
+   ],
+   "3.1.2": [
+    "fits",
+    "does not fit"
+   ]
+  },
+  "uses_pmdco": true,
+  "practices": [
+   "contradiction"
+  ],
+  "practices_absent": [
+   "own_unsat",
+   "own_inconsistent"
+  ]
+ },
+ "08-changes-core.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits",
+    "does not fit"
+   ],
+   "3.1.0": [
+    "fits",
+    "does not fit"
+   ],
+   "3.1.1": [
+    "fits",
+    "does not fit"
+   ],
+   "3.1.2": [
+    "fits",
+    "does not fit"
+   ]
+  },
+  "uses_pmdco": true,
+  "own_axioms_on_pmdco_min": 1,
+  "practices": [
+   "own_axioms",
+   "core"
+  ]
+ },
+ "09-no-pmdco.ttl": {
+  "versions": {
+   "3.0.0": [
+    "no pmdco"
+   ],
+   "3.1.0": [
+    "no pmdco"
+   ],
+   "3.1.1": [
+    "no pmdco"
+   ],
+   "3.1.2": [
+    "no pmdco"
+   ]
+  },
+  "uses_pmdco": false,
+  "contradictions": "none"
+ },
+ "10-duplicates.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits"
+   ],
+   "3.1.0": [
+    "fits"
+   ],
+   "3.1.1": [
+    "fits"
+   ],
+   "3.1.2": [
+    "fits"
+   ]
+  },
+  "uses_pmdco": true,
+  "contradictions": "none",
+  "overlaps_must_include": [
+   "tto"
+  ],
+  "compared_with": [
+   "tto",
+   "cryo",
+   "mech"
+  ],
+  "not_compared": [],
+  "practices": [
+   "duplicates"
+  ]
+ },
+ "11-contradicts-tto.ttl": {
+  "versions": {
+   "3.0.0": [
+    "no pmdco"
+   ],
+   "3.1.0": [
+    "no pmdco"
+   ],
+   "3.1.1": [
+    "no pmdco"
+   ],
+   "3.1.2": [
+    "no pmdco"
+   ]
+  },
+  "contradictions_must_include": [
+   "tto"
+  ],
+  "compared_with": [
+   "tto",
+   "mech"
+  ],
+  "not_compared": []
+ },
+ "12-compatible-functional-syntax.ofn": {
+  "versions": {
+   "3.0.0": [
+    "fits"
+   ],
+   "3.1.0": [
+    "fits"
+   ],
+   "3.1.1": [
+    "fits"
+   ],
+   "3.1.2": [
+    "fits"
+   ]
+  },
+  "uses_pmdco": true,
+  "read_as_contains": "ROBOT"
+ },
+ "13-invalid.owl": {
+  "error": true
+ },
+ "14-built-on-312.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits"
+   ],
+   "3.1.0": [
+    "fits"
+   ],
+   "3.1.1": [
+    "fits"
+   ],
+   "3.1.2": [
+    "fits"
+   ]
+  },
+  "uses_pmdco": true,
+  "contradictions": "none",
+  "compared_with": [
+   "micro",
+   "cryo",
+   "vto",
+   "automatce",
+   "log",
+   "tto",
+   "cto",
+   "hto"
+  ],
+  "not_compared": [],
+  "practices": []
+ },
+ "15-inconsistent-alone.ttl": {
+  "versions": {
+   "3.0.0": [
+    "does not fit"
+   ],
+   "3.1.0": [
+    "does not fit"
+   ],
+   "3.1.1": [
+    "does not fit"
+   ],
+   "3.1.2": [
+    "does not fit"
+   ]
+  },
+  "uses_pmdco": true,
+  "practices": [
+   "own_inconsistent"
+  ],
+  "practices_absent": [
+   "contradiction"
+  ]
+ },
+ "16-unsatisfiable-alone.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits"
+   ],
+   "3.1.0": [
+    "fits"
+   ],
+   "3.1.1": [
+    "fits"
+   ],
+   "3.1.2": [
+    "fits"
+   ]
+  },
+  "uses_pmdco": true,
+  "practices": [
+   "own_unsat"
+  ],
+  "practices_absent": [
+   "contradiction"
+  ]
+ },
+ "17-restates-pmdco.ttl": {
+  "practices": [
+   "redundant",
+   "own_axioms"
+  ]
+ },
+ "18-gaps.ttl": {
+  "practices": [
+   "external",
+   "own_axioms",
+   "ann_override",
+   "ann_added",
+   "other_version"
+  ]
+ }
+}

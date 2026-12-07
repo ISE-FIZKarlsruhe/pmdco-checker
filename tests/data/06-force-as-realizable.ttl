@@ -1,0 +1,15 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix tto: <https://w3id.org/pmd/tto/> .
+
+<https://example.org/pmdco-test/06-force-as-realizable> a owl:Ontology ;
+  rdfs:label "Test 06 force realised in a process"@en ;
+  rdfs:comment "A force that is realised in a process. PMDco 3.1.0/3.1.1 model force as a quality, 3.0.0 and 3.1.2 as a realizable entity. Expected: contradiction with 3.1.0 and 3.1.1 only."@en .
+
+:IndentationForce a owl:Class ; rdfs:label "indentation force"@en ;
+  rdfs:subClassOf pmd:PMD_0020200 ,
+    [ a owl:Restriction ; owl:onProperty obo:BFO_0000054 ; owl:someValuesFrom obo:BFO_0000015 ] .

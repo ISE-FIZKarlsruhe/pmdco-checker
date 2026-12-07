@@ -1,0 +1,14 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix tto: <https://w3id.org/pmd/tto/> .
+
+<https://example.org/pmdco-test/04-newer-term> a owl:Ontology ;
+  rdfs:label "Test 04 term introduced in 3.1.0"@en ;
+  rdfs:comment "Uses intensive property (PMD_0020318), new in 3.1.0. Expected: missing in 3.0.0, compatible from 3.1.0."@en .
+
+:HardnessPerMass a owl:Class ; rdfs:label "specific hardness"@en ;
+  rdfs:subClassOf pmd:PMD_0020318 .

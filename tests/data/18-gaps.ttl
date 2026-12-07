@@ -1,0 +1,29 @@
+@prefix ext: <https://external.example.com/onto/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://example.org/pmdco-test/18-gaps> a owl:Ontology ;
+    rdfs:label "Test 18 gaps"@en ;
+    rdfs:comment "Built on PMDco 3.1.2. external: input specification ≡ ext:Thing1, ext:Thing2 ≡ output assignment; local: :LocalC ≡ dielectric disposition; general axiom: input specification and output assignment ⊑ dielectric disposition; annotations on input specification: own English label, German label; individual OBSOLETE bravais lattice triclinic primitive a ext:Thing3; from 3.0.0 only: OBSOLETE ASTM grainsize ⊑ grain size. Expected (good practices): external, own_axioms, ann_override, ann_added, other_version."@en ;
+    owl:imports pmd:3.1.2 .
+
+<https://example.org/pmdco-test/LocalC> a owl:Class ;
+    rdfs:label "local c"@en ;
+    owl:equivalentClass pmd:PMD_0000112 .
+
+ext:Thing2 owl:equivalentClass pmd:PMD_0000067 .
+
+pmd:PMD_0000503 rdfs:subClassOf pmd:PMD_0020243 .
+
+pmd:PMD_0020006 a ext:Thing3 .
+
+pmd:PMD_0000014 rdfs:label "Testbegriff"@de,
+        "input specification (own wording)"@en ;
+    owl:equivalentClass ext:Thing1 .
+
+[] a owl:Class ;
+    rdfs:subClassOf pmd:PMD_0000112 ;
+    owl:intersectionOf ( pmd:PMD_0000014 pmd:PMD_0000067 ) .
+

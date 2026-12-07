@@ -1,0 +1,12 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+
+<https://example.org/pmdco-test/14-built-on-312> a owl:Ontology ;
+  owl:imports <https://w3id.org/pmd/co/3.1.2> ;
+  rdfs:label "Test 14 built on PMDco 3.1.2"@en ;
+  rdfs:comment "Declares PMDco 3.1.2 (owl:imports). No reference ontology is built on 3.1.2, so it is merged only with those that fit 3.1.2 (behave on it as on their own version): Microstructure, Crystallography, Vickers, Automotive Circular Economy, Logistics. Expected: compatible with all versions; no contradictions."@en .
+
+:HardnessSpecimenMaterial a owl:Class ; rdfs:label "hardness specimen material"@en ;
+  rdfs:subClassOf pmd:PMD_0000000 .

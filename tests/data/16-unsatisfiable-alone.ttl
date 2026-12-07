@@ -1,0 +1,12 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+
+<https://example.org/pmdco-test/16-unsatisfiable-alone> a owl:Ontology ;
+  rdfs:label "Test 16 unsatisfiable class on its own"@en ;
+  rdfs:comment "A class below two disjoint own classes: unsatisfiable without PMDco. Expected: best practices reports it as an issue of the ontology alone (not as a contradiction with PMDco); compatibility: fits every version (the problem occurs everywhere)."@en .
+
+:Specimen a owl:Class ; rdfs:label "specimen"@en ; rdfs:subClassOf pmd:PMD_0000000 ; owl:disjointWith :Sample .
+:Sample a owl:Class ; rdfs:label "sample"@en ; rdfs:subClassOf pmd:PMD_0000000 .
+:SpecimenSample a owl:Class ; rdfs:label "specimen sample"@en ; rdfs:subClassOf :Specimen , :Sample .

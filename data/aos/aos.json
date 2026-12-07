@@ -1,0 +1,231 @@
+{
+ "automatce": {
+  "label": "Automotive Circular Economy Ontology",
+  "source": "https://raw.githubusercontent.com/materialdigital/automatce/refs/heads/main/automatce-full.owl",
+  "bundled_pmdco": "3.0.0",
+  "retrieved": "2026-10-19",
+  "own_axioms_on_pmdco": 2,
+  "pmdco_version": "3.0.0",
+  "pmdco_version_basis": "derived",
+  "pmdco_version_by": "Axiom fingerprint of the bundled PMDco copy",
+  "pmdco_results": {
+   "3.0.0": "fits",
+   "3.1.0": "deprecated",
+   "3.1.1": "deprecated",
+   "3.1.2": "deprecated"
+  },
+  "pmdco_compatible": [],
+  "pmdco_fits": [
+   "3.0.0",
+   "3.1.0",
+   "3.1.1",
+   "3.1.2"
+  ]
+ },
+ "cryo": {
+  "label": "Crystallography Subdomain Ontology",
+  "source": "https://raw.githubusercontent.com/materialdigital/crystallography-subdomain-ontology/refs/heads/main/cryo-full.owl",
+  "bundled_pmdco": "undetermined",
+  "retrieved": "2026-10-19",
+  "own_axioms_on_pmdco": 1,
+  "pmdco_version": null,
+  "pmdco_version_basis": "range",
+  "pmdco_version_by": null,
+  "pmdco_results": {
+   "3.0.0": "fits",
+   "3.1.0": "fits",
+   "3.1.1": "fits",
+   "3.1.2": "fits"
+  },
+  "pmdco_compatible": [
+   "3.0.0",
+   "3.1.0",
+   "3.1.1",
+   "3.1.2"
+  ],
+  "pmdco_fits": [
+   "3.0.0",
+   "3.1.0",
+   "3.1.1",
+   "3.1.2"
+  ]
+ },
+ "cto": {
+  "label": "Creep Test Ontology",
+  "source": "https://raw.githubusercontent.com/materialdigital/creep-testing-ontology/refs/heads/main/cto-full.ttl",
+  "bundled_pmdco": "3.0.0",
+  "retrieved": "2026-10-19",
+  "own_axioms_on_pmdco": 1,
+  "pmdco_version": "3.0.0",
+  "pmdco_version_basis": "declared",
+  "pmdco_version_by": "Header of the PMDco import module",
+  "pmdco_results": {
+   "3.0.0": "fits",
+   "3.1.0": "does not fit",
+   "3.1.1": "does not fit",
+   "3.1.2": "does not fit"
+  },
+  "pmdco_compatible": [
+   "3.0.0"
+  ],
+  "pmdco_fits": [
+   "3.0.0"
+  ]
+ },
+ "digitrubber": {
+  "label": "DigitRubber Ontology",
+  "source": "https://github.com/TIBHannover/DIGIT-RUBBER/blob/main/digitrubber-full.owl",
+  "bundled_pmdco": "3.0.0",
+  "retrieved": "2026-11-18",
+  "own_axioms_on_pmdco": 11,
+  "pmdco_version": "3.0.0-dev",
+  "pmdco_version_basis": "declared",
+  "pmdco_version_by": "PMDco import in the edit file",
+  "pmdco_results": {
+   "3.0.0": "fits",
+   "3.1.0": "does not fit",
+   "3.1.1": "does not fit",
+   "3.1.2": "does not fit"
+  },
+  "pmdco_compatible": [],
+  "pmdco_fits": [
+   "3.0.0"
+  ]
+ },
+ "hto": {
+  "label": "Heat Treatment Application Ontology",
+  "source": "https://raw.githubusercontent.com/materialdigital/heat-treatment-application-ontology/refs/heads/main/hto-full.owl",
+  "bundled_pmdco": "3.0.0",
+  "retrieved": "2026-10-19",
+  "own_axioms_on_pmdco": 10,
+  "pmdco_version": "3.0.0",
+  "pmdco_version_basis": "declared",
+  "pmdco_version_by": "ODK configuration (mirror_from of the PMDco import)",
+  "pmdco_results": {
+   "3.0.0": "fits",
+   "3.1.0": "does not fit",
+   "3.1.1": "does not fit",
+   "3.1.2": "does not fit"
+  },
+  "pmdco_compatible": [],
+  "pmdco_fits": [
+   "3.0.0"
+  ]
+ },
+ "log": {
+  "label": "Logistics Application Ontology",
+  "source": "https://github.com/materialdigital/logistics-application-ontology/releases/download/v1.0.2/log-full.ttl",
+  "bundled_pmdco": "3.0.0",
+  "retrieved": "2026-10-19",
+  "own_axioms_on_pmdco": 3,
+  "pmdco_version": "3.0.0",
+  "pmdco_version_basis": "declared",
+  "pmdco_version_by": "ODK configuration (mirror_from of the PMDco import)",
+  "pmdco_results": {
+   "3.0.0": "fits",
+   "3.1.0": "fits",
+   "3.1.1": "fits",
+   "3.1.2": "fits"
+  },
+  "pmdco_compatible": [],
+  "pmdco_fits": [
+   "3.0.0",
+   "3.1.0",
+   "3.1.1",
+   "3.1.2"
+  ]
+ },
+ "mech": {
+  "label": "Mechanical Testing Ontology",
+  "source": "https://raw.githubusercontent.com/materialdigital/Mechanical-Testing-Ontology/refs/heads/main/mech-full.owl",
+  "bundled_pmdco": "3.1.0 / 3.1.1",
+  "retrieved": "2026-10-19",
+  "own_axioms_on_pmdco": 81,
+  "pmdco_version": "3.1.0 / 3.1.1",
+  "pmdco_version_basis": "derived",
+  "pmdco_version_by": "Label and definition fingerprint",
+  "pmdco_results": {
+   "3.0.0": "does not fit",
+   "3.1.0": "deprecated",
+   "3.1.1": "deprecated",
+   "3.1.2": "does not fit"
+  },
+  "pmdco_compatible": [],
+  "pmdco_fits": [
+   "3.1.0",
+   "3.1.1"
+  ]
+ },
+ "micro": {
+  "label": "Microstructure Ontology",
+  "source": "https://raw.githubusercontent.com/materialdigital/microstructure-ontology/refs/heads/main/microstructure-full.owl",
+  "bundled_pmdco": "3.0.0",
+  "retrieved": "2026-10-19",
+  "own_axioms_on_pmdco": 2,
+  "pmdco_version": "3.0.0",
+  "pmdco_version_basis": "declared",
+  "pmdco_version_by": "Header of the PMDco import module",
+  "pmdco_results": {
+   "3.0.0": "fits",
+   "3.1.0": "deprecated",
+   "3.1.1": "deprecated",
+   "3.1.2": "deprecated"
+  },
+  "pmdco_compatible": [
+   "3.0.0",
+   "3.1.0",
+   "3.1.1",
+   "3.1.2"
+  ],
+  "pmdco_fits": [
+   "3.0.0",
+   "3.1.0",
+   "3.1.1",
+   "3.1.2"
+  ]
+ },
+ "tto": {
+  "label": "Tensile Test Ontology",
+  "source": "https://raw.githubusercontent.com/materialdigital/tensile-test-ontology/refs/heads/main/tto-full.owl",
+  "bundled_pmdco": "3.0.0",
+  "retrieved": "2026-10-19",
+  "own_axioms_on_pmdco": 8,
+  "pmdco_version": "3.0.0",
+  "pmdco_version_basis": "declared",
+  "pmdco_version_by": "ODK configuration (mirror_from of the PMDco import)",
+  "pmdco_results": {
+   "3.0.0": "fits",
+   "3.1.0": "does not fit",
+   "3.1.1": "does not fit",
+   "3.1.2": "does not fit"
+  },
+  "pmdco_compatible": [],
+  "pmdco_fits": [
+   "3.0.0"
+  ]
+ },
+ "vto": {
+  "label": "Vickers Test Ontology",
+  "source": "https://raw.githubusercontent.com/materialdigital/vickers-testing-ontology/refs/heads/main/vto-full.owl",
+  "bundled_pmdco": "3.0.0-rc1",
+  "retrieved": "2026-10-19",
+  "own_axioms_on_pmdco": 0,
+  "pmdco_version": "3.0.0-rc1",
+  "pmdco_version_basis": "declared",
+  "pmdco_version_by": "Header of the PMDco import module",
+  "pmdco_results": {
+   "3.0.0": "fits",
+   "3.1.0": "does not fit",
+   "3.1.1": "does not fit",
+   "3.1.2": "deprecated"
+  },
+  "pmdco_compatible": [
+   "3.0.0",
+   "3.1.2"
+  ],
+  "pmdco_fits": [
+   "3.0.0",
+   "3.1.2"
+  ]
+ }
+}

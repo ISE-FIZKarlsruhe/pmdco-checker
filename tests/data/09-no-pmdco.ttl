@@ -1,0 +1,14 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix tto: <https://w3id.org/pmd/tto/> .
+
+<https://example.org/pmdco-test/09-no-pmdco> a owl:Ontology ;
+  rdfs:label "Test 09 not based on PMDco"@en ;
+  rdfs:comment "Uses only BFO, no PMDco term. Expected: no PMDco 3.x terms used, no contradictions."@en .
+
+:Sample a owl:Class ; rdfs:label "sample object"@en ;
+  rdfs:subClassOf obo:BFO_0000040 .

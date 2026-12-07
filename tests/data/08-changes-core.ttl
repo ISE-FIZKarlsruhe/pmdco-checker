@@ -1,0 +1,15 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix tto: <https://w3id.org/pmd/tto/> .
+
+<https://example.org/pmdco-test/08-changes-core> a owl:Ontology ;
+  rdfs:label "Test 08 changes PMDco"@en ;
+  rdfs:comment "States that tensile testing is a manufacturing process. Expected: changes PMDco in all versions."@en .
+
+pmd:PMD_0000974 rdfs:subClassOf pmd:PMD_0000833 .
+:SpecialTensileTest a owl:Class ; rdfs:label "special tensile test"@en ;
+  rdfs:subClassOf pmd:PMD_0000974 .

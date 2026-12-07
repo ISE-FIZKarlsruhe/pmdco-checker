@@ -1,0 +1,12 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+
+<https://example.org/pmdco-test/15-inconsistent-alone> a owl:Ontology ;
+  rdfs:label "Test 15 inconsistent on its own"@en ;
+  rdfs:comment "An individual of two disjoint own classes: inconsistent without PMDco. Expected: best practices reports 'inconsistent on its own' and skips the merge; compatibility: does not fit any version."@en .
+
+:Specimen a owl:Class ; rdfs:label "specimen"@en ; rdfs:subClassOf pmd:PMD_0000000 ; owl:disjointWith :Sample .
+:Sample a owl:Class ; rdfs:label "sample"@en ; rdfs:subClassOf pmd:PMD_0000000 .
+:s1 a owl:NamedIndividual , :Specimen , :Sample ; rdfs:label "s1"@en .

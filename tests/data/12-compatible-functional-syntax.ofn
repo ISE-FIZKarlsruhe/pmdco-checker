@@ -1,0 +1,37 @@
+Prefix(:=<https://example.org/pmdco-test/12-compatible-functional-syntax#>)
+Prefix(obo:=<http://purl.obolibrary.org/obo/>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(pmd:=<https://w3id.org/pmd/co/>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(tto:=<https://w3id.org/pmd/tto/>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<https://example.org/pmdco-test/12-compatible-functional-syntax>
+Annotation(rdfs:comment "Uses PMDco terms that exist and are not deprecated in 3.0.0-3.1.2. Expected: compatible with all versions."@en)
+Annotation(rdfs:label "Test 12 OWL Functional Syntax"@en)
+
+Declaration(Class(<https://example.org/pmdco-test/AutomatedTensileTest>))
+Declaration(Class(<https://example.org/pmdco-test/TensileSpecimenMaterial>))
+Declaration(Class(pmd:PMD_0000000))
+Declaration(Class(pmd:PMD_0000974))
+
+
+############################
+#   Classes
+############################
+
+# Class: <https://example.org/pmdco-test/AutomatedTensileTest> (automated tensile test)
+
+AnnotationAssertion(rdfs:label <https://example.org/pmdco-test/AutomatedTensileTest> "automated tensile test"@en)
+SubClassOf(<https://example.org/pmdco-test/AutomatedTensileTest> pmd:PMD_0000974)
+
+# Class: <https://example.org/pmdco-test/TensileSpecimenMaterial> (tensile specimen material)
+
+AnnotationAssertion(rdfs:label <https://example.org/pmdco-test/TensileSpecimenMaterial> "tensile specimen material"@en)
+SubClassOf(<https://example.org/pmdco-test/TensileSpecimenMaterial> pmd:PMD_0000000)
+
+
+)

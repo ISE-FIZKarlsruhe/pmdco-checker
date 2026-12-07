@@ -1,0 +1,31 @@
+{
+ "_comment": "Expected answers of the PMDco version detection (tab 'Detect PMDco version').",
+ "tto.owl": {
+  "answer": "3.0.0",
+  "basis": "declared",
+  "declared_by_contains": "ODK configuration",
+  "conflicts": 0
+ },
+ "hto.owl": {
+  "answer": "3.0.0",
+  "basis": "declared",
+  "declared_by_contains": "ODK configuration",
+  "conflicts": 0
+ },
+ "vto.owl": {
+  "answer": "3.0.0-rc1",
+  "basis": "derived",
+  "conflicts": 0
+ },
+ "vto.owl+repo": {
+  "file": "vto.owl",
+  "repo": "https://github.com/materialdigital/vickers-testing-ontology",
+  "answer": "3.0.0-rc1",
+  "basis": "declared",
+  "conflicts": 0
+ },
+ "../04-newer-term.ttl": {
+  "answer": "3.1.0 to 3.1.2",
+  "basis": "range"
+ }
+}

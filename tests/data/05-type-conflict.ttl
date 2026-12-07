@@ -1,0 +1,14 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix tto: <https://w3id.org/pmd/tto/> .
+
+<https://example.org/pmdco-test/05-type-conflict> a owl:Ontology ;
+  rdfs:label "Test 05 type conflict"@en ;
+  rdfs:comment "Uses the datatype property has value (PMD_0000006) as a superclass. Expected: type conflict in all versions."@en .
+
+:MeasuredValue a owl:Class ; rdfs:label "measured value thing"@en ;
+  rdfs:subClassOf pmd:PMD_0000006 .

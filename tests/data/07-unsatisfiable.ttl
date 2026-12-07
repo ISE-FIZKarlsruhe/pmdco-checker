@@ -1,0 +1,14 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix tto: <https://w3id.org/pmd/tto/> .
+
+<https://example.org/pmdco-test/07-unsatisfiable> a owl:Ontology ;
+  rdfs:label "Test 07 unsatisfiable class"@en ;
+  rdfs:comment "A class that is both a material and a process (disjoint in BFO). Expected: contradiction with all versions."@en .
+
+:MaterialProcess a owl:Class ; rdfs:label "material process"@en ;
+  rdfs:subClassOf pmd:PMD_0000000 , obo:BFO_0000015 .

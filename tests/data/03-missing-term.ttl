@@ -1,0 +1,14 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix tto: <https://w3id.org/pmd/tto/> .
+
+<https://example.org/pmdco-test/03-missing-term> a owl:Ontology ;
+  rdfs:label "Test 03 missing term"@en ;
+  rdfs:comment "Uses PMD_0040129, which is in no PMDco release. Expected: missing terms in all versions."@en .
+
+:SupplyGoal a owl:Class ; rdfs:label "supply goal"@en ;
+  rdfs:subClassOf pmd:PMD_0040129 .

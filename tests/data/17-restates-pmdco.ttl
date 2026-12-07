@@ -1,0 +1,17 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://example.org/pmdco-test/17-restates-pmdco> a owl:Ontology ;
+    rdfs:label "Test 17 restates PMDco"@en ;
+    rdfs:comment "Own axioms on PMDco terms: three already follow from PMDco 3.0.0 (chain: melting furnace ⊑ device (via heat treatment device); inherited restriction on clay-based ceramic from engineered material), one does not (change: tensile testing process ⊑ manufacturing process). Expected (good practices): 'redundant' and 'own_axioms'."@en ;
+    owl:imports pmd:3.0.0 .
+
+pmd:PMD_0000056 rdfs:subClassOf pmd:PMD_0000602 .
+
+pmd:PMD_0000974 rdfs:subClassOf pmd:PMD_0000833 .
+
+pmd:PMD_0050042 rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <http://purl.obolibrary.org/obo/OBI_0000312> ;
+            owl:someValuesFrom pmd:PMD_0000833 ] .
+
