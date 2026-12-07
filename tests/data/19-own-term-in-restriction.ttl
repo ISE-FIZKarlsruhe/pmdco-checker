@@ -1,0 +1,13 @@
+@prefix : <https://example.org/pmdco-test/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+
+<https://example.org/pmdco-test/19-own-term-in-restriction> a owl:Ontology ;
+  owl:imports <https://w3id.org/pmd/co/3.0.0> ;
+  rdfs:label "Test 19 own term in a restriction"@en ;
+  rdfs:comment "An own axiom on a PMDco term whose restriction refers to an own class (the pattern that made the entailment test fail for TTO). Expected: the check completes; good practices reports 'own_axioms'."@en .
+
+:TensileSpecimen a owl:Class ; rdfs:label "tensile specimen (test 19)"@en ; rdfs:subClassOf pmd:PMD_0000000 .
+pmd:PMD_0000974 rdfs:subClassOf [ a owl:Restriction ; owl:onProperty obo:OBI_0000293 ; owl:someValuesFrom :TensileSpecimen ] .

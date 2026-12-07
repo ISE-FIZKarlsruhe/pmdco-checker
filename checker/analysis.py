@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import re
 import time
+import traceback
 from collections import defaultdict
 from pathlib import Path
 
@@ -561,11 +562,23 @@ def entailed_by_pmdco(ref, own: Graph, axioms: list, v: str, workdir: Path) -> s
             if any(same(a, s_) and same(b, o) for a, b in inverses):
                 entailed.add(i)
     if probes:
+        # declare the ontology's own terms used in the test expressions (class, property, …), so the reasoner can read
+        # them; declarations add no logical statements, the test still asks what follows from PMDco alone
+        used = {x for t in tests for x in t if isinstance(x, URIRef) and not str(x).startswith((*BUILTIN, TEST_NS))}
+        for x in used:
+            for kind in own.objects(x, RDF.type):
+                if kind in ENTITY:
+                    tests.add((x, RDF.type, kind))
         nt = workdir / "entailment-tests.nt"
         tests.serialize(nt, format="nt", encoding="utf-8")
-        T = classify([d["nt"], nt], f"entailment tests on PMDco {v}",
-                     known_unsat=set(R.get("unsat", [])) | {str(x) for x in tests.subjects(RDF.type, OWL.Class)
-                                                            if str(x).startswith(TEST_NS)})
+        try:
+            T = classify([d["nt"], nt], f"entailment tests on PMDco {v}",
+                         known_unsat=set(R.get("unsat", [])) | {str(x) for x in tests.subjects(RDF.type, OWL.Class)
+                                                                if str(x).startswith(TEST_NS)})
+        except RuntimeError:
+            # the extra test is not essential: without it every such axiom counts as changing the meaning
+            traceback.print_exc()
+            return entailed
         if T["consistent"]:
             HT, unsat = Hierarchy(T), set(T.get("unsat", []))
             for i, (kind, a, b) in probes.items():

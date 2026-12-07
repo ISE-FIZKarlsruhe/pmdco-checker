@@ -355,5 +355,10 @@
    "ann_added",
    "other_version"
   ]
+ },
+ "19-own-term-in-restriction.ttl": {
+  "practices": [
+   "own_axioms"
+  ]
  }
 }
