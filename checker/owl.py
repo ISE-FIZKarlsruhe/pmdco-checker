@@ -191,8 +191,10 @@ def strip_bundled(g: Graph, pmdco_terms: set, known: set, other: set | None = No
     statements about these terms and are reasoned with. Declarations are kept.
 
     known: keys that count as bundled: those of every PMDco version, or, if the version the ontology is built on is
-      known, only those of that version. other: the keys of the other versions in that case; statements found there are
-      kept and listed under "other_version" instead of being removed.
+      known, only those of that version. other: the keys of the other versions in that case; statements about PMD
+      terms found there are kept and listed under "other_version" instead of being removed. For the upper-level terms
+      PMDco ships (BFO, RO, IAO, OBI, …) and for anonymous axioms, every PMDco version counts as bundled: which BFO
+      state an ontology brings along says nothing about the PMDco version it is built on.
     ann / ann_other: annotation_index() of the built-on version (or all versions) and of the other versions. Without
       ann, every annotation of a PMDco term is removed (as before). With ann, annotations of PMD terms that PMDco has
       are removed; one with another value in the same language is kept as an "override", one in a language or with a
@@ -209,8 +211,11 @@ def strip_bundled(g: Graph, pmdco_terms: set, known: set, other: set | None = No
                 if key in known:
                     pass  # part of the bundled copy: removed below
                 elif other is not None and key in other:
-                    other_version.append({**item, "key": key})
-                    continue
+                    if not is_pmd(s):
+                        pass  # upper-level term (BFO, RO, …) as some PMDco version ships it: bundled, removed below
+                    else:
+                        other_version.append({**item, "key": key})
+                        continue
                 else:
                     (kept if is_logical(p, o) else assertions).append(item)
                     continue
@@ -242,7 +247,7 @@ def strip_bundled(g: Graph, pmdco_terms: set, known: set, other: set | None = No
         trs = _closure(g, b, [], set())
         iris = {x for t in trs for x in (t[1], t[2]) if isinstance(x, URIRef) and not str(x).startswith(BUILTIN)}
         if iris and iris <= pmdco_terms:
-            if ("ROOT", canon(g, b)) in known:
+            if ("ROOT", canon(g, b)) in known or (other is not None and ("ROOT", canon(g, b)) in other):
                 for t in trs:
                     g.remove(t)
                 removed += 1
