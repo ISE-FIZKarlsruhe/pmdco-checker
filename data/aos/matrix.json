@@ -1,5 +1,5 @@
 {
- "created": "2026-12-04",
+ "created": "2026-12-07",
  "pairs": {
   "automatce|cryo": {
    "status": "fine",
@@ -59,6 +59,46 @@
    "inferred_equivalence_count": 0,
    "label_duplicates": [
     {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0000023",
+     "label": "viscosity",
+     "other": [
+      {
+       "iri": "http://purl.obolibrary.org/obo/PATO_0000992",
+       "label": "viscosity"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000011",
+     "label": "agent",
+     "other": [
+      {
+       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000027",
+       "label": "agent"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000102",
+     "label": "raw material",
+     "other": [
+      {
+       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000123",
+       "label": "raw material"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000064",
+     "label": "service provider role",
+     "other": [
+      {
+       "iri": "http://purl.obolibrary.org/obo/OBI_0000947",
+       "label": "service provider role"
+      }
+     ]
+    },
+    {
      "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0000026",
      "label": "glass transition temperature",
      "other": [
@@ -75,46 +115,6 @@
       {
        "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000295",
        "label": "filler"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/log/LOG_1000011",
-     "label": "agent",
-     "other": [
-      {
-       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000027",
-       "label": "agent"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0000023",
-     "label": "viscosity",
-     "other": [
-      {
-       "iri": "http://purl.obolibrary.org/obo/PATO_0000992",
-       "label": "viscosity"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/log/LOG_1000064",
-     "label": "service provider role",
-     "other": [
-      {
-       "iri": "http://purl.obolibrary.org/obo/OBI_0000947",
-       "label": "service provider role"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/log/LOG_1000102",
-     "label": "raw material",
-     "other": [
-      {
-       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000123",
-       "label": "raw material"
       }
      ]
     }
@@ -211,22 +211,22 @@
    "inferred_equivalence_count": 0,
    "label_duplicates": [
     {
-     "iri": "https://w3id.org/pmd/log/LOG_1000011",
-     "label": "agent",
-     "other": [
-      {
-       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
-       "label": "agent"
-      }
-     ]
-    },
-    {
      "iri": "https://w3id.org/pmd/log/LOG_1000054",
      "label": "agent role",
      "other": [
       {
        "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229",
        "label": "agent role"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000011",
+     "label": "agent",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
+       "label": "agent"
       }
      ]
     },
@@ -365,26 +365,642 @@
    "inferred_equivalence_count": null,
    "label_duplicates": [
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000367",
-     "label": "F -4a 2 3 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000377",
+     "label": "-I 4 2 3 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000374",
-       "label": "-F 4a 2 3 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000359",
+       "label": "I 4 2 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000365",
+       "label": "I -4 2 3 space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000184",
-     "label": "C 2c -2 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000279",
+     "label": "-P 4c 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000241",
+       "label": "P 4c 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000253",
+       "label": "P 4c -2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000221",
+     "label": "-I 2b 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000172",
+       "label": "I 2b 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
+     "label": "-P 4 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
+       "label": "P 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
+       "label": "P 4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
+       "label": "P -4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
+       "label": "P -4 -2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
+     "label": "I 4 -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
+       "label": "I 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
+       "label": "I -4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
+       "label": "I -4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
+       "label": "-I 4 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000352",
+     "label": "-I 2 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000345",
+       "label": "I 2 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000373",
+     "label": "-F 4 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000357",
+       "label": "F 4 2 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000364",
+       "label": "F -4 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
+     "label": "P -4 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
+       "label": "P 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
+       "label": "P 4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
+       "label": "P -4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
+       "label": "-P 4 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000175",
+     "label": "P 2 -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000197",
+       "label": "-P 2 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000275",
+     "label": "-P 4 2ab space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000248",
+       "label": "P 4 -2ab space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000261",
+       "label": "P -4 2ab space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000265",
+       "label": "P -4 -2ab space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000357",
+     "label": "F 4 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000364",
+       "label": "F -4 2 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000373",
+       "label": "-F 4 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000298",
+     "label": "P 3 2\" space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000304",
+       "label": "P 3 -2\" space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000312",
+       "label": "-P 3 2\" space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000150",
+     "label": "-P 1 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000149",
+       "label": "P 1 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
+     "label": "I -4 -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
+       "label": "I 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
+       "label": "I 4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
+       "label": "I -4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
+       "label": "-I 4 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000213",
+     "label": "-C 2 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000169",
+       "label": "C 2 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000183",
+       "label": "C 2 -2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000155",
+     "label": "P -2yc space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000161",
+       "label": "-P 2yc space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000310",
+     "label": "-P 3 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000297",
+       "label": "P 3 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000305",
+       "label": "P 3 -2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000284",
+     "label": "-P 4n 2n space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000242",
+       "label": "P 4n 2n space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000250",
+       "label": "P 4n -2n space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000288",
+     "label": "-I 4 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000256",
+       "label": "I 4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000268",
+       "label": "I -4 -2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000182",
+     "label": "P 2 -2n space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000206",
+       "label": "-P 2 2n space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
+     "label": "P 4 -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
+       "label": "P -4 2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
+       "label": "P -4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
+       "label": "-P 4 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000394",
+     "label": "-P 2ybc space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000162",
+       "label": "has Miller indices family under cubic symmetry"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000232",
+     "label": "-P 4c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000225",
+       "label": "P 4c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000354",
+     "label": "-I 2b 2c 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000347",
+       "label": "I 2b 2c 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000249",
+     "label": "P 4c -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000280",
+       "label": "-P 4c 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000378",
+     "label": "-I 4bd 2c 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000362",
+       "label": "I 4bd 2c 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000368",
+       "label": "I -4bd 2c 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000248",
+     "label": "P 4 -2ab space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000261",
+       "label": "P -4 2ab space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000265",
+       "label": "P -4 -2ab space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000275",
+       "label": "-P 4 2ab space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000190",
+     "label": "F 2 -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000170",
+       "label": "is cubic"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000217",
+       "label": "-F 2 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000268",
+     "label": "I -4 -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000256",
+       "label": "I 4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000288",
+       "label": "-I 4 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000312",
+     "label": "-P 3 2\" space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000298",
+       "label": "P 3 2\" space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000304",
+       "label": "P 3 -2\" space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000348",
+     "label": "-P 2 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000343",
+       "label": "P 2 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000388",
+     "label": "F 2 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000170",
+       "label": "is cubic"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000190",
+       "label": "F 2 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000217",
+       "label": "-F 2 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000342",
+     "label": "-P 6c 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000330",
+       "label": "P 6c 2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000334",
+       "label": "P 6c -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000338",
+       "label": "P -6c -2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000280",
+     "label": "-P 4c 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000249",
+       "label": "P 4c -2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
+     "label": "P -4 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
+       "label": "P 4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
+       "label": "P -4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
+       "label": "-P 4 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000254",
+     "label": "P 4c -2ab space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000283",
+       "label": "-P 4c 2ab space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000229",
+     "label": "P -4 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000223",
+       "label": "P 4 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000231",
+       "label": "-P 4 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000395",
+     "label": "C 2c 2 space group",
      "other": [
       {
        "iri": "https://w3id.org/pmd/cryo/CRYO_0000168",
        "label": "denoted by family under cubic symmetry"
       },
       {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000184",
+       "label": "C 2c -2 space group"
+      },
+      {
        "iri": "https://w3id.org/pmd/cryo/CRYO_0000211",
        "label": "-C 2c 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000356",
+     "label": "P 4n 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000366",
+       "label": "P -4n 2 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000371",
+       "label": "-P 4n 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000167",
+     "label": "P 2ac 2ab space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000209",
+       "label": "-P 2ac 2ab space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000399",
+     "label": "has l",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000019",
+       "label": "has l"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000241",
+     "label": "P 4c 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000253",
+       "label": "P 4c -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000279",
+       "label": "-P 4c 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000374",
+     "label": "-F 4a 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000367",
+       "label": "F -4a 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000396",
+     "label": "C -2yc space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000157",
+       "label": "Miller indices family of"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000163",
+       "label": "-C 2yc space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000171",
+     "label": "I 2 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000192",
+       "label": "I 2 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000219",
+       "label": "-I 2 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000153",
+     "label": "C 2y space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000156",
+       "label": "C -2y space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000160",
+       "label": "-C 2y space group"
       }
      ]
     },
@@ -399,40 +1015,268 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000183",
-     "label": "C 2 -2 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000339",
+     "label": "-P 6 2 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000169",
-       "label": "C 2 2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000325",
+       "label": "P 6 2 space group"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000213",
-       "label": "-C 2 2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000331",
+       "label": "P 6 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000335",
+       "label": "P -6 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000337",
+       "label": "P -6 -2 space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000393",
-     "label": "P 2yb space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000367",
+     "label": "F -4a 2 3 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000152",
-       "label": "has Miller indices family"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000159",
-       "label": "-P 2yb space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000374",
+       "label": "-F 4a 2 3 space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000398",
-     "label": "has h",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000324",
+     "label": "-P 6c space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000017",
-       "label": "has h"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000321",
+       "label": "P 6c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000333",
+     "label": "P 6c -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000336",
+       "label": "P -6c 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000341",
+       "label": "-P 6c 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000203",
+     "label": "-P 2 2ab space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000166",
+       "label": "P 2 2ab space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000180",
+       "label": "P 2 -2ab space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000172",
+     "label": "I 2b 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000221",
+       "label": "-I 2b 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000400",
+     "label": "has k",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000018",
+       "label": "has k"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
+     "label": "-P 4 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
+       "label": "P 4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
+       "label": "P -4 2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
+       "label": "P -4 -2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000173",
+     "label": "P 2 -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000164",
+       "label": "denoted by family"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000195",
+       "label": "-P 2 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000230",
+     "label": "I -4 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000227",
+       "label": "I 4 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000235",
+       "label": "-I 4 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000335",
+     "label": "P -6 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000325",
+       "label": "P 6 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000331",
+       "label": "P 6 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000337",
+       "label": "P -6 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000339",
+       "label": "-P 6 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000266",
+     "label": "P -4 -2n space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000252",
+       "label": "P 4 -2n space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000262",
+       "label": "P -4 2n space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000276",
+       "label": "-P 4 2n space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000397",
+     "label": "-P 2y space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000151",
+       "label": "P 2y space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000154",
+       "label": "P -2y space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000158",
+       "label": "under symmetry"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000330",
+     "label": "P 6c 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000334",
+       "label": "P 6c -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000338",
+       "label": "P -6c -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000342",
+       "label": "-P 6c 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000313",
+     "label": "-P 3 2\"c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000306",
+       "label": "P 3 -2\"c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
+     "label": "I -4 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
+       "label": "I 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
+       "label": "I 4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
+       "label": "I -4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
+       "label": "-I 4 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
+     "label": "P 4 -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
+       "label": "P 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
+       "label": "P -4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
+       "label": "P -4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
+       "label": "-P 4 2 space group"
       }
      ]
     },
@@ -461,232 +1305,16 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000175",
-     "label": "P 2 -2c space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000355",
+     "label": "P 4 2 3 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000197",
-       "label": "-P 2 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000332",
-     "label": "P 6 -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000340",
-       "label": "-P 6 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000297",
-     "label": "P 3 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000305",
-       "label": "P 3 -2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000363",
+       "label": "P -4 2 3 space group"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000310",
-       "label": "-P 3 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000303",
-     "label": "R 3 2\" space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000308",
-       "label": "R 3 -2\" space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000314",
-       "label": "-R 3 2\" space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000394",
-     "label": "-P 2ybc space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000162",
-       "label": "has Miller indices family under cubic symmetry"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
-     "label": "I 4 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
-       "label": "I 4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
-       "label": "I -4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
-       "label": "I -4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
-       "label": "-I 4 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000219",
-     "label": "-I 2 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000171",
-       "label": "I 2 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000192",
-       "label": "I 2 -2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000180",
-     "label": "P 2 -2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000166",
-       "label": "P 2 2ab space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000203",
-       "label": "-P 2 2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000265",
-     "label": "P -4 -2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000248",
-       "label": "P 4 -2ab space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000261",
-       "label": "P -4 2ab space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000275",
-       "label": "-P 4 2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
-     "label": "P 4 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
-       "label": "P 4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
-       "label": "P -4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
-       "label": "P -4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
-       "label": "-P 4 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000268",
-     "label": "I -4 -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000256",
-       "label": "I 4 -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000288",
-       "label": "-I 4 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000154",
-     "label": "P -2y space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000151",
-       "label": "P 2y space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000158",
-       "label": "under symmetry"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000338",
-     "label": "P -6c -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000330",
-       "label": "P 6c 2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000334",
-       "label": "P 6c -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000342",
-       "label": "-P 6c 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000357",
-     "label": "F 4 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000364",
-       "label": "F -4 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000373",
-       "label": "-F 4 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
-     "label": "P 4 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
-       "label": "P 4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
-       "label": "P -4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
-       "label": "P -4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
-       "label": "-P 4 2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000369",
+       "label": "-P 4 2 3 space group"
       }
      ]
     },
@@ -705,110 +1333,6 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000209",
-     "label": "-P 2ac 2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000167",
-       "label": "P 2ac 2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000331",
-     "label": "P 6 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000325",
-       "label": "P 6 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000335",
-       "label": "P -6 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000337",
-       "label": "P -6 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000339",
-       "label": "-P 6 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000397",
-     "label": "-P 2y space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000151",
-       "label": "P 2y space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000154",
-       "label": "P -2y space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000158",
-       "label": "under symmetry"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000161",
-     "label": "-P 2yc space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000155",
-       "label": "P -2yc space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000347",
-     "label": "I 2b 2c 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000354",
-       "label": "-I 2b 2c 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000214",
-     "label": "-C 2 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000185",
-       "label": "C 2 -2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000310",
-     "label": "-P 3 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000297",
-       "label": "P 3 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000305",
-       "label": "P 3 -2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000254",
-     "label": "P 4c -2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000283",
-       "label": "-P 4c 2ab space group"
-      }
-     ]
-    },
-    {
      "iri": "https://w3id.org/pmd/cryo/CRYO_0000294",
      "label": "R 3 space group",
      "other": [
@@ -819,128 +1343,26 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000275",
-     "label": "-P 4 2ab space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000305",
+     "label": "P 3 -2 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000248",
-       "label": "P 4 -2ab space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000297",
+       "label": "P 3 2 space group"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000261",
-       "label": "P -4 2ab space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000265",
-       "label": "P -4 -2ab space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000310",
+       "label": "-P 3 2 space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000174",
-     "label": "P 2c -2 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000201",
+     "label": "-P 2ac 2 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000165",
-       "label": "P 2c 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
-     "label": "I -4 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
-       "label": "I 4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
-       "label": "I 4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
-       "label": "I -4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
-       "label": "-I 4 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000323",
-     "label": "-P 6 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000316",
-       "label": "P 6 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000322",
-       "label": "P -6 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000350",
-     "label": "-F 2 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000344",
-       "label": "F 2 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000253",
-     "label": "P 4c -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000241",
-       "label": "P 4c 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000279",
-       "label": "-P 4c 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000306",
-     "label": "P 3 -2\"c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000313",
-       "label": "-P 3 2\"c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000364",
-     "label": "F -4 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000357",
-       "label": "F 4 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000373",
-       "label": "-F 4 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000171",
-     "label": "I 2 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000192",
-       "label": "I 2 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000219",
-       "label": "-I 2 2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000179",
+       "label": "P 2ac -2 space group"
       }
      ]
     },
@@ -959,130 +1381,6 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000166",
-     "label": "P 2 2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000180",
-       "label": "P 2 -2ab space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000203",
-       "label": "-P 2 2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000362",
-     "label": "I 4bd 2c 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000368",
-       "label": "I -4bd 2c 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000378",
-       "label": "-I 4bd 2c 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000396",
-     "label": "C -2yc space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000157",
-       "label": "Miller indices family of"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000163",
-       "label": "-C 2yc space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000283",
-     "label": "-P 4c 2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000254",
-       "label": "P 4c -2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000356",
-     "label": "P 4n 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000366",
-       "label": "P -4n 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000371",
-       "label": "-P 4n 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000365",
-     "label": "I -4 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000359",
-       "label": "I 4 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000377",
-       "label": "-I 4 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000221",
-     "label": "-I 2b 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000172",
-       "label": "I 2b 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000340",
-     "label": "-P 6 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000332",
-       "label": "P 6 -2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000241",
-     "label": "P 4c 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000253",
-       "label": "P 4c -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000279",
-       "label": "-P 4c 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000345",
-     "label": "I 2 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000352",
-       "label": "-I 2 2 3 space group"
-      }
-     ]
-    },
-    {
      "iri": "https://w3id.org/pmd/cryo/CRYO_0000160",
      "label": "-C 2y space group",
      "other": [
@@ -1097,182 +1395,16 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000266",
-     "label": "P -4 -2n space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000192",
+     "label": "I 2 -2 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000252",
-       "label": "P 4 -2n space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000171",
+       "label": "I 2 2 space group"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000262",
-       "label": "P -4 2n space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000276",
-       "label": "-P 4 2n space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000220",
-     "label": "-I 2 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000193",
-       "label": "I 2 -2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000279",
-     "label": "-P 4c 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000241",
-       "label": "P 4c 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000253",
-       "label": "P 4c -2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000159",
-     "label": "-P 2yb space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000152",
-       "label": "has Miller indices family"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000190",
-     "label": "F 2 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000170",
-       "label": "is cubic"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000217",
-       "label": "-F 2 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000315",
-     "label": "-R 3 2\"c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000309",
-       "label": "R 3 -2\"c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000167",
-     "label": "P 2ac 2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000209",
-       "label": "-P 2ac 2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000374",
-     "label": "-F 4a 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000367",
-       "label": "F -4a 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000298",
-     "label": "P 3 2\" space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000304",
-       "label": "P 3 -2\" space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000312",
-       "label": "-P 3 2\" space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000309",
-     "label": "R 3 -2\"c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000315",
-       "label": "-R 3 2\"c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
-     "label": "I 4 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
-       "label": "I 4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
-       "label": "I -4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
-       "label": "I -4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
-       "label": "-I 4 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000322",
-     "label": "P -6 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000316",
-       "label": "P 6 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000323",
-       "label": "-P 6 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000173",
-     "label": "P 2 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000164",
-       "label": "denoted by family"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000195",
-       "label": "-P 2 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000193",
-     "label": "I 2 -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000220",
-       "label": "-I 2 2c space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000219",
+       "label": "-I 2 2 space group"
       }
      ]
     },
@@ -1299,111 +1431,9 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000373",
-     "label": "-F 4 2 3 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
+     "label": "P 4 2 space group",
      "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000357",
-       "label": "F 4 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000364",
-       "label": "F -4 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000336",
-     "label": "P -6c 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000333",
-       "label": "P 6c -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000341",
-       "label": "-P 6c 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
-     "label": "P 4 -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
-       "label": "P -4 2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
-       "label": "P -4 -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
-       "label": "-P 4 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000344",
-     "label": "F 2 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000350",
-       "label": "-F 2 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000231",
-     "label": "-P 4 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000223",
-       "label": "P 4 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000229",
-       "label": "P -4 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000389",
-     "label": "P 2 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000164",
-       "label": "denoted by family"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000173",
-       "label": "P 2 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000195",
-       "label": "-P 2 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000249",
-     "label": "P 4c -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000280",
-       "label": "-P 4c 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
-     "label": "P -4 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
-       "label": "P 4 2 space group"
-      },
       {
        "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
        "label": "P 4 -2 space group"
@@ -1413,58 +1443,60 @@
        "label": "P -4 2 space group"
       },
       {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
+       "label": "P -4 -2 space group"
+      },
+      {
        "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
        "label": "-P 4 2 space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000371",
-     "label": "-P 4n 2 3 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000195",
+     "label": "-P 2 2 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000356",
-       "label": "P 4n 2 3 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000164",
+       "label": "denoted by family"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000366",
-       "label": "P -4n 2 3 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000173",
+       "label": "P 2 -2 space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000339",
-     "label": "-P 6 2 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000306",
+     "label": "P 3 -2\"c space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000325",
-       "label": "P 6 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000331",
-       "label": "P 6 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000335",
-       "label": "P -6 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000337",
-       "label": "P -6 -2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000313",
+       "label": "-P 3 2\"c space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000151",
-     "label": "P 2y space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000308",
+     "label": "R 3 -2\" space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000154",
-       "label": "P -2y space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000303",
+       "label": "R 3 2\" space group"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000158",
-       "label": "under symmetry"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000314",
+       "label": "-R 3 2\" space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000185",
+     "label": "C 2 -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000214",
+       "label": "-C 2 2c space group"
       }
      ]
     }
@@ -1730,16 +1762,6 @@
    "inferred_equivalence_count": null,
    "label_duplicates": [
     {
-     "iri": "http://purl.obolibrary.org/obo/UO_0000106",
-     "label": "hertz",
-     "other": [
-      {
-       "iri": "http://qudt.org/vocab/unit/HZ",
-       "label": "Hertz"
-      }
-     ]
-    },
-    {
      "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_1000028",
      "label": "elongation",
      "other": [
@@ -1756,6 +1778,16 @@
       {
        "iri": "https://w3id.org/pmd/mech/MECH_0000100",
        "label": "motor"
+      }
+     ]
+    },
+    {
+     "iri": "http://purl.obolibrary.org/obo/UO_0000106",
+     "label": "hertz",
+     "other": [
+      {
+       "iri": "http://qudt.org/vocab/unit/HZ",
+       "label": "Hertz"
       }
      ]
     }
@@ -1793,22 +1825,22 @@
    "inferred_equivalence_count": 0,
    "label_duplicates": [
     {
-     "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_1000028",
-     "label": "elongation",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/tto/TTO_0000004",
-       "label": "elongation"
-      }
-     ]
-    },
-    {
      "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000027",
      "label": "agent",
      "other": [
       {
        "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
        "label": "agent"
+      }
+     ]
+    },
+    {
+     "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_1000028",
+     "label": "elongation",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/tto/TTO_0000004",
+       "label": "elongation"
       }
      ]
     }
@@ -1958,6 +1990,16 @@
    "inferred_equivalence_count": 0,
    "label_duplicates": [
     {
+     "iri": "https://w3id.org/pmd/log/LOG_1000054",
+     "label": "agent role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229",
+       "label": "agent role"
+      }
+     ]
+    },
+    {
      "iri": "https://w3id.org/pmd/log/LOG_1000011",
      "label": "agent",
      "other": [
@@ -1984,16 +2026,6 @@
       {
        "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
        "label": "agent"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/log/LOG_1000054",
-     "label": "agent role",
-     "other": [
-      {
-       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229",
-       "label": "agent role"
       }
      ]
     }
@@ -2042,6 +2074,16 @@
    "inferred_equivalence_count": 0,
    "label_duplicates": [
     {
+     "iri": "http://purl.obolibrary.org/obo/UO_0000187",
+     "label": "percent",
+     "other": [
+      {
+       "iri": "http://qudt.org/vocab/unit/PERCENT",
+       "label": "Percent"
+      }
+     ]
+    },
+    {
      "iri": "http://qudt.org/vocab/unit/K",
      "label": "Kelvin",
      "other": [
@@ -2058,16 +2100,6 @@
       {
        "iri": "http://purl.obolibrary.org/obo/UO_0000106",
        "label": "hertz"
-      }
-     ]
-    },
-    {
-     "iri": "http://purl.obolibrary.org/obo/UO_0000187",
-     "label": "percent",
-     "other": [
-      {
-       "iri": "http://qudt.org/vocab/unit/PERCENT",
-       "label": "Percent"
       }
      ]
     }

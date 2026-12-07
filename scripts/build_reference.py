@@ -32,8 +32,10 @@ def matrix():
         if not rest:
             break
         src = next(p for p in (DATA / "aos" / "sources").iterdir() if p.stem == a)
+        # the fits are known from --compat, and reasoning with the stored data/aos/<a>.nt shares the reasoner
+        # results with the pairs in which <a> is the partner
         r = run(src, CACHE / "ao-matrix" / a, declared_version=meta[a].get("pmdco_version") or "", mode="compat",
-                only_aos=rest)
+                only_aos=rest, known_fits=meta[a].get("pmdco_fits") or [], own_nt_path=DATA / "aos" / f"{a}.nt")
         for b, c in r["comparisons"].items():
             pairs[f"{a}|{b}"] = {k: c.get(k) for k in (
                 "status", "reason", "compared_on", "upload_via", "ao_via", "consistent", "shared_terms",

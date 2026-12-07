@@ -23,6 +23,7 @@ import yaml
 from rdflib import Graph, Literal, URIRef
 from rdflib.namespace import DCTERMS, OWL, RDF, RDFS, SKOS
 
+from .netguard import is_host, open_url
 from .config import DATA
 from .owl import PMD, is_pmd, label_of, load, pmd_axiom_keys
 
@@ -97,7 +98,7 @@ def versions(ref) -> Versions:
 def _http(url: str, limit: int = 2_000_000, timeout: int = 20) -> str | None:
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "pmdco-checker"})
-        with urllib.request.urlopen(req, timeout=timeout) as r:
+        with open_url(req, timeout=timeout) as r:
             return r.read(limit).decode("utf-8", errors="replace")
     except Exception:
         return None
@@ -512,7 +513,7 @@ def _probe(url: str, accept: str | None) -> tuple[int | None, str, str]:
     if accept:
         headers["Accept"] = accept
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=20) as r:
+        with open_url(urllib.request.Request(url, headers=headers), timeout=20) as r:
             r.read(2048)
             return r.status, (r.headers.get("Content-Type") or "").split(";")[0].strip().lower(), r.geturl()
     except urllib.error.HTTPError as e:
@@ -525,7 +526,7 @@ def _fetch_version(url: str, accept: str) -> tuple:
     """GET url with one RDF media type; returns (status, content type, final URL, owl:versionIRI found or None)."""
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "pmdco-checker", "Accept": accept})
-        with urllib.request.urlopen(req, timeout=30) as r:
+        with open_url(req, timeout=30) as r:
             data = r.read(40_000_000)
             ct = (r.headers.get("Content-Type") or "").split(";")[0].strip().lower()
             fin = r.geturl()
@@ -728,7 +729,7 @@ def recommendations(g, own_ont, head, repo, evidence, conc, fp, V, own_use, src_
             "No PMDco version or no PMDco terms to check.")
 
     # 12 / 13 w3id
-    w3 = [u for u in dict.fromkeys((src_url, ont)) if u and "w3id.org/" in u]
+    w3 = [u for u in dict.fromkeys((src_url, ont)) if u and is_host(u, "w3id.org")]
     if not w3:
         rec(12, "Persistent identifiers (w3id)", "w3id redirects work for every request", "na",
             "Only applies to w3id-based IRIs; neither the ontology IRI nor the upload URL is one.")
@@ -756,7 +757,7 @@ def recommendations(g, own_ont, head, repo, evidence, conc, fp, V, own_use, src_
             rec(12, "Persistent identifiers (w3id)", "w3id redirects work for every request", "ok",
                 "Requests without Accept header, for Turtle and for RDF/XML all end at an ontology file.",
                 details=details)
-    if not viri or "w3id.org/" not in viri:
+    if not viri or not is_host(viri, "w3id.org"):
         rec(13, "Persistent identifiers (w3id)", "The version IRI resolves to that release", "na",
             "Only applies to w3id-based IRIs" + ("; the version IRI is not one." if viri else "; there is no version IRI."))
     else:
@@ -821,7 +822,7 @@ WHY = {
 def _exists(url: str) -> bool:
     try:
         req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "pmdco-checker"})
-        with urllib.request.urlopen(req, timeout=15) as r:
+        with open_url(req, timeout=15) as r:
             return r.status == 200
     except Exception:
         return False

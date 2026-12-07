@@ -58,6 +58,16 @@ section { display: grid; gap: 12px; min-width: 0; }
 .s-incoherent, .s-contradiction { background: var(--incoh-bg); color: var(--incoh); }
 .s-same-ontology, .s-error, .s-no-pmdco, .s-not-compared { background: var(--neutral-bg); color: var(--muted); }
 .issues { display: grid; gap: 10px; }
+.keep { border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 0; display: flex; flex-wrap: wrap;
+  gap: 6px 18px; align-items: center; }
+.keep legend { font-weight: 500; padding: 0 4px; }
+.keep label { display: inline-flex; gap: 6px; align-items: center; font-weight: 400; }
+.keep p { flex-basis: 100%; font-size: .86rem; }
+.delkey { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: .86rem; color: var(--muted); }
+.delkey input { flex: 1 1 260px; min-width: 0; font: inherit; font-family: var(--font-mono); font-size: .8rem; padding: 3px 6px;
+  border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: var(--muted); }
+.delkey button { font-size: .8rem; padding: 3px 10px; background: transparent; color: var(--accent); border-color: var(--line); }
+.delkey button:hover { background: var(--neutral-bg); color: var(--accent); border-color: var(--line); }
 table.mx { width: auto; }
 table.mx th, table.mx td { text-align: center; padding: 6px 8px; white-space: nowrap; }
 table.mx th.rowh, table.mx td.rowh { text-align: left; }
@@ -189,6 +199,19 @@ def _e(x) -> str:
     return escape(str(x if x is not None else ""))
 
 
+def _href(url) -> str | None:
+    """A link target taken from data (term IRIs, sources) only if it is http(s); anything else (javascript:, data:, …)
+    must not become a link."""
+    u = str(url or "").strip()
+    return _e(u) if u.lower().startswith(("http://", "https://")) else None
+
+
+def _a(url, text: str, attrs: str = "") -> str:
+    """<a href=url>text</a> for http(s) URLs, plain text otherwise (text must already be escaped)."""
+    h = _href(url)
+    return f'<a href="{h}"{attrs}>{text}</a>' if h else f"<span{attrs}>{text}</span>"
+
+
 def _short(iri: str) -> str:
     for ns, p in (("https://w3id.org/pmd/co/", "pmd:"), ("http://purl.obolibrary.org/obo/", "obo:")):
         if iri.startswith(ns):
@@ -198,7 +221,7 @@ def _short(iri: str) -> str:
 
 def _term(t: dict) -> str:
     lab = f"{_e(t.get('label'))} " if t.get("label") else ""
-    return f'{lab}<a class="mono" href="{_e(t["iri"])}">{_e(_short(t["iri"]))}</a>'
+    return lab + _a(t["iri"], _e(_short(t["iri"])), ' class="mono"')
 
 
 def _chip(status: str) -> str:
@@ -213,7 +236,8 @@ def _list(items, fmt, empty="none") -> str:
 
 def page(title: str, body: str, refresh: int | None = None, home: str | None = None,
          home_label: str = "New check") -> str:
-    meta = f'<meta http-equiv="refresh" content="{refresh}">' if refresh else ""
+    meta = f'<noscript><meta http-equiv="refresh" content="{refresh}"></noscript>' if refresh else ""
+    prefix = (home.rsplit("/", 1)[0] + "/" if home and "/" in home else "")  # path back to the site root
     if home is not None:
         body = (f'<nav class="top"><a href="{home}">← {home_label}</a>'
                 f'<a href="{home.rsplit("/", 1)[0] or "."}/">{logo(home.rsplit("/", 1)[0] + "/" if "/" in home else "", 28)}</a>'
@@ -221,7 +245,8 @@ def page(title: str, body: str, refresh: int | None = None, home: str | None = N
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">{meta}'
             f'<link rel="icon" type="image/svg+xml" href="{FAVICON}">'
-            f"<title>{_e(title)}</title>{STYLE}</head><body><div class=\"wrap\">{body}{FOOTER}</div>{BUSY}</body></html>")
+            f"<title>{_e(title)}</title>{STYLE}</head><body><div class=\"wrap\">{body}{FOOTER}</div>"
+            + BUSY.replace("{script}", f'<script src="{prefix}assets/app.js" defer></script>') + "</body></html>")
 
 
 # favicon: a body-centred cubic unit cell (a crystal lattice) whose centre atom is green ("checked")
@@ -251,26 +276,11 @@ FOOTER = (f'<footer class="foot">'
           f'<div class="row"><span>Created with <span class="heart" aria-label="love">♥</span> by '
           f'<a href="{ISE}">ISE</a> · <a href="{FIZ}">FIZ Karlsruhe</a></span>'
           f'<span><a href="{IMPRINT}">Legal notice (Impressum)</a></span></div></footer>')
-# overlay shown while a form is being submitted; the text comes from the form's data-busy attribute
+# overlay shown while a form is being submitted (behaviour in assets/app.js; text from the form's data-busy attribute)
 BUSY = """<div class="busy" id="busy" hidden><div class="box" role="status" aria-live="polite">
 <b id="busy-title">Working …</b><div class="bar"><i style="width:100%"></i></div>
 <p class="muted" id="busy-text"></p></div></div>
-<script>
-document.querySelectorAll("form[data-busy]").forEach(function (f) {
-  f.addEventListener("submit", function (ev) {
-    var file = f.querySelector("input[type=file]"), url = f.querySelector("input[name=url]");
-    var reuse = f.querySelector("input[name=reuse]");
-    if (!(file && file.files.length) && !(url && url.value.trim()) && !reuse) return;
-    document.getElementById("busy-title").textContent = f.dataset.busy;
-    document.getElementById("busy-text").textContent = f.dataset.busyText || "";
-    document.getElementById("busy").hidden = false;
-    var b = f.querySelector("button[type=submit]"); if (b) { b.disabled = true; }
-  });
-});
-document.addEventListener("keydown", function (e) { if (e.key === "Escape") document.getElementById("busy").hidden = true; });
-window.addEventListener("pageshow", function () { var o = document.getElementById("busy"); if (o) o.hidden = true;
-  document.querySelectorAll("button[type=submit]").forEach(function (b) { b.disabled = false; }); });
-</script>"""
+{script}"""
 
 
 def _vkey(v) -> tuple:
@@ -287,7 +297,7 @@ def _ref(t: dict) -> str:
     short = _short(iri).split(":", 1)[-1] if _short(iri) != iri else iri.rstrip("/#").replace("#", "/").split("/")[-1]
     short = short or iri
     text = f'"{_e(t["label"])}" ({_e(short)})' if t.get("label") else _e(short)
-    return f'<a href="{_e(iri)}" title="{_e(iri)}">{text}</a>'
+    return _a(iri, text, f' title="{_e(iri)}"')
 
 
 def _example(x) -> str:
@@ -333,9 +343,7 @@ def _reuse_bar(kind: str, rid: str, prefix: str = "../") -> str:
 
 def _permalink(url: str, rid: str) -> str:
     return (f'<div class="link"><input id="permalink" readonly value="{_e(url)}" aria-label="Permanent link">'
-            f'<button type="button" onclick="(function(b){{var i=document.getElementById(\'permalink\');i.select();'
-            f'try{{navigator.clipboard.writeText(i.value).then(function(){{b.textContent=\'Copied\'}},function(){{}})}}'
-            f'catch(e){{}}}})(this)">Copy link</button>'
+            f'<button type="button" data-copy="permalink">Copy link</button>'
             f'<a class="btn btn-ghost" href="{_e(rid)}.json">JSON</a></div>')
 
 
@@ -421,7 +429,7 @@ def report_html(rid: str, r: dict, url: str, created: str) -> str:
             continue
         incons = '' if c.get('consistent', True) else '<p><b>The merge of both ontologies with PMDco is inconsistent.</b></p>'
         cdet.append(f"""<details><summary>{_e(c['label'])}: {_e(LABEL.get(c['status'], c['status']))}</summary>
-          <p class="muted">Source: <a href="{_e(c['source'])}">{_e(c['source'])}</a></p>{incons}
+          <p class="muted">Source: {_a(c['source'], _e(c['source']))}</p>{incons}
           <h3>Unsatisfiable classes caused by combining both</h3>{_list(c.get('new_unsat', []), _term)}
           <h3>PMDco classes that get new superclasses only through the combination</h3>{_list(c.get('class_changes', []), _example)}
           <h3>Classes the reasoner derives as equivalent</h3>{_list(c.get('inferred_equivalences', []), lambda e: _term(e) + ' ≡ ' + _term(e['other']))}
@@ -438,7 +446,8 @@ def report_html(rid: str, r: dict, url: str, created: str) -> str:
     body = f"""
 <header style="display:grid;gap:10px">
   <div class="eyebrow">3 · PMDco Compatibility · report {_e(rid)}</div>
-  <h1>{_e(name)}</h1>{_facts(m, r, created)}{_permalink(url, rid)}{_reuse_bar("check", rid)}
+  <h1>{_e(name)}</h1>{_facts(m, r, created)}{_permalink(url, rid)}{retention_note(r)}{_reuse_bar("check", rid)}
+  {delkey_box("r", rid)}
 </header>
 <div class="tiles">{tiles}</div>
 {'' if s.get('uses_pmdco', True) else '<div class="card"><p><b>This ontology does not refer to any PMDco 3.x term.</b> The merges below still show whether it contradicts PMDco or the other ontologies when used together.</p></div>'}
@@ -521,7 +530,8 @@ def practices_html(pid: str, r: dict, url: str, created: str) -> str:
     body = f"""
 <header style="display:grid;gap:10px">
   <div class="eyebrow">2 · PMDco Good practices · report {_e(pid)}</div>
-  <h1>{_e(name)}</h1>{_facts(m, r, created)}{_permalink(url, pid)}{_reuse_bar("practices", pid)}
+  <h1>{_e(name)}</h1>{_facts(m, r, created)}{_permalink(url, pid)}{retention_note(r)}{_reuse_bar("practices", pid)}
+  {delkey_box("p", pid)}
 </header>
 <div class="light light-{light[0]}" role="status"><span class="dot"></span><div><b>{_e(light[1])}</b><p>{_e(light[2])}</p></div></div>
 <div class="tiles">{tiles}</div>
@@ -566,10 +576,77 @@ def _elapsed(iso: str) -> str:
 
 
 def _steps_html(steps: list) -> str:
-    if not steps:
+    return (f'<section id="steps-section"{"" if steps else " hidden"}><h2>Steps so far</h2><div class="card">'
+            f'<ol class="steps" id="steps-list">' + "".join(f"<li>{_e(st)}</li>" for st in steps) + "</ol></div></section>")
+
+
+def keep_choice() -> str:
+    """Radio buttons for how long the report is kept (above every check button)."""
+    from .store import DEFAULT_RETENTION, RETENTION
+    opts = "".join(f'<label><input type="radio" name="keep" value="{k}"{" checked" if k == DEFAULT_RETENTION else ""}>'
+                   f'{_e(label)}</label>' for k, (label, _) in RETENTION.items())
+    return (f'<fieldset class="keep"><legend>Keep the report for</legend>{opts}'
+            f'<p class="muted">The report and the uploaded file are deleted automatically afterwards. You also get a '
+            f'secret link to delete them yourself at any time.</p></fieldset>')
+
+
+def delkey_box(prefix: str, rid: str) -> str:
+    """The secret deletion link, filled in by assets/app.js while the key is in this browser tab (shown only to the
+    creator, right after the submission)."""
+    return (f'<div class="delkey" id="delkey" data-store="del:{prefix}/{_e(rid)}" data-path="{_e(rid)}/delete" hidden>'
+            f'<span title="Deletes the report and the uploaded file. Shown only now; keep it private.">'
+            f'Private deletion link (shown once):</span>'
+            f'<input id="delkey-link" readonly aria-label="Private deletion link, shown once">'
+            f'<button type="button" data-copy="delkey-link">Copy</button>'
+            f'<button type="button" id="delkey-done">Hide</button></div>')
+
+
+def retention_note(r: dict) -> str:
+    """When the report is deleted automatically (reports from before retention existed: nothing)."""
+    if "retention" not in r:
         return ""
-    return ('<section><h2>Steps so far</h2><div class="card"><ol class="steps">'
-            + "".join(f"<li>{_e(st)}</li>" for st in steps) + "</ol></div></section>")
+    if not r.get("expires"):
+        return '<p class="muted">This report is kept without time limit. It can be deleted with its secret deletion link.</p>'
+    from datetime import datetime
+    try:
+        when = datetime.fromisoformat(r["expires"]).strftime("%Y-%m-%d %H:%M UTC")
+    except ValueError:
+        when = r["expires"]
+    return (f'<p class="muted">This report and the uploaded file are deleted automatically on {_e(when)}, or earlier '
+            f'with the secret deletion link.</p>')
+
+
+def handoff_html(url: str, store: str, key: str) -> str:
+    """Answer to a submission: hands the deletion key to the browser tab (sessionStorage) and moves on to the
+    result, so the key never appears in a URL, the browser history or a server log."""
+    body = (f'<div id="handoff" data-url="{_e(url)}" data-store="{_e(store)}" data-key="{_e(key)}"></div>'
+            f'<header class="hero"><h1>Starting …</h1><p><a href="{_e(url)}">Continue to the result</a></p>'
+            f'<noscript><p>Without JavaScript the secret deletion link cannot be shown; the report is deleted '
+            f'automatically when its time is up.</p></noscript></header>')
+    return page("Starting …", body)
+
+
+def delete_page_html(kind: str, rid: str, error: str = "") -> str:
+    """Confirmation page of the deletion link; the key comes from the part after '#' (assets/app.js)."""
+    what = {"check": "compatibility report", "practices": "good-practices report", "detect": "version readability result"}[kind]
+    err = f'<p style="color:var(--broken)"><b>{_e(error)}</b></p>' if error else ""
+    body = f"""<header class="hero"><div class="eyebrow">Delete · {_e(rid)}</div>
+      <h1>Delete this {what}?</h1>
+      <p>The report and the uploaded file are deleted for good. The permanent link stops working.</p></header>
+    <div class="card">{err}
+      <form id="delform" method="post" action="delete">
+        <input type="hidden" name="key">
+        <label id="manual-key" hidden>Secret deletion key (the part after "#" in your deletion link)
+          <input type="password" name="manual_key" autocomplete="off"></label>
+        <div><button type="submit">Delete for good</button> <a class="btn btn-ghost" href="../{_e(rid)}">Cancel</a></div>
+      </form></div>"""
+    return page("Delete report", body, home="../../", home_label="Overview")
+
+
+def deleted_html() -> str:
+    body = ('<header class="hero"><h1>Deleted</h1><p>The report and the uploaded file have been deleted.</p>'
+            '<p><a href="../../">Back to the overview</a></p></header>')
+    return page("Deleted", body, home="../../", home_label="Overview")
 
 
 def progress_html(rid: str, status: dict, kind: str = "check") -> str:
@@ -590,13 +667,15 @@ def progress_html(rid: str, status: dict, kind: str = "check") -> str:
         if steps and current == steps[-1]:
             current = "Preparing the next step"
     elapsed = _elapsed(status.get("started", "")) if state == "running" else ""
-    body = f"""<header style="display:grid;gap:12px"><div class="eyebrow">{tool} · {_e(rid)}</div>
+    prefix = TOOLS[kind][2]
+    body = f"""<div id="progress" data-status="{_e(rid)}/status" hidden></div>
+      <header style="display:grid;gap:12px"><div class="eyebrow">{tool} · {_e(rid)}</div>
       <h1>Checking {_e(status.get('file', 'your ontology'))}</h1>
-      <div class="bar moving" role="progressbar" aria-valuenow="{int(frac*100)}" aria-valuemin="0" aria-valuemax="100"><i style="width:{frac*100:.0f}%"></i></div>
-      <div class="card" aria-live="polite"><p><span class="eyebrow">Now</span><br><b>{_e(current)}</b></p>
-        <p class="muted">{int(frac*100)} % done{(' · running for ' + elapsed) if elapsed else ''}</p></div>
-      <p class="muted">This page refreshes itself every 5 seconds. The link stays valid and shows the report when it
-      is done.</p></header>
+      <div class="bar moving" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i id="bar-i" style="width:{frac*100:.0f}%"></i></div>
+      <div class="card" aria-live="polite"><p><span class="eyebrow">Now</span><br><b id="now-msg">{_e(current)}</b></p>
+        <p class="muted"><span id="pct">{int(frac*100)}</span> % done{(' · running for ' + elapsed) if elapsed else ''}</p></div>
+      {delkey_box(prefix, rid)}
+      <p class="muted">The report appears here as soon as the check is done. This link stays valid.</p></header>
       {_steps_html(steps)}"""
     return page("Checking …", body, refresh=5, home=f"../{form}")
 
@@ -634,7 +713,7 @@ def aos_html(ref: dict, matrix: dict) -> str:
         cells = "".join(
             f'<td>{_chip(res[v]) if v in res else "<span class=muted>–</span>"}'
             f'{"<br><span class=muted>built on</span>" if v in own else ""}</td>' for v in vs)
-        vrows.append(f'<tr><td class="rowh"><a href="{_e(a["source"])}">{_e(a["label"])}</a> '
+        vrows.append(f'<tr><td class="rowh">{_a(a["source"], _e(a["label"]))} '
                      f'<span class="muted mono">{_e(a["id"])}</span></td>'
                      f'<td>{_e(a.get("pmdco_version") or "unknown")}</td>{cells}</tr>')
 
@@ -697,7 +776,7 @@ def aos_html(ref: dict, matrix: dict) -> str:
              f'one includes the other ({c["shared_terms"]} shared terms), so they are not merged') + '</li>'
           for k, c in sorted(pairs.items()) if c["status"] in ("not compared", "same ontology")
           and all(x in by_id for x in k.split("|"))]
-    src = "".join(f'<li><a href="{_e(a["source"])}">{_e(a["label"])}</a> <span class="muted">({_e(a["id"])}, retrieved '
+    src = "".join(f'<li>{_a(a["source"], _e(a["label"]))} <span class="muted">({_e(a["id"])}, retrieved '
                   f'{_e(a["retrieved"])})</span></li>' for a in aos)
     missing = ("" if pairs else '<p class="muted">The pairwise results have not been computed yet '
                '(<code>python3 scripts/build_reference.py --matrix</code>).</p>')
@@ -788,6 +867,7 @@ def _upload_form(action: str, max_mb: int, err: str, busy: str, button: str) -> 
           <input id="url" name="url" type="url" placeholder="https://raw.githubusercontent.com/…/my-ontology-full.owl"></label>
         <label for="pmdco_version">Built on PMDco <span class="muted" style="font-weight:400">(if tools cannot detect it, see Version readability)</span>
           <select id="pmdco_version" name="pmdco_version"><option value="">detect automatically</option>{opts}</select></label>
+        {keep_choice()}
         <div><button type="submit">{_e(button)}</button></div>
       </form></div>"""
 
@@ -883,6 +963,7 @@ def detect_form_html(max_mb: int, error: str = "") -> str:
           <input id="file" name="file" type="file" accept=".owl,.ttl,.rdf,.xml,.ofn,.owx,.omn,.nt,.n3,.jsonld"></label>
         <label for="url">or a URL to the file <span class="muted" style="font-weight:400">(a GitHub link also identifies the repository and tag)</span>
           <input id="url" name="url" type="url" placeholder="https://raw.githubusercontent.com/materialdigital/tensile-test-ontology/v3.0.0/tto-full.owl"></label>
+        {keep_choice()}
         <div><button type="submit">Check readability</button></div>
       </form></div>
     <section><h2>Why the version matters</h2><div class="card"><p>PMDco evolves over time: terms may be added,
@@ -925,14 +1006,14 @@ def detect_html(did: str, r: dict, url: str, created: str) -> str:
         hist = "".join(f"<tr><td class=\"mono\">{_e(x['tag'])}</td><td><b>{_e(x['version'] or '–')}</b></td>"
                        f"<td class=\"mono\">{_e(x['mirror_from'] or ('no PMDco import' if x['config_found'] else 'no ODK configuration at this tag'))}</td>"
                        f"<td>{_e(x.get('via') or '')}</td></tr>" for x in rp.get("history", []))
-        repo_html = f"""<dl class="facts"><dt>Repository</dt><dd><a href="{_e(rp['url'])}">{_e(rp['url'])}</a> (found via {_e(rp['found_via'])})</dd>
+        repo_html = f"""<dl class="facts"><dt>Repository</dt><dd>{_a(rp['url'], _e(rp['url']))} (found via {_e(rp['found_via'])})</dd>
           <dt>Built with ODK</dt><dd>yes, configuration <code>{_e(rp.get('config_path'))}</code></dd>
           <dt>Read at</dt><dd>{_e(rp.get('ref'))}: {_e(rp.get('ref_reason'))}</dd></dl>
           <h3>PMDco version declared at each tag</h3>
           <div class="tbl"><table><thead><tr><th>Tag</th><th>PMDco</th><th>Source</th><th>Where</th></tr></thead><tbody>{hist or '<tr><td colspan=4 class=muted>no tags</td></tr>'}</tbody></table></div>"""
     else:
         repo_html = f"<p>{_e(' '.join(rp.get('notes', [])) or 'No repository information used.')}</p>" + (
-            f'<p class="muted">Repository: <a href="{_e(rp["url"])}">{_e(rp["url"])}</a></p>' if rp.get("url") else "")
+            f'<p class="muted">Repository: {_a(rp["url"], _e(rp["url"]))}</p>' if rp.get("url") else "")
     notes = "".join(f"<li>{_e(n)}</li>" for n in rp.get("notes", []) if rp.get("odk"))
     body = f"""{tabs("detect", "../")}
 <header style="display:grid;gap:10px">
@@ -944,7 +1025,8 @@ def detect_html(did: str, r: dict, url: str, created: str) -> str:
     <dt>Checked</dt><dd>{_e(created)} · {r['seconds']} s</dd></dl>
   <div class="link"><input id="permalink" readonly value="{_e(url)}" aria-label="Permanent link">
     <a class="btn" href="{_e(did)}.json" style="background:transparent;color:var(--accent)">JSON</a></div>
-  {_reuse_bar("detect", did)}
+  {retention_note(r)}{_reuse_bar("detect", did)}
+  {delkey_box("d", did)}
 </header>
 {_light(c, r.get("recommendations", []), len(r.get("versions_known", [])))}
 <div class="card"><span class="eyebrow">Based on PMDco</span><div class="answer">{_e(c['answer'] or 'unknown')}</div>

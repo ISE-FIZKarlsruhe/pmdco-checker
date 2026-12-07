@@ -81,17 +81,18 @@ Results are stored in one folder per day (UTC), each result in a folder whose na
 so the newest is always last:
 
 ```
-reports/check/2026-12-03/2026-12-03T14-30-22-<id>/      compatibility checks (input, status, report.json, report.html)
+reports/check/2026-12-03/2026-12-03T14-30-22-<id>/      compatibility checks (input, status, report.json, meta.json)
 reports/practices/2026-12-03/2026-12-03T14-30-40-<id>/  good-practices checks (same files)
-reports/detect/2026-12-03/2026-12-03T14-31-05-<id>/   PMDco version detections (input, result.json, page.html)
+reports/detect/2026-12-03/2026-12-03T14-31-05-<id>/   PMDco version detections (input, result.json, meta.json)
 ```
 
 Links use only the id; the folder is looked up by it (the newest one, if a check was repeated after an error).
 Results in the earlier flat layout (`reports/<id>`) are moved into this structure when the app starts.
 
-Reports live under `/r/<id>`, `/p/<id>`, `/d/<id>` (HTML), with `.json` and (for queued checks) `/status`. The id is a hash of the uploaded bytes plus the reference
-set and checker code, so the same file always gets the same link and a link never changes its content. When the
-reference data or the code changes, new uploads get new ids; old reports stay as they were.
+Reports live under `/r/<id>`, `/p/<id>`, `/d/<id>` (HTML), with `.json` and (for queued checks) `/status`. Every
+check gets its own random id. Pages are rendered from the stored JSON on every request. Above each check button the
+user chooses how long the report is kept (24 hours by default, up to unlimited); expired reports are removed
+automatically, and the creator gets a link to delete a report earlier.
 
 ## Logo
 

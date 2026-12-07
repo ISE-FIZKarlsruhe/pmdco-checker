@@ -25,4 +25,7 @@ RUN K=$(python -c "from checker.config import konclude_binary; print(konclude_bi
 ENV CHECKER_ROOT=/app CHECKER_REPORTS=/reports
 VOLUME ["/reports", "/app/data/cache"]
 EXPOSE 8000
-CMD ["uvicorn", "checker.web:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]
+# behind the reverse proxy: take the client address from X-Forwarded-For, but only from the proxy
+# (set FORWARDED_ALLOW_IPS to the proxy's address, or "*" if port 8000 is reachable from the proxy only)
+ENV FORWARDED_ALLOW_IPS=127.0.0.1
+CMD ["uvicorn", "checker.web:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--proxy-headers", "--no-server-header"]

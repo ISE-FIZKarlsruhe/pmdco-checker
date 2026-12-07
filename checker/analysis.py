@@ -612,14 +612,18 @@ def _check_version(up_set: set, tested: list) -> str:
 
 
 def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None, source_url: str = "",
-        declared_version: str = "", mode: str = "compat", only_aos: set | None = None) -> dict:
+        declared_version: str = "", mode: str = "compat", only_aos: set | None = None,
+        known_fits: list | None = None, own_nt_path: Path | None = None) -> dict:
     """progress(message, fraction, steps) is called whenever something happens: message describes what runs now,
     steps is the log of completed steps (shown live on the progress page and kept in the report).
 
     mode "practices": good practices, checked on the PMDco version the ontology is built on (design issues).
     mode "compat": which PMDco versions the ontology fits, and how it combines with the reference ontologies.
     mode "versions": the PMDco versions only (used for the reference ontologies themselves).
-    only_aos: compare only with these reference ontologies (used for the matrix of the reference ontologies)."""
+    only_aos: compare only with these reference ontologies (used for the matrix of the reference ontologies).
+    known_fits: the PMDco versions the ontology is known to fit (a reference ontology: aos.json); the per-version
+      tests are then skipped. own_nt_path: reason with this prepared file (a reference ontology's data/aos/<id>.nt,
+      the same bytes its partners use, so reasoner results are shared through the cache)."""
     from .detect import detect as detect_version, version_key
     t0 = time.time()
     ref = reference()
@@ -658,7 +662,7 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
     strip = meta.pop("_strip")
     for st in prep_steps:
         log(st)
-    own_nt = workdir / "own.nt"
+    own_nt = own_nt_path if own_nt_path is not None else workdir / "own.nt"
     own_entities = {s for s in own.subjects(RDF.type, None) if isinstance(s, URIRef) and s not in ref.terms
                     and not is_pmd(s) and not str(s).startswith(BUILTIN)}
     own_classes = {s for s in own_entities if (s, RDF.type, OWL.Class) in own}
@@ -700,6 +704,10 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
             + (" (the version the ontology is built on)." if check_v in up_set else
                f" (the first tested release at or after {up_version})." if up_set else
                " (the newest version, because the version the ontology is built on is not known)."))
+    elif known_fits is not None:
+        versions = []
+        log(f"The ontology is known to fit PMDco {', '.join(known_fits) or '(no tested version)'}; the per-version "
+            f"tests are skipped.")
     else:
         versions = tested
         log(f"Testing against PMDco {', '.join(tested)}: for each version, every PMDco term the ontology refers to is "
@@ -832,7 +840,7 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
                    f"have" if extra else "")
                 + (f" ({_plural(x['own_problems'], 'own problem')} occur on every version; see Good practices)"
                    if x["own_problems"] and x["fits"] else "") + ".")
-    fits = [v for v in results if results[v]["fits"]]
+    fits = [v for v in results if results[v]["fits"]] if known_fits is None else list(known_fits)
 
     if mode == "versions":
         return {"meta": meta, "steps": steps, "versions": results, "fits": fits, "pmdco_version": up_version,

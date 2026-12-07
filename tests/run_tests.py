@@ -8,6 +8,7 @@ Exit code 0 if every test passes. Uses only the Python standard library.
 """
 import argparse
 import json
+import re
 import sys
 import time
 import urllib.error
@@ -33,12 +34,16 @@ def upload(base: str, path: Path, endpoint: str = "check", fields: dict | None =
         def redirect_request(self, *a, **k):
             return None
     try:
-        urllib.request.build_opener(NoRedirect).open(req, timeout=120)
+        r = urllib.request.build_opener(NoRedirect).open(req, timeout=300)
     except urllib.error.HTTPError as e:
         if e.code == 303:
             return e.headers["Location"].rstrip("/").split("/")[-1]
         raise
-    raise RuntimeError("no redirect after upload")
+    # the answer is a hand-over page that passes the deletion key to the browser and names the result
+    m = re.search(r'data-url="[a-z]/([0-9a-f]{16})"', r.read().decode("utf-8", "replace"))
+    if not m:
+        raise RuntimeError("no result link after upload")
+    return m.group(1)
 
 
 def get_json(url: str):
