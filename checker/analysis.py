@@ -14,7 +14,7 @@ from rdflib.namespace import DCTERMS, OWL, RDF, RDFS, SKOS
 from .config import CACHE, DATA, PAIR_BASE, PMDCO_ARCHIVE, PMDCO_VERSIONS, UNRELEASED
 from .owl import (BUILTIN, CLASS_OBJ, ENTITY, LIST_PREDS, PMD, REPLACED_BY, declare_missing, entity_kinds,
                   is_pmd, label_of, labels_by_entity, load, logical_keys, pmd_axiom_keys, strip_bundled,
-                  strip_imports, _closure, canon, is_logical, annotation_index, is_assertion, LOGICAL)
+                  strip_imports, _closure, canon, is_logical, annotation_index, is_assertion, LOGICAL, OBO)
 from .reasoner import NOTHING, THING, Hierarchy, classify
 
 RANK = {"incoherent": 5, "broken": 4, "changes core": 3, "no pmdco": 2, "warnings": 2, "compatible": 1, "error": 6}
@@ -578,13 +578,18 @@ def entailed_by_pmdco(ref, own: Graph, axioms: list, v: str, workdir: Path) -> s
 
 
 def own_namespaces(ontology_iri: str, own_entities: set, g: Graph | None = None) -> set:
-    """The ontology's own namespaces: the ontology IRI (with / and #) and the most common namespace of the terms the
-    file labels itself (merely declared or reused terms do not count, so many reused external terms cannot make an
-    external namespace "own")."""
+    """The ontology's own namespaces: derived from the ontology IRI (with /, # and _), plus the most common namespace
+    of the terms the file labels itself, if it is on the same host as the ontology IRI (or there is no ontology IRI).
+    Bundled third-party ontologies often have more labelled terms than the ontology itself, so the most common
+    namespace alone is not reliable."""
+    from urllib.parse import urlparse
     out = set()
     if ontology_iri:
         base = ontology_iri.rstrip("/#")
         out |= {base + "/", base + "#", base + "_"}
+        if base.endswith((".owl", ".ttl", ".rdf")):
+            stem = base.rsplit(".", 1)[0]
+            out |= {stem + "/", stem + "#", stem + "_"}
     ns = defaultdict(int)
     labelled = {x for x in own_entities if g is None or (x, RDFS.label, None) in g or (x, SKOS.prefLabel, None) in g}
     for x in labelled:
@@ -592,8 +597,10 @@ def own_namespaces(ontology_iri: str, own_entities: set, g: Graph | None = None)
         cut = max(x.rfind("#"), x.rfind("/"))
         if cut > 8:
             ns[x[:cut + 1]] += 1
-    if ns:
-        out.add(max(ns, key=ns.get))
+    host = urlparse(ontology_iri).hostname if ontology_iri else None
+    candidates = {k: v for k, v in ns.items() if host is None or urlparse(k).hostname == host}
+    if candidates:
+        out.add(max(candidates, key=candidates.get))
     return out
 
 
@@ -974,7 +981,21 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
               [stmt(x) + [f" (in PMDco {', '.join(x.get('versions') or ['another version'])})"] for x in ov])
         issue("ann_override", "medium", "Overrides PMDco labels or definitions", len(strip["overrides"]),
               [stmt(x) + [" (PMDco: " + "; ".join(x["pmdco"]) + ")"] for x in sorted(strip["overrides"], key=key)])
-        upper = sorted((x for x in strip["kept"] if not is_pmd(x["s"])), key=key)
+        # own axioms on upper-level terms: only those that involve nothing but terms PMDco ships (PMDco, BFO, RO, IAO,
+        # OBI, …) and own terms (a different upper-level version, or a change by the ontology itself). Axioms that
+        # involve terms PMDco does not ship (NFDIcore, SKOS, UO, COB, …) are those ontologies' own definitions, bundled
+        # with the file: they stay in the reasoning but are not reported.
+        def third_party(n):
+            nodes = [n] if not isinstance(n, BNode) else [x for t in _closure(own, n, [], set()) for x in (t[1], t[2])]
+            return any(isinstance(x, URIRef) and not str(x).startswith(BUILTIN) and not is_pmd(x)
+                       and x not in ref.terms and not any(str(x).startswith(n_) for n_ in own_ns)
+                       for x in nodes)
+        upper_all = [x for x in strip["kept"] if not is_pmd(x["s"])]
+        upper = sorted((x for x in upper_all if not (third_party(x["s"]) or third_party(x["o"]))), key=key)
+        if len(upper_all) > len(upper):
+            log(f"{_plural(len(upper_all) - len(upper), 'axiom')} on upper-level terms come from other ontologies "
+                f"bundled with the file (they involve terms of other namespaces); they are reasoned with but not "
+                f"reported.")
         issue("upper", "medium", "Own axioms on upper-level terms (BFO, RO, IAO, OBI, …)", len(upper),
               [stmt(x) for x in upper])
         issue("duplicates", "medium", "Own terms that duplicate PMDco terms", len(dup_pmdco),
