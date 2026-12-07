@@ -15,6 +15,15 @@ permanent link, and every result page can run the other tools on the same file (
   disjointness, domains and ranges via one extra reasoner run with test classes; property hierarchy axioms against
   PMDco's stated property hierarchy). Axioms that follow from PMDco are a recommendation: "restates what PMDco
   already says" (low).
+  Further rules: if the version an ontology is built on is known, only that version's statements count as the bundled
+  PMDco copy; statements that only other versions contain are kept and reported ("Contains PMDco statements from
+  another version", medium). Equivalences, inverses and superclass links between PMDco terms and external ontologies
+  (neither PMDco, its upper-level terms, nor the ontology's own namespace) are reported ("Links PMDco terms with
+  external ontologies", medium); equivalences with own terms are fine unless they lead to a contradiction. Statements
+  about PMDco individuals are kept and reasoned with, and only reported when they refer to external ontologies.
+  General (anonymous) axioms over PMDco terms go through the same entailment test as named ones. Own labels or
+  definitions in a language PMDco covers are "Overrides PMDco labels or definitions" (medium); added translations and
+  annotations are listed for information. Class expressions are shown in Manchester style ("p some C").
   About a minute (one reasoner run).
 * **3 · Compatibility** (`/check` → `/r/<id>`): with which PMDco versions and which other ontologies can it be used?
   A few minutes.

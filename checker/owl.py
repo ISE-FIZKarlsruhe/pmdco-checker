@@ -237,7 +237,7 @@ def strip_bundled(g: Graph, pmdco_terms: set, known: set, other: set | None = No
                 g.remove(t)
     gcis = []
     for b in root_bnodes(g):
-        if (b, RDF.type, OWL.Axiom) in g:
+        if (b, RDF.type, OWL.Axiom) in g or (b, RDF.first, None) in g:  # axiom annotations, stray RDF lists
             continue
         trs = _closure(g, b, [], set())
         iris = {x for t in trs for x in (t[1], t[2]) if isinstance(x, URIRef) and not str(x).startswith(BUILTIN)}

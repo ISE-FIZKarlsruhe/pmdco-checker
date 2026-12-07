@@ -9,7 +9,7 @@ from pathlib import Path
 
 from rdflib import BNode, Graph, Literal, URIRef
 from rdflib.collection import Collection
-from rdflib.namespace import DCTERMS, OWL, RDF, RDFS
+from rdflib.namespace import DCTERMS, OWL, RDF, RDFS, SKOS
 
 from .config import CACHE, DATA, PAIR_BASE, PMDCO_ARCHIVE, PMDCO_VERSIONS, UNRELEASED
 from .owl import (BUILTIN, CLASS_OBJ, ENTITY, LIST_PREDS, PMD, REPLACED_BY, declare_missing, entity_kinds,
@@ -188,7 +188,9 @@ class Reference:
         return nt
 
     def label(self, iri, *extra) -> str:
-        for g in list(extra) + [self.versions[v]["graph"] for v in reversed(list(self.versions))]:
+        """The label of a term: PMDco's own label for PMDco terms (an ontology may override it), else the first found."""
+        pmdco = [self.versions[v]["graph"] for v in reversed(list(self.versions))]
+        for g in (pmdco + list(extra) if iri in self.terms else list(extra) + pmdco):
             l = label_of(g, iri)
             if l:
                 return l
@@ -575,14 +577,17 @@ def entailed_by_pmdco(ref, own: Graph, axioms: list, v: str, workdir: Path) -> s
     return entailed
 
 
-def own_namespaces(ontology_iri: str, own_entities: set) -> set:
-    """The ontology's own namespaces: the ontology IRI (with / and #) and the most common namespace of its terms."""
+def own_namespaces(ontology_iri: str, own_entities: set, g: Graph | None = None) -> set:
+    """The ontology's own namespaces: the ontology IRI (with / and #) and the most common namespace of the terms the
+    file labels itself (merely declared or reused terms do not count, so many reused external terms cannot make an
+    external namespace "own")."""
     out = set()
     if ontology_iri:
         base = ontology_iri.rstrip("/#")
         out |= {base + "/", base + "#", base + "_"}
     ns = defaultdict(int)
-    for x in own_entities:
+    labelled = {x for x in own_entities if g is None or (x, RDFS.label, None) in g or (x, SKOS.prefLabel, None) in g}
+    for x in labelled:
         x = str(x)
         cut = max(x.rfind("#"), x.rfind("/"))
         if cut > 8:
@@ -875,7 +880,7 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
         issue("contradiction", "high", f"Contradicts PMDco {ref_v}", len(contra), contra)
         # own statements about PMDco terms, sorted out (see DESIGN_WHY): external links, local equivalences (fine),
         # and the rest, which either already follows from PMDco (restated) or changes the meaning of the terms
-        own_ns = own_namespaces(meta["ontology_iri"], own_entities)
+        own_ns = own_namespaces(meta["ontology_iri"], own_entities, own)
 
         def external(x):
             return (isinstance(x, URIRef) and not str(x).startswith(BUILTIN) and x not in ref.terms and not is_pmd(x)
@@ -886,7 +891,13 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
                 return any(external(x) for t in _closure(own, n, [], set()) for x in (t[1], t[2]))
             return external(n)
 
+        ann_text = {RDFS.label: "has the label", RDFS.comment: "has the comment", SKOS.definition: "has the definition",
+                    URIRef("http://purl.obolibrary.org/obo/IAO_0000115"): "has the definition",
+                    SKOS.prefLabel: "has the preferred label", SKOS.altLabel: "has the alternative label"}
+
         def stmt(x):  # an item of strip_bundled as readable parts
+            if x["p"] in ann_text:
+                return [term(x["s"]), f" {ann_text[x['p']]} "] + expr(own, x["o"], term)
             if x["p"] == RDF.type:
                 return [term(x["s"]), " is a "] + expr(own, x["o"], term)
             pred = str(x["p"]).split("#")[-1].split("/")[-1]

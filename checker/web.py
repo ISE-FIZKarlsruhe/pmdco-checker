@@ -72,7 +72,10 @@ def _read_status(kind, rid) -> dict:
 
 
 def _write_status(kind, rid, **kw):
-    """Atomic update: readers never see a half-written file."""
+    """Atomic update: readers never see a half-written file. Does nothing if the result folder no longer exists
+    (e.g. deleted from outside while the check runs)."""
+    if store.find(kind, rid) is None:
+        return
     with _status_lock:
         st = _load_status(kind, rid)
         st.update(kw)
@@ -108,8 +111,11 @@ def worker():
             _write_status(kind, rid, state="done", progress=1.0, message="Done")
         except Exception as e:
             msg = str(e) if isinstance(e, ValueError) else f"Internal error: {type(e).__name__}: {e}"
-            (d / "error.log").write_text(traceback.format_exc())
-            _write_status(kind, rid, state="error", message=msg)
+            try:  # the folder may have been deleted from outside; the worker must go on with the next job
+                (d / "error.log").write_text(traceback.format_exc())
+                _write_status(kind, rid, state="error", message=msg)
+            except Exception:
+                traceback.print_exc()
         finally:
             JOBS.task_done()
 
