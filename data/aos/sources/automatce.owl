@@ -16,9 +16,10 @@
      xmlns:swrl="http://www.w3.org/2003/11/swrl#"
      xmlns:void="http://rdfs.org/ns/void#"
      xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:terms="http://purl.org/dc/terms/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="https://w3id.org/pmd/automatce/automatce-full.owl">
-        <owl:versionIRI rdf:resource="https://w3id.org/pmd/automatce/releases/2026-06-19/automatce-full.owl"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/pmd/automatce/1.0.0"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0003-0473-0070"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0003-0744-8855"/>
         <dc:contributor rdf:resource="https://orcid.org/0009-0003-1503-4422"/>
@@ -30,7 +31,8 @@
         <dc:description>Application ontology for automotive circular-economy product, material, sustainability, usage, dismantling, engineering and transactional data aligned to PMDCore and BFO 2020.</dc:description>
         <dc:license rdf:resource="https://w3id.org/pmd/automatce.owl#CC-BY-4.0"/>
         <dc:title>Automotive Circular Economy Ontology</dc:title>
-        <owl:versionInfo>2026-06-19</owl:versionInfo>
+        <owl:versionInfo>2026-05-28</owl:versionInfo>
+        <owl:versionInfo>1.0.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -51,10 +53,34 @@
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115">
         <obo:IAO_0000115 xml:lang="en">The official OBI definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions.</obo:IAO_0000115>
         <obo:IAO_0000115 xml:lang="en">The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions.</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">definition</rdfs:label>
         <rdfs:label>definition</rdfs:label>
+        <rdfs:label xml:lang="en">definition</rdfs:label>
         <rdfs:label>textual definition</rdfs:label>
     </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/contributor -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/contributor"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/description"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/license"/>
     
 
 
@@ -63,9 +89,15 @@
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/source">
         <rdfs:comment xml:lang="en-us">A reference to a resource from which the present resource
          is derived.</rdfs:comment>
-        <rdfs:label xml:lang="en-us">Source</rdfs:label>
         <rdfs:label>Source</rdfs:label>
+        <rdfs:label xml:lang="en-us">Source</rdfs:label>
     </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/title"/>
     
 
 
@@ -119,8 +151,8 @@
     <!-- http://www.w3.org/2000/01/rdf-schema#label -->
 
     <owl:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#label">
-        <rdfs:label xml:lang="en">label</rdfs:label>
         <rdfs:label>label</rdfs:label>
+        <rdfs:label xml:lang="en">label</rdfs:label>
     </owl:AnnotationProperty>
     
 
@@ -200,12 +232,6 @@
     
 
 
-    <!-- http://www.w3.org/2000/01/rdf-schema#Literal -->
-
-    <rdfs:Datatype rdf:about="http://www.w3.org/2000/01/rdf-schema#Literal"/>
-    
-
-
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -262,32 +288,6 @@
         <rdfs:label xml:lang="en">realizes</rdfs:label>
         <skos:definition xml:lang="en">(Elucidation) realizes is a relation between a process b and realizable entity c such that c inheres in some d &amp; for all t, if b has participant d then c exists &amp; the type instantiated by b is correlated with the type instantiated by c</skos:definition>
         <skos:example xml:lang="en">A balding process realizes a disposition to go bald; a studying process realizes a student role; a process of pumping blood realizes the pumping function of a heart</skos:example>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/BFO_0000066 -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000066">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000015"/>
-                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000035"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000029"/>
-                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000040"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:range>
-        <rdfs:label xml:lang="en">occurs in</rdfs:label>
-        <skos:definition xml:lang="en">b occurs in c =Def b is a process or a process boundary &amp; c is a material entity or site &amp; there exists a spatiotemporal region r &amp; b occupies spatiotemporal region r &amp; for all time t, if b exists at t then c exists at t &amp; there exist spatial regions s and s&apos; where b spatially projects onto s at t &amp; c occupies spatial region s&apos; at t &amp; s is a continuant part of s&apos; at t</skos:definition>
-        <skos:example xml:lang="en">A process of digestion occurs in the interior of an organism; a process of loading artillery rounds into a tank cannon occurs in the interior of the tank</skos:example>
     </owl:ObjectProperty>
     
 
@@ -1704,7 +1704,6 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/COB_0000082">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
-        <owl:disjointWith rdf:resource="https://w3id.org/pmd/co/PMD_0025009"/>
         <obo:IAO_0000115 xml:lang="en">A process that is initiated by an agent who intends to carry out a plan to achieve an objective through one or more actions as described in a plan specification.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">planned process</rdfs:label>
     </owl:Class>
@@ -2207,22 +2206,6 @@ Request that IAO either clarify these or change definitions not to use them</rdf
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
         <obo:IAO_0000115 xml:lang="en">A value specification that is specifies one category out of a fixed number of nominal categories</obo:IAO_0000115>
         <rdfs:label>categorical value specification</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/OBI_0001931 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/OBI_0001931">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0001937"/>
-                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">A value specification that consists of two parts: a numeral and a unit label</obo:IAO_0000115>
-        <rdfs:label>scalar value specification</rdfs:label>
     </owl:Class>
     
 
@@ -5653,200 +5636,6 @@ Request that IAO either clarify these or change definitions not to use them</rdf
     
 
 
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010358 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010358">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000104"/>
-        <rdfs:label xml:lang="en">bill of materials</rdfs:label>
-        <skos:altLabel xml:lang="en">BOM</skos:altLabel>
-        <skos:definition xml:lang="en">A plan specification that prescribes the material components and the quantities required to manufacture a product.</skos:definition>
-        <skos:example xml:lang="en">The bill of materials of a belt tensioner, listing each required component and its quantity.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010359 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010359">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <rdfs:label xml:lang="en">bom position</rdfs:label>
-        <skos:altLabel xml:lang="en">BOM item</skos:altLabel>
-        <skos:definition xml:lang="en">An information content entity that is about a required component of an assembly and states the quantity and item number of that requirement.</skos:definition>
-        <skos:example xml:lang="en">Position 0010 of a belt tensioner bill of materials, requiring one bracket.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010360 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010360">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <rdfs:label xml:lang="en">material master record</rdfs:label>
-        <skos:definition xml:lang="en">An information content entity that is about a material at a plant and records its type, status, classification, base quantity, and weights.</skos:definition>
-        <skos:example xml:lang="en">The plant 1001 master record of a steering component.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010361 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010361">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <rdfs:label xml:lang="en">alternative item group</rdfs:label>
-        <skos:definition xml:lang="en">An information content entity that groups the bill of materials positions which may substitute for one another to satisfy a single component requirement.</skos:definition>
-        <skos:example xml:lang="en">A group holding two interchangeable fasteners ranked by usage probability.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010362 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010362">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0020000"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:string.</rdfs:comment>
-        <rdfs:label xml:lang="en">product hierarchy node</rdfs:label>
-        <skos:definition xml:lang="en">An identifier that denotes the product hierarchy class to which a material is assigned.</skos:definition>
-        <skos:example xml:lang="en">The product hierarchy code 0846194007 of a belt tensioner.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010363 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010363">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0020000"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:string.</rdfs:comment>
-        <rdfs:label xml:lang="en">material group</rdfs:label>
-        <skos:definition xml:lang="en">An identifier that denotes the material group, or commodity class, to which a material belongs.</skos:definition>
-        <skos:example xml:lang="en">A material group code grouping metal stamping parts.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010364 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010364">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0020000"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:string.</rdfs:comment>
-        <rdfs:label xml:lang="en">product segment</rdfs:label>
-        <skos:definition xml:lang="en">An identifier that denotes the functional product segment of a material.</skos:definition>
-        <skos:example xml:lang="en">The segment 020000 Belt Tensioner of a material.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010365 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010365">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020133"/>
-        <rdfs:label xml:lang="en">gross mass</rdfs:label>
-        <skos:definition xml:lang="en">A mass of a material entity that includes the mass of its packaging.</skos:definition>
-        <skos:example xml:lang="en">The gross mass of one packaged component.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010366 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010366">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020133"/>
-        <rdfs:label xml:lang="en">net mass</rdfs:label>
-        <skos:definition xml:lang="en">A mass of a material entity that excludes the mass of its packaging.</skos:definition>
-        <skos:example xml:lang="en">The net mass of one unpackaged component.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010367 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010367">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001930"/>
-        <rdfs:label xml:lang="en">procurement type specification</rdfs:label>
-        <skos:definition xml:lang="en">A categorical value specification that states whether a material is produced in-house or procured externally.</skos:definition>
-        <skos:example xml:lang="en">A procurement type whose value E denotes in-house production.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010368 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010368">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001931"/>
-        <rdfs:label xml:lang="en">unit conversion factor</rdfs:label>
-        <skos:definition xml:lang="en">A scalar value specification that states the factor for converting a quantity of a material from its base unit to another unit.</skos:definition>
-        <skos:example xml:lang="en">A factor of one kilogram per piece for a component.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010369 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010369">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000833"/>
-        <rdfs:label xml:lang="en">routing operation</rdfs:label>
-        <skos:altLabel xml:lang="en">production operation</skos:altLabel>
-        <skos:definition xml:lang="en">A manufacturing process that constitutes one step of a production routing and is performed at a work center.</skos:definition>
-        <skos:example xml:lang="en">Operation 0010, the packaging step of a belt tensioner routing.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010370 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010370">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000027"/>
-        <rdfs:label xml:lang="en">work center</rdfs:label>
-        <skos:definition xml:lang="en">An object aggregate of machines, equipment, or workers that provides production capacity and at which routing operations are performed.</skos:definition>
-        <skos:example xml:lang="en">An assembly work center comprising the machines and operators that join a belt tensioner.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010371 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010371">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001931"/>
-        <rdfs:label xml:lang="en">standard value</rdfs:label>
-        <skos:definition xml:lang="en">A scalar value specification that states a planned standard quantity of a routing operation for a given activity type, such as a setup, machine, or labour time.</skos:definition>
-        <skos:example xml:lang="en">A planned machine time of thirty seconds for an assembly operation.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010372 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010372">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001930"/>
-        <rdfs:label xml:lang="en">activity type</rdfs:label>
-        <skos:definition xml:lang="en">A categorical value specification that classifies a standard value of a routing operation by the kind of activity it quantifies, such as machine, labour, or setup.</skos:definition>
-        <skos:example xml:lang="en">An activity type that classifies a standard value as labour time.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010373 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010373">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <rdfs:label xml:lang="en">routing operation record</rdfs:label>
-        <skos:definition xml:lang="en">An information content entity that is about a routing operation and records its operation number, control key, and work center.</skos:definition>
-        <skos:example xml:lang="en">The routing record of operation 0010 with its control key and standard values.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010374 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010374">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <rdfs:label xml:lang="en">approved supplier assignment</rdfs:label>
-        <skos:altLabel xml:lang="en">source list entry</skos:altLabel>
-        <skos:definition xml:lang="en">An information content entity that is about a material and a supplier and records that the supplier is approved to provide that material.</skos:definition>
-        <skos:example xml:lang="en">A source list entry recording that supplier SHS is approved to provide a component.</skos:example>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0030000 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0030000">
@@ -6016,7 +5805,7 @@ granularity. At these coarser levels, the individual molecules cannot be differe
                 <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000950"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf rdf:nodeID="genid161"/>
+        <rdfs:subClassOf rdf:nodeID="genid154"/>
         <rdfs:comment xml:lang="en">A property is a material trait in terms of the kind and magnitude of response to a specific imposed stimulus. Generally, definitions of properties are made independent of material shape and size.
 (Callister, W.D., Rethwisch, D.G., Materials Science and Engineering, Wiley, 2014)
 
@@ -6028,7 +5817,7 @@ Extensive properties that depend on the object being tested rather than on the p
         <rdfs:label xml:lang="en">material property</rdfs:label>
         <skos:definition xml:lang="en">a disposition of a portion of matter that is realized in a compatible process and whose realization is grounded in the portions intensive qualities</skos:definition>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid161">
+    <owl:Restriction rdf:nodeID="genid154">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
         <owl:someValuesFrom>
             <owl:Class>
@@ -6045,7 +5834,7 @@ Extensive properties that depend on the object being tested rather than on the p
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/pmd/co/PMD_0000005"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid161"/>
+        <owl:annotatedTarget rdf:nodeID="genid154"/>
         <rdfs:comment xml:lang="en">Due to the duality of object and portion of matter this axiom can not be an equivalent class axiom.</rdfs:comment>
     </owl:Axiom>
     
@@ -6182,18 +5971,6 @@ Specific rates, e.g., tensile rate, cooling rate, etc. should be added as  subcl
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
         <rdfs:label xml:lang="en">mechanical process</rdfs:label>
         <skos:definition xml:lang="en">is a process in which forces, moments, or imposed displacements to objects or object aggregates occur and/or the equivalent (stresses, strains) to materials or portions of matter</skos:definition>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/co/PMD_0000524 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000524">
-        <owl:equivalentClass rdf:resource="https://w3id.org/pmd/log/LOG_1000132"/>
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000833"/>
-        <rdfs:label xml:lang="de">Assemblierungsprozess</rdfs:label>
-        <rdfs:label xml:lang="en">assembling process</rdfs:label>
-        <skos:definition xml:lang="en">An assembling process is a manufacturing process that mounts or demounts components.</skos:definition>
     </owl:Class>
     
 
@@ -7309,20 +7086,20 @@ The molar ratio of carbon dioxide to average atmosphere air is 420 ppm as of 202
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020131">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
-        <rdfs:subClassOf rdf:nodeID="genid328"/>
+        <rdfs:subClassOf rdf:nodeID="genid321"/>
         <owl:disjointWith rdf:resource="https://w3id.org/pmd/co/PMD_0020148"/>
         <rdfs:label xml:lang="en">intensive quality</rdfs:label>
         <skos:altLabel xml:lang="en">Point property</skos:altLabel>
         <skos:definition xml:lang="en">An intensive quality is a quality that inheres in only portion of matter and thus is independent of the bearers (system-) size.</skos:definition>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid328">
+    <owl:Restriction rdf:nodeID="genid321">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000080"/>
         <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000001"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/pmd/co/PMD_0020131"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid328"/>
+        <owl:annotatedTarget rdf:nodeID="genid321"/>
         <rdfs:comment xml:lang="en">Due to the duality of object and portion of matter this axiom can not be an equivalent class axiom.</rdfs:comment>
     </owl:Axiom>
     
@@ -7513,74 +7290,6 @@ The molar ratio of carbon dioxide to average atmosphere air is 420 ppm as of 202
     
 
 
-    <!-- https://w3id.org/pmd/co/PMD_0025009 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0025009">
-        <owl:equivalentClass>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000015"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000066"/>
-                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000001"/>
-                    </owl:Restriction>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0001028"/>
-                        <owl:someValuesFrom>
-                            <owl:Class>
-                                <owl:intersectionOf rdf:parseType="Collection">
-                                    <owl:Class>
-                                        <owl:unionOf rdf:parseType="Collection">
-                                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000016"/>
-                                            <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000005"/>
-                                        </owl:unionOf>
-                                    </owl:Class>
-                                    <owl:Restriction>
-                                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000054"/>
-                                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000950"/>
-                                    </owl:Restriction>
-                                </owl:intersectionOf>
-                            </owl:Class>
-                        </owl:someValuesFrom>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </owl:equivalentClass>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000066"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000001"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0001028"/>
-                <owl:someValuesFrom>
-                    <owl:Class>
-                        <owl:intersectionOf rdf:parseType="Collection">
-                            <owl:Class>
-                                <owl:unionOf rdf:parseType="Collection">
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000016"/>
-                                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000005"/>
-                                </owl:unionOf>
-                            </owl:Class>
-                            <owl:Restriction>
-                                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000054"/>
-                                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000950"/>
-                            </owl:Restriction>
-                        </owl:intersectionOf>
-                    </owl:Class>
-                </owl:someValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">material reacting process has always energy minimization as a driving force.</rdfs:comment>
-        <rdfs:label xml:lang="en">material reacting process</rdfs:label>
-        <skos:definition xml:lang="en">Material reacting process is a process which occurs in a portion of matter due to some of its disposition or behavioral material property which has realization in some  stimulating process. Both the material reacting process and stimulating process must be occurent parts of a planned process, if the planned process takes place.</skos:definition>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/pmd/co/PMD_0040001 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0040001">
@@ -7589,6 +7298,17 @@ The molar ratio of carbon dioxide to average atmosphere air is 420 ppm as of 202
         <rdfs:label xml:lang="en">length</rdfs:label>
         <skos:altLabel xml:lang="en">dimension</skos:altLabel>
         <skos:definition xml:lang="en">Length is a one dimensional size.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0040030 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0040030">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000029"/>
+        <rdfs:comment xml:lang="en">Bridge axiom for the PMD class stub referenced by the LOG import.</rdfs:comment>
+        <rdfs:label xml:lang="en">geospatial location</rdfs:label>
+        <skos:definition xml:lang="en">A site whose location is specified by geospatial, address, or administrative location information.</skos:definition>
     </owl:Class>
     
 
@@ -7938,16 +7658,6 @@ The molar ratio of carbon dioxide to average atmosphere air is 420 ppm as of 202
     
 
 
-    <!-- https://w3id.org/pmd/log/LOG_1000004 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/log/LOG_1000004">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/log/LOG_1000000"/>
-        <rdfs:label xml:lang="en">purchase order</rdfs:label>
-        <skos:definition xml:lang="en-us">agreement between a buyer and a vendor (supplier) that that contains a set of commitments on the buyer and the vendeor</skos:definition>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/pmd/log/LOG_1000005 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/log/LOG_1000005">
@@ -8042,6 +7752,26 @@ The molar ratio of carbon dioxide to average atmosphere air is 420 ppm as of 202
     <!-- https://w3id.org/pmd/log/LOG_1000009 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/log/LOG_1000009">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/log/LOG_1000008"/>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0040030"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000219"/>
+                                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/OBI_0000245"/>
+                            </owl:Restriction>
+                        </owl:unionOf>
+                    </owl:Class>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0000004"/>
+                        <owl:hasValue rdf:resource="https://w3id.org/pmd/co/PMD_0040128"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/log/LOG_1000008"/>
         <rdfs:label xml:lang="en">global location number</rdfs:label>
         <skos:definition xml:lang="en-us">identifer that uniquely identifies a business organization or a geospatial location and complies with GS1 GLN coding scheme</skos:definition>
@@ -9447,16 +9177,6 @@ The molar ratio of carbon dioxide to average atmosphere air is 420 ppm as of 202
     
 
 
-    <!-- https://w3id.org/pmd/log/LOG_1000077 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/log/LOG_1000077">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/log/LOG_1000085"/>
-        <rdfs:label xml:lang="en">supply chain node role</rdfs:label>
-        <skos:definition>location role held by a geospatial site when it is the site some supply chain process</skos:definition>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/pmd/log/LOG_1000078 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/log/LOG_1000078">
@@ -9652,16 +9372,6 @@ The molar ratio of carbon dioxide to average atmosphere air is 420 ppm as of 202
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000023"/>
         <rdfs:label xml:lang="en">traceable resource unit role</rdfs:label>
         <skos:definition xml:lang="en-us">role held by a number of uniquely identified material entities when they participate in some supply chain processes or production processes while some agent observes them and collects information about them for future retrieval</skos:definition>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/log/LOG_1000085 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/log/LOG_1000085">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000023"/>
-        <rdfs:label xml:lang="en">location role</rdfs:label>
-        <skos:definition xml:lang="en-us">role held by a geospatial site when it is the location of some material entity at some time or the site of some process</skos:definition>
     </owl:Class>
     
 
@@ -10128,50 +9838,6 @@ The molar ratio of carbon dioxide to average atmosphere air is 420 ppm as of 202
         </rdfs:subClassOf>
         <rdfs:label xml:lang="en">business process</rdfs:label>
         <skos:definition xml:lang="en-us">planned process which is prescribed by a plan specification with one or more objectives specified by a business organization</skos:definition>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/log/LOG_1000132 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/log/LOG_1000132">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000833"/>
-        <rdfs:subClassOf>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002233"/>
-                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/log/LOG_1000028"/>
-                    </owl:Restriction>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002234"/>
-                        <owl:someValuesFrom>
-                            <owl:Class>
-                                <owl:intersectionOf rdf:parseType="Collection">
-                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000027"/>
-                                    <owl:Restriction>
-                                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002351"/>
-                                        <owl:someValuesFrom>
-                                            <owl:Class>
-                                                <owl:intersectionOf rdf:parseType="Collection">
-                                                    <rdf:Description rdf:about="https://w3id.org/pmd/log/LOG_1000028"/>
-                                                    <owl:Restriction>
-                                                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002352"/>
-                                                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000833"/>
-                                                    </owl:Restriction>
-                                                </owl:intersectionOf>
-                                            </owl:Class>
-                                        </owl:someValuesFrom>
-                                    </owl:Restriction>
-                                </owl:intersectionOf>
-                            </owl:Class>
-                        </owl:someValuesFrom>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </rdfs:subClassOf>
-        <rdfs:label xml:lang="en">assembly process</rdfs:label>
-        <skos:definition xml:lang="en-us">manufacturing process in which a number of material components are physically connected to each other to form an assembly</skos:definition>
     </owl:Class>
     
 

@@ -217,7 +217,9 @@ def index():
 @app.get("/aos", response_class=HTMLResponse)
 def aos_dashboard():
     p = DATA / "aos" / "matrix.json"
-    return aos_html(analysis.reference().describe(), json.loads(p.read_text()) if p.exists() else {})
+    ref = analysis.reference()
+    matrix = json.loads(p.read_text()) if p.exists() else {}
+    return aos_html(ref.describe(), matrix, analysis.uplift_from_matrix(ref, matrix))
 
 
 @app.get("/check", response_class=HTMLResponse)

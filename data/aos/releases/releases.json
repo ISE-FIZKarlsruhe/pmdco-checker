@@ -1,0 +1,235 @@
+{
+ "automatce": {
+  "repo": "materialdigital/automatce",
+  "current_source": "https://raw.githubusercontent.com/materialdigital/automatce/refs/heads/main/automatce-full.owl",
+  "releases": [
+   {
+    "tag": "v1.0.0",
+    "date": "2026-06-09",
+    "how": "release file",
+    "url": "https://github.com/materialdigital/automatce/releases/download/v1.0.0/automatce-full.owl",
+    "file": "data/aos/releases/automatce/v1.0.0/automatce-full.owl",
+    "bytes": 636701,
+    "same_as_current": false,
+    "pmdco": "3.0.0",
+    "basis": "declared"
+   }
+  ]
+ },
+ "cryo": {
+  "repo": "materialdigital/crystallography-subdomain-ontology",
+  "current_source": "https://raw.githubusercontent.com/materialdigital/crystallography-subdomain-ontology/refs/heads/main/cryo-full.owl",
+  "releases": []
+ },
+ "cto": {
+  "repo": "materialdigital/creep-testing-ontology",
+  "current_source": "https://raw.githubusercontent.com/materialdigital/creep-testing-ontology/refs/heads/main/cto-full.ttl",
+  "releases": [
+   {
+    "tag": "1.0.0",
+    "date": "2026-06-24",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/materialdigital/creep-testing-ontology/1.0.0/cto-full.owl",
+    "file": "data/aos/releases/cto/1.0.0/cto-full.owl",
+    "bytes": 1312547,
+    "same_as_current": false,
+    "pmdco": "3.0.0",
+    "basis": "declared"
+   }
+  ]
+ },
+ "digitrubber": {
+  "repo": "TIBHannover/DIGIT-RUBBER",
+  "current_source": "https://github.com/TIBHannover/DIGIT-RUBBER/blob/main/digitrubber-full.owl",
+  "releases": [
+   {
+    "tag": "v2023-Sep-26",
+    "date": "2023-09-26",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/TIBHannover/DIGIT-RUBBER/v2023-Sep-26/digitrubber-full.owl",
+    "file": "data/aos/releases/digitrubber/v2023-Sep-26/digitrubber-full.owl",
+    "bytes": 1466859,
+    "same_as_current": false,
+    "pmdco": null,
+    "basis": "none"
+   },
+   {
+    "tag": "v2024-Feb-16",
+    "date": "2024-02-16",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/TIBHannover/DIGIT-RUBBER/v2024-Feb-16/digitrubber-full.owl",
+    "file": "data/aos/releases/digitrubber/v2024-Feb-16/digitrubber-full.owl",
+    "bytes": 1466859,
+    "same_as_current": false,
+    "pmdco": null,
+    "basis": "none"
+   },
+   {
+    "tag": "v2025-Apr-01",
+    "date": "2025-04-02",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/TIBHannover/DIGIT-RUBBER/v2025-Apr-01/digitrubber-full.owl",
+    "file": "data/aos/releases/digitrubber/v2025-Apr-01/digitrubber-full.owl",
+    "bytes": 1270468,
+    "same_as_current": false,
+    "pmdco": null,
+    "basis": "none"
+   },
+   {
+    "tag": "v2025-May-07",
+    "date": "2025-05-07",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/TIBHannover/DIGIT-RUBBER/v2025-May-07/digitrubber-full.owl",
+    "file": "data/aos/releases/digitrubber/v2025-May-07/digitrubber-full.owl",
+    "bytes": 2064997,
+    "same_as_current": false,
+    "pmdco": "3.0.0-alpha1 / 3.0.0-alpha2 / 3.0.0-alpha3",
+    "basis": "derived"
+   },
+   {
+    "tag": "v2025-Oct-22",
+    "date": "2025-10-22",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/TIBHannover/DIGIT-RUBBER/v2025-Oct-22/digitrubber-full.owl",
+    "file": "data/aos/releases/digitrubber/v2025-Oct-22/digitrubber-full.owl",
+    "bytes": 2061483,
+    "same_as_current": false,
+    "pmdco": "3.0.0-alpha1 / 3.0.0-alpha2 / 3.0.0-alpha3",
+    "basis": "derived"
+   },
+   {
+    "tag": "v2025-Oct-22_Final",
+    "date": "2025-10-22",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/TIBHannover/DIGIT-RUBBER/v2025-Oct-22_Final/digitrubber-full.owl",
+    "file": "data/aos/releases/digitrubber/v2025-Oct-22_Final/digitrubber-full.owl",
+    "bytes": 1960260,
+    "same_as_current": false,
+    "pmdco": "3.0.0-alpha3 / 3.0.0-alpha4",
+    "basis": "derived"
+   },
+   {
+    "tag": "v2026-03",
+    "date": "2026-03-13",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/TIBHannover/DIGIT-RUBBER/v2026-03/digitrubber-full.owl",
+    "file": "data/aos/releases/digitrubber/v2026-03/digitrubber-full.owl",
+    "bytes": 2206762,
+    "same_as_current": false,
+    "pmdco": "3.0.0-dev",
+    "basis": "declared"
+   },
+   {
+    "tag": "v2026-05",
+    "date": "2026-05-18",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/TIBHannover/DIGIT-RUBBER/v2026-05/digitrubber-full.owl",
+    "file": "data/aos/releases/digitrubber/v2026-05/digitrubber-full.owl",
+    "bytes": 2137659,
+    "same_as_current": true,
+    "pmdco": "3.0.0-dev",
+    "basis": "declared"
+   }
+  ]
+ },
+ "hto": {
+  "repo": "materialdigital/heat-treatment-application-ontology",
+  "current_source": "https://raw.githubusercontent.com/materialdigital/heat-treatment-application-ontology/refs/heads/main/hto-full.owl",
+  "releases": [
+   {
+    "tag": "v3.0.0",
+    "date": "2026-07-10",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/materialdigital/heat-treatment-application-ontology/v3.0.0/hto-full.owl",
+    "file": "data/aos/releases/hto/v3.0.0/hto-full.owl",
+    "bytes": 340411,
+    "same_as_current": true,
+    "pmdco": "3.0.0",
+    "basis": "declared"
+   }
+  ]
+ },
+ "log": {
+  "repo": "materialdigital/logistics-application-ontology",
+  "current_source": "https://github.com/materialdigital/logistics-application-ontology/releases/download/v1.0.2/log-full.ttl",
+  "releases": [
+   {
+    "tag": "v1.0.0",
+    "date": "2026-04-17",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/materialdigital/logistics-application-ontology/v1.0.0/log-full.owl",
+    "file": "data/aos/releases/log/v1.0.0/log-full.owl",
+    "bytes": 1138735,
+    "same_as_current": false,
+    "pmdco": "3.0.0",
+    "basis": "declared"
+   },
+   {
+    "tag": "v1.0.1",
+    "date": "2026-04-17",
+    "how": "release file",
+    "url": "https://github.com/materialdigital/logistics-application-ontology/releases/download/v1.0.1/log-full.owl",
+    "file": "data/aos/releases/log/v1.0.1/log-full.owl",
+    "bytes": 1409090,
+    "same_as_current": false,
+    "pmdco": "3.0.0",
+    "basis": "declared"
+   },
+   {
+    "tag": "v1.0.2",
+    "date": "2026-04-18",
+    "how": "release file",
+    "url": "https://github.com/materialdigital/logistics-application-ontology/releases/download/v1.0.2/log-full.owl",
+    "file": "data/aos/releases/log/v1.0.2/log-full.owl",
+    "bytes": 408063,
+    "same_as_current": false,
+    "pmdco": "3.0.0",
+    "basis": "declared"
+   }
+  ]
+ },
+ "mech": {
+  "repo": "materialdigital/Mechanical-Testing-Ontology",
+  "current_source": "https://raw.githubusercontent.com/materialdigital/Mechanical-Testing-Ontology/refs/heads/main/mech-full.owl",
+  "releases": []
+ },
+ "micro": {
+  "repo": "materialdigital/microstructure-ontology",
+  "current_source": "https://raw.githubusercontent.com/materialdigital/microstructure-ontology/refs/heads/main/microstructure-full.owl",
+  "releases": []
+ },
+ "tto": {
+  "repo": "materialdigital/tensile-test-ontology",
+  "current_source": "https://raw.githubusercontent.com/materialdigital/tensile-test-ontology/refs/heads/main/tto-full.owl",
+  "releases": [
+   {
+    "tag": "v3.0.0",
+    "date": "2026-04-16",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/materialdigital/tensile-test-ontology/v3.0.0/tto-full.owl",
+    "file": "data/aos/releases/tto/v3.0.0/tto-full.owl",
+    "bytes": 1250591,
+    "same_as_current": true,
+    "pmdco": "3.0.0",
+    "basis": "declared"
+   }
+  ]
+ },
+ "vto": {
+  "repo": "materialdigital/vickers-testing-ontology",
+  "current_source": "https://raw.githubusercontent.com/materialdigital/vickers-testing-ontology/refs/heads/main/vto-full.owl",
+  "releases": [
+   {
+    "tag": "v3.0.0",
+    "date": "2025-12-09",
+    "how": "file at tag",
+    "url": "https://raw.githubusercontent.com/materialdigital/vickers-testing-ontology/v3.0.0/vto-full.owl",
+    "file": "data/aos/releases/vto/v3.0.0/vto-full.owl",
+    "bytes": 980841,
+    "same_as_current": true,
+    "pmdco": "3.0.0-rc1",
+    "basis": "declared"
+   }
+  ]
+ }
+}

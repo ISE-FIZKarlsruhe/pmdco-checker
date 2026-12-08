@@ -460,28 +460,34 @@ def report_html(rid: str, r: dict, url: str, created: str) -> str:
   {('<div class="card">' + ''.join(details) + '</div>') if details else ''}</section>
 
 <section><h2>Other application ontologies</h2>
-  <p>Your ontology is merged with each reference ontology on the newest PMDco version that both are built on or fit
+  <p>Your ontology is merged with each PMDco aligned ontology, in its most recent official release, on the newest
+  PMDco version that both are built on or fit
   ({n_cmp} of {len(r["comparisons"])}). Ontologies without a common version are not merged, because the differences
   between PMDco versions alone would show up as contradictions. Identical labels are listed for all.</p>
   <p class="muted">A combination is reported if it is inconsistent, makes classes unsatisfiable or gives PMDco classes
   new superclasses that neither ontology causes alone. Shared terms are terms both define with the same IRI (usually
   reuse); equivalences are derived by the reasoner; identical labels point to duplicated concepts. If the uploaded
-  file is a version of a reference ontology, that one is not merged.</p>
+  file is a version of a PMDco aligned ontology, that one is not merged.</p>
   <div class="tbl"><table><thead><tr><th>Ontology</th><th>Built on PMDco</th><th>Result</th><th>Merged on</th><th>Shared terms</th><th>PMDco class changes</th><th>Derived equivalences</th><th>Identical labels</th><th>Unsatisfiable</th></tr></thead><tbody>{''.join(crow)}</tbody></table></div>
   <div class="card">{''.join(cdet) or '<p class="muted">nothing to show</p>'}</div></section>
 
+{uplift_html(r.get("uplift") or {}, {**{a["id"]: a["label"] for a in ref["aos"]}, "upload": "your ontology"},
+             '<p class="muted">Own terms of your ontology that PMDco aligned ontologies define as well, or that they '
+             'also need: candidates to be moved into PMDco. Labels PMDco already has are listed separately: use the '
+             'PMDco term.</p>') if "uplift" in r else ""}
 {_log_html(r)}
 <section><h2>How this was checked</h2>
   <ol class="ol">
     <li>The PMDco copy bundled in the file was identified by comparing its axioms with every PMDco 3.x version (including alpha and rc versions) and removed; the rest is the ontology's own content.</li>
     <li>The PMDco version the ontology is built on was determined as in the Version readability tool (or taken from the upload form).</li>
     <li>For each PMDco version ({_e(versions)}) the own content was checked term by term (missing, deprecated, wrong kind) and merged with that version. The Konclude reasoner checked consistency and unsatisfiable classes, and the inferred hierarchy was compared with PMDco alone to find changes to PMDco classes. Problems reported by the reasoner were confirmed by a second run. Each version's problems were compared with those on the version the ontology is built on.</li>
-    <li>The own content was merged pairwise with each reference ontology on the newest PMDco version both are built on or fit, and compared with the merges of each ontology alone.</li>
+    <li>The own content was merged pairwise with each PMDco aligned ontology on the newest PMDco version both are built on or fit, and compared with the merges of each ontology alone.</li>
   </ol>
   <p class="muted">Results: {' · '.join(f"<b>{_e(LABEL[k])}</b>: {_e(v)}" for k, v in EXPLAIN.items())}.</p>
   <p class="muted">Not covered: external imports that are not bundled in the uploaded file are not fetched.</p>
-  <h3>Reference application ontologies</h3><p class="muted">The reference application ontologies, the PMDco versions they fit and how they combine with each
-      other are shown in the <a href="../aos">Reference ontologies</a> dashboard.</p>
+  <h3>PMDco aligned ontologies</h3><p class="muted">The PMDco aligned ontologies, in their most recent official releases, the PMDco
+      versions they fit and how they combine with each other are shown in the <a href="../aos">PMDco aligned
+      ontologies</a> dashboard.</p>
 </section>"""
     return page(f"{name} · PMDco compatibility", body, home="../check")
 
@@ -682,20 +688,55 @@ def progress_html(rid: str, status: dict, kind: str = "check") -> str:
 
 def tabs(active: str, prefix: str = "") -> str:
     items = ([("home", f"{prefix}./", "Overview")] + [(k, f"{prefix}{path}", label) for k, (label, path, _) in TOOLS.items()]
-             + [("aos", f"{prefix}aos", "Reference ontologies")])
+             + [("aos", f"{prefix}aos", "PMDco aligned ontologies")])
     return '<nav class="tabs" aria-label="Tools">' + "".join(
         f'<a href="{href}"{" aria-current=page" if key == active else ""}>{_e(label)}</a>' for key, href, label in items) + "</nav>"
 
 
 def _compat(vs) -> str:
-    """Versions a reference ontology is compatible with, newest first; None = not tested."""
+    """Versions a PMDco aligned ontology is compatible with, newest first; None = not tested."""
     if vs is None:
         return "not tested"
     return ", ".join(sorted(vs, key=_vkey, reverse=True)) or "none"
 
 
-def aos_html(ref: dict, matrix: dict) -> str:
-    """Dashboard of the reference ontologies: which PMDco versions each fits, and how each pair combines."""
+def _release(a: dict) -> str:
+    """The release an aligned ontology is used in: its most recent GitHub release, or its main branch."""
+    if a.get("release"):
+        return f'{_e(a["release"])} <span class="muted">({_e(a.get("release_date") or "")})</span>'
+    return f'<span class="muted">main branch, no release (retrieved {_e(a.get("retrieved") or "")})</span>'
+
+
+def uplift_html(u: dict, names: dict, intro: str) -> str:
+    """The uplifting candidates: terms several aligned ontologies define or need (candidates to move into PMDco), and
+    labels PMDco already has (the ontologies should use the PMDco term)."""
+    def name(k):
+        return _e(names.get(k, k))
+
+    def terms(defs: dict) -> str:
+        return "; ".join(f"{name(k)}: " + ", ".join(_ref({"iri": i, "label": ""}) for i in iris)
+                         for k, iris in defs.items())
+    rows = "".join(
+        f'<tr><td><b>{_e(x["label"])}</b></td>'
+        f'<td>{"defined independently" if x["kind"] == "independent" else "defined once, used by several"}</td>'
+        f'<td>{terms(x["definers"])}</td><td>{", ".join(name(k) for k in x["used_by"])}</td></tr>'
+        for x in u.get("candidates", []))
+    pm = "".join(
+        f'<tr><td><b>{_e(x["label"])}</b></td><td>{_ref({"iri": x["pmdco"], "label": ""})}</td>'
+        f'<td>{terms(x["definers"])}</td></tr>' for x in u.get("use_pmdco", []))
+    if not rows and not pm:
+        return f'<section id="uplift"><h2>Uplifting candidates</h2>{intro}<p class="muted">No candidates.</p></section>'
+    return (f'<section id="uplift"><h2>Uplifting candidates</h2>{intro}'
+            + (f'<div class="tbl"><table><thead><tr><th>Label</th><th>Why</th><th>Own terms</th><th>Used by</th></tr>'
+               f'</thead><tbody>{rows}</tbody></table></div>' if rows else '<p class="muted">No candidates.</p>')
+            + (f'<h3>Already in PMDco: use the PMDco term</h3><p class="muted">These labels are defined as own terms, '
+               f'although PMDco already has a term with that label.</p><div class="tbl"><table><thead><tr><th>Label</th>'
+               f'<th>PMDco term</th><th>Own terms</th></tr></thead><tbody>{pm}</tbody></table></div>' if pm else "")
+            + "</section>")
+
+
+def aos_html(ref: dict, matrix: dict, uplift: dict | None = None) -> str:
+    """Dashboard of the PMDco aligned ontologies: which PMDco versions each fits, and how each pair combines."""
     aos = sorted(ref["aos"], key=lambda a: a["label"])
     ids = [a["id"] for a in aos]
     by_id = {a["id"]: a for a in aos}
@@ -714,7 +755,7 @@ def aos_html(ref: dict, matrix: dict) -> str:
             f'<td>{_chip(res[v]) if v in res else "<span class=muted>–</span>"}'
             f'{"<br><span class=muted>built on</span>" if v in own else ""}</td>' for v in vs)
         vrows.append(f'<tr><td class="rowh">{_a(a["source"], _e(a["label"]))} '
-                     f'<span class="muted mono">{_e(a["id"])}</span></td>'
+                     f'<span class="muted mono">{_e(a["id"])}</span></td><td>{_release(a)}</td>'
                      f'<td>{_e(a.get("pmdco_version") or "unknown")}</td>{cells}</tr>')
 
     # ontology × ontology
@@ -746,7 +787,7 @@ def aos_html(ref: dict, matrix: dict) -> str:
         counts[c["status"]] = counts.get(c["status"], 0) + 1
     n_pairs = len(ids) * (len(ids) - 1) // 2
     merged = sum(v for k, v in counts.items() if k not in ("not compared", "same ontology"))
-    tiles = (f'<div class="tile"><span class="muted">Reference ontologies</span><b>{len(ids)}</b></div>'
+    tiles = (f'<div class="tile"><span class="muted">PMDco aligned ontologies</span><b>{len(ids)}</b></div>'
              f'<div class="tile"><span class="muted">Pairs merged</span><b>{merged} of {n_pairs}</b></div>'
              f'<div class="tile"><span class="muted">Contradictions</span><b>{counts.get("contradiction", 0)}</b></div>'
              f'<div class="tile"><span class="muted">Pairs that change PMDco</span><b>{counts.get("changes core", 0)}</b></div>'
@@ -776,19 +817,20 @@ def aos_html(ref: dict, matrix: dict) -> str:
              f'one includes the other ({c["shared_terms"]} shared terms), so they are not merged') + '</li>'
           for k, c in sorted(pairs.items()) if c["status"] in ("not compared", "same ontology")
           and all(x in by_id for x in k.split("|"))]
-    src = "".join(f'<li>{_a(a["source"], _e(a["label"]))} <span class="muted">({_e(a["id"])}, retrieved '
-                  f'{_e(a["retrieved"])})</span></li>' for a in aos)
-    missing = ("" if pairs else '<p class="muted">The pairwise results have not been computed yet '
-               '(<code>python3 scripts/build_reference.py --matrix</code>).</p>')
-    body = f"""{tabs("aos")}<header class="hero"><div class="eyebrow">Reference ontologies · compatibility dashboard</div>
-      <h1>How do the reference ontologies fit together?</h1>
+    src = "".join(f'<li>{_a(a["source"], _e(a["label"]))} <span class="muted">({_e(a["id"])}; '
+                  + (f'release {_e(a["release"])} of {_e(a.get("release_date") or "")}' if a.get("release") else
+                     'main branch, no release') + f'; retrieved {_e(a["retrieved"])})</span></li>' for a in aos)
+    missing = ("" if pairs else '<p class="muted">The pairwise results have not been computed yet.</p>')
+    body = f"""{tabs("aos")}<header class="hero"><div class="eyebrow">PMDco aligned ontologies · compatibility dashboard</div>
+      <h1>How do the PMDco aligned ontologies fit together?</h1>
       <p class="lead">The application ontologies your upload is compared with, checked like an upload: which PMDco
-      versions each one fits, and what happens when two of them are used together.</p></header>
+      versions each one fits, and what happens when two of them are used together.</p>
+      <p>Each ontology is used in its <b>most recent official release</b> on GitHub; ontologies without a release in the current state of their main branch.</p></header>
     <div class="tiles">{tiles}</div>
     <section><h2>PMDco versions</h2>
       <p class="muted">An ontology <b>fits</b> a PMDco version if it behaves on it exactly as on the version it is built
       on. Problems it has on its own version too are its own design issues and do not count here.</p>
-      <div class="tbl"><table><thead><tr><th>Ontology</th><th>Built on</th>{"".join(f"<th>{_e(v)}</th>" for v in vs)}</tr></thead>
+      <div class="tbl"><table><thead><tr><th>Ontology</th><th>Release</th><th>Built on</th>{"".join(f"<th>{_e(v)}</th>" for v in vs)}</tr></thead>
       <tbody>{"".join(vrows)}</tbody></table></div></section>
     <section><h2>Compatibility matrix</h2>
       <p class="muted">Each pair is merged on the newest PMDco version both are built on or fit (shown in the cell) and
@@ -796,14 +838,18 @@ def aos_html(ref: dict, matrix: dict) -> str:
       <div class="legend">{legend}</div>
       <div class="tbl"><table class="mx"><thead><tr><th class="rowh"></th>{head}</tr></thead><tbody>{"".join(mrows)}</tbody></table></div>
     </section>
+    {uplift_html(uplift or {}, {a["id"]: a["label"] for a in aos},
+                 '<p class="muted">Terms that several PMDco aligned ontologies define themselves, or that one defines '
+                 'and others need as well: candidates to be moved into PMDco. Found through the identical labels and the '
+                 'equivalences the reasoner derives in the pairwise comparisons; terms of other vocabularies (e.g. '
+                 'NFDIcore, OBI, UO) and ontologies bundled in others are not counted.</p>')}
     <section><h2>Pairs in detail</h2>
       <div class="card">{"".join(det) or '<p class="muted">No pair shows a contradiction, a change to PMDco or overlapping terms.</p>'}</div>
       {f'<h3>Not compared</h3><ul class="items">{"".join(nc)}</ul>' if nc else ''}</section>
     <section><h2>About the data</h2>
-      <p class="muted">Pairwise results computed on {_e(matrix.get("created", "–"))} with
-      <code>scripts/build_reference.py --matrix</code>, PMDco versions with <code>--compat</code>. Sources:</p>
+      <p class="muted">Pairwise results computed on {_e(matrix.get("created", "–"))}. Sources:</p>
       <ul class="items">{src}</ul></section>"""
-    return page("PMDco reference ontologies", body)
+    return page("PMDco aligned ontologies", body)
 
 
 def landing_html(ref: dict) -> str:
@@ -843,13 +889,15 @@ def landing_html(ref: dict) -> str:
         <p><b>With which PMDco versions and which other application ontologies can it be used?</b></p>
         <ul><li>Tests your ontology against PMDco {_e(versions)} with the Konclude reasoner and tells you which
           versions it <b>fits</b>: where it behaves exactly as on the version it is built on.</li>
-          <li>Merges it with the reference application ontologies on a PMDco version both fit, and reports
+          <li>Merges it with the PMDco aligned ontologies (their most recent official releases) on a PMDco version
+            both fit, and reports
             contradictions, changes to PMDco that only the combination causes, and overlapping terms.</li></ul>
         <p class="muted">Takes a few minutes.</p>
         <div><a class="btn" href="check">Check compatibility</a></div></div>
     </div>
-    <section><h2>Reference application ontologies</h2><p class="muted">The reference application ontologies, the PMDco versions they fit and how they combine with each
-      other are shown in the <a href="aos">Reference ontologies</a> dashboard.</p></section>"""
+    <section><h2>PMDco aligned ontologies</h2><p class="muted">The PMDco aligned ontologies, in their most recent official releases, the PMDco
+      versions they fit and how they combine with each other are shown in the <a href="aos">PMDco aligned
+      ontologies</a> dashboard.</p></section>"""
     return page("PMDco checker", body)
 
 
@@ -881,7 +929,7 @@ def upload_html(ref: dict, max_mb: int, error: str = "") -> str:
       <p class="lead">When PMDco gets a new version, terms can change, move or disappear, and an ontology built on an
       older version may no longer fit. Ontologies that are used together must also not contradict each other.</p>
       <p>This check tests your ontology against PMDco {_e(versions)} and tells you which versions it fits, that is,
-      where it behaves exactly as on the version it is built on. It then merges it with the reference application
+      where it behaves exactly as on the version it is built on. It then merges it with the PMDco aligned
       ontologies below on a PMDco version both fit. Problems of your ontology itself are reported by
       <a href="practices">Good practices</a>.</p>
       <ol class="steps3">
@@ -891,8 +939,9 @@ def upload_html(ref: dict, max_mb: int, error: str = "") -> str:
         <li>After a few minutes you get a report with a permanent link that you can share.</li>
       </ol></header>
     {_upload_form("check", max_mb, err, "Uploading your ontology …", "Check compatibility")}
-    <section><h2>Compared with</h2><p class="muted">The reference application ontologies, the PMDco versions they fit and how they combine with each
-      other are shown in the <a href="aos">Reference ontologies</a> dashboard.</p></section>"""
+    <section><h2>Compared with</h2><p class="muted">The PMDco aligned ontologies, in their most recent official releases, the PMDco
+      versions they fit and how they combine with each other are shown in the <a href="aos">PMDco aligned
+      ontologies</a> dashboard.</p></section>"""
     return page("PMDco Compatibility", body)
 
 

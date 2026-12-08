@@ -32,21 +32,28 @@ permanent link, and every result page can run the other tools on the same file (
     conflict, unsatisfiable class, PMDco class change) also occurs on its own version. Problems occurring on its own
     version are design issues (tool 2) and do not count here. Without a known own version, the problems occurring on
     every tested version are the baseline. Results: fits / fits, deprecated terms / does not fit / no PMDco terms.
-  * **Other application ontologies** (10 reference ontologies, `data/aos/aos.json`): merged with the upload on the
+  * **Other application ontologies** (10 PMDco aligned ontologies, `data/aos/aos.json`): merged with the upload on the
     newest PMDco version both are built on or fit (symmetric). Reported: contradictions (inconsistency, new
     unsatisfiable classes), PMDco classes that get new superclasses only through the combination, equivalences the
     reasoner derives, identical labels, shared IRIs. Ontologies without a common version are "not compared".
 
-* **Reference ontologies** (`/aos`): dashboard of the 10 reference ontologies — a matrix ontology × PMDco version
+* **PMDco aligned ontologies** (`/aos`): dashboard of the 10 PMDco aligned ontologies — a matrix ontology × PMDco version
   (fits / deprecated / does not fit, built-on version marked) and a compatibility matrix ontology × ontology (each pair
   merged like an upload: contradiction, changes PMDco classes, overlapping terms, no conflict, no common version, one
   includes the other), with the findings per pair. Computed by `scripts/build_reference.py --matrix`
   (`data/aos/matrix.json`, 45 pairs, roughly an hour). It replaces the reference-ontology tables on the other pages.
+  The dashboard also lists **uplifting candidates**: terms that several aligned ontologies define as their own (or
+  that one defines and others need), found through the identical labels and derived equivalences of the pairwise
+  comparisons; candidates to move into PMDco. Labels PMDco already has are listed separately ("use the PMDco term").
+  Terms of other vocabularies (NFDIcore, OBI, UO, …) and ontologies bundled in others do not count. The compatibility
+  report shows the same for an upload: its own terms that aligned ontologies define or need as well.
 
 Each problem is reported once: issues of the ontology itself under good practices, problems caused by another PMDco
 version or by combining ontologies under compatibility.
 
-The PMDco version of each reference ontology is stored in `aos.json` (`pmdco_version`) by
+Each PMDco aligned ontology is used in its most recent official GitHub release (the main branch for ontologies
+without a release; `release` / `release_date` in `aos.json`, release files in `data/aos/releases/`).
+The PMDco version of each PMDco aligned ontology is stored in `aos.json` (`pmdco_version`) by
 `scripts/build_reference.py`. With `--compat` (about 30 min) it also runs the compatibility test on every PMDco
 version (`run(..., mode="versions")`) and stores `pmdco_fits` (versions it fits), `pmdco_compatible` (fits without
 own problems) and `pmdco_results`.
@@ -174,7 +181,7 @@ cache and finish in seconds. You can also upload the files by hand on the start 
 ## Update the reference data
 
 * New PMDco version: add `data/pmdco/<version>.ttl` (a `-full` release) and set `PMDCO_VERSIONS`.
-* Reference application ontologies: put the release file into `data/aos/sources/<id>.<ext>`, add an entry
+* PMDco aligned ontologies: put the release file into `data/aos/sources/<id>.<ext>`, add an entry
   (label, source, retrieved) to `data/aos/aos.json` and run `python3 scripts/build_reference.py`. It writes
   `data/aos/<id>.nt`, the ontology's own content prepared exactly like an upload.
 

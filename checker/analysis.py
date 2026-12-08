@@ -1,4 +1,4 @@
-"""The check behind one upload: PMDco version compatibility and comparison with reference application ontologies."""
+"""The check behind one upload: PMDco version compatibility and comparison with PMDco aligned ontologies."""
 from __future__ import annotations
 
 import json
@@ -143,6 +143,16 @@ class Reference:
             onts = [str(o) for o in g.subjects(RDF.type, OWL.Ontology)]
             self.aos[name] = {**m, "nt": nt, "graph": g, "own": own, "ontology_iri": onts[0] if onts else "",
                               "labels": labels_by_entity(g, own)}
+            self.aos[name]["namespaces"] = own_namespaces(str(onts[0]) if onts else "", own, g)
+
+    def pmdco_label_index(self) -> dict:
+        """normalised label → PMDco term (newest version that has it)."""
+        out = {}
+        for v in self.versions:
+            for s_, ls in self.versions[v]["labels"].items():
+                for l in ls:
+                    out[l] = s_
+        return out
 
     @property
     def props(self) -> set:
@@ -201,6 +211,7 @@ class Reference:
         return {"pmdco_versions": [{"version": v, "unreleased": v in UNRELEASED} for v in self.versions],
                 "pair_base": PAIR_BASE,
                 "aos": [{"id": k, "label": a["label"], "source": a["source"], "retrieved": a["retrieved"],
+                         "release": a.get("release"), "release_date": a.get("release_date"),
                          "bundled_pmdco": a["bundled_pmdco"], "pmdco_version": a.get("pmdco_version"),
                          "pmdco_version_basis": a.get("pmdco_version_basis"),
                          "pmdco_compatible": a.get("pmdco_compatible"), "pmdco_fits": a.get("pmdco_fits"),
@@ -617,6 +628,85 @@ def own_namespaces(ontology_iri: str, own_entities: set, g: Graph | None = None)
     return out
 
 
+ID_PREFIX = re.compile(r"[/#]([A-Za-z][A-Za-z0-9]*)_\d+$")
+
+
+def home_of(iri: str, homes: dict) -> str | None:
+    """Which participating ontology a term belongs to: the one whose ID prefix (LOG_, DIGITRUBBER_, …) or own
+    namespace it has; None for terms of other vocabularies (NFDIcore, OBI, UO, QUDT, FOAF, …)."""
+    m = ID_PREFIX.search(iri)
+    for name, (prefix, namespaces) in homes.items():
+        if m:  # IDs like OBI_0000947: only the prefix decides (OBO-style ontologies share one namespace)
+            if prefix and m.group(1).upper() == prefix:
+                return name
+        elif any(iri.startswith(n) for n in namespaces):
+            return name
+    if m and "upload" in homes:  # the upload's own ID prefix: the most common one among its own terms
+        if m.group(1).upper() == homes["upload"][0]:
+            return "upload"
+    return None
+
+
+def uplift_candidates(pairs: list, homes: dict, pmdco_labels: dict, labels_of=None) -> dict:
+    """Terms that might be moved ("uplifted") into PMDco because several aligned ontologies need them.
+
+    pairs: (a, b, comparison) with the identical labels and derived equivalences of a pairwise comparison (a's terms
+    in "iri", b's in "other"); pairs whose status is "same ontology" are skipped. homes: name → (ID prefix,
+    own namespaces). A label is
+      - "use PMDco": PMDco already has a term with it (the ontologies should use that one);
+      - "independent": at least two ontologies define it as their own term;
+      - "reused": one ontology defines it, others use it as well (its term, or one of another vocabulary);
+    labels used only with terms of other vocabularies are left out."""
+    from .owl import norm_label
+    found = defaultdict(lambda: {"label": "", "uses": defaultdict(set)})
+    for a, b, c in pairs:
+        if c.get("status") == "same ontology":
+            continue
+        for d in c.get("label_duplicates") or []:
+            f = found[norm_label(d["label"])]
+            f["label"] = f["label"] or d["label"]
+            f["uses"][a].add(d["iri"])
+            for o in d["other"]:
+                f["uses"][b].add(o["iri"])
+        for e in c.get("inferred_equivalences") or []:
+            f = found[norm_label(e["label"])]
+            f["label"] = f["label"] or e["label"]
+            f["uses"][a].add(e["iri"])
+            f["uses"][b].add(e["other"]["iri"])
+    out = {"candidates": [], "use_pmdco": []}
+    for key, f in sorted(found.items()):
+        definers = defaultdict(set)
+        for name, iris in f["uses"].items():
+            for iri in iris:
+                h = home_of(iri, homes)
+                if h:
+                    definers[h].add(iri)
+        if not definers:
+            continue  # only terms of other vocabularies
+        item = {"label": f["label"], "definers": {h: sorted(i) for h, i in sorted(definers.items())},
+                "used_by": {n: sorted(i) for n, i in sorted(f["uses"].items())}}
+        if key in pmdco_labels:
+            out["use_pmdco"].append({**item, "pmdco": str(pmdco_labels[key])})
+        elif len(definers) >= 2:
+            out["candidates"].append({**item, "kind": "independent"})
+        elif len(f["uses"]) >= 2:
+            out["candidates"].append({**item, "kind": "reused"})
+    out["candidates"].sort(key=lambda x: (-len(x["used_by"]), x["kind"] != "independent", x["label"].lower()))
+    out["use_pmdco"].sort(key=lambda x: (-len(x["used_by"]), x["label"].lower()))
+    return out
+
+
+def homes_of(ref) -> dict:
+    """name → (ID prefix, own namespaces) of the aligned ontologies."""
+    return {k: (k.upper(), a.get("namespaces", set())) for k, a in ref.aos.items()}
+
+
+def uplift_from_matrix(ref, matrix: dict) -> dict:
+    """Uplifting candidates among the aligned ontologies, from the stored pairwise comparisons."""
+    pairs = [(*k.split("|"), c) for k, c in matrix.get("pairs", {}).items()]
+    return uplift_candidates(pairs, homes_of(ref), ref.pmdco_label_index())
+
+
 def _check_version(up_set: set, tested: list) -> str:
     """The tested PMDco version that stands for the version an ontology is built on (good practices): that version if
     it is tested, else the first tested release at or after it (3.0.0-rc1 → 3.0.0), else the newest tested version."""
@@ -638,11 +728,11 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
     steps is the log of completed steps (shown live on the progress page and kept in the report).
 
     mode "practices": good practices, checked on the PMDco version the ontology is built on (design issues).
-    mode "compat": which PMDco versions the ontology fits, and how it combines with the reference ontologies.
-    mode "versions": the PMDco versions only (used for the reference ontologies themselves).
-    only_aos: compare only with these reference ontologies (used for the matrix of the reference ontologies).
-    known_fits: the PMDco versions the ontology is known to fit (a reference ontology: aos.json); the per-version
-      tests are then skipped. own_nt_path: reason with this prepared file (a reference ontology's data/aos/<id>.nt,
+    mode "compat": which PMDco versions the ontology fits, and how it combines with the PMDco aligned ontologies.
+    mode "versions": the PMDco versions only (used for the PMDco aligned ontologies themselves).
+    only_aos: compare only with these PMDco aligned ontologies (used for the matrix of the PMDco aligned ontologies).
+    known_fits: the PMDco versions the ontology is known to fit (a PMDco aligned ontology: aos.json); the per-version
+      tests are then skipped. own_nt_path: reason with this prepared file (a PMDco aligned ontology's data/aos/<id>.nt,
       the same bytes its partners use, so reasoner results are shared through the cache)."""
     from .detect import detect as detect_version, version_key
     t0 = time.time()
@@ -1038,10 +1128,10 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
                             "issue_keys": [i["key"] for i in design]},
                 "version_result": rv, "reference": ref.describe(), "seconds": round(time.time() - t0, 1)}
 
-    # ---- compatibility with the reference application ontologies (symmetric): merged on a PMDco version both are
+    # ---- compatibility with the PMDco aligned ontologies (symmetric): merged on a PMDco version both are
     # built on or fit, the newest such version
     up_fits = set(fits) | up_set
-    log(f"Comparing with {len(ref.aos)} reference application ontologies. Each is merged with yours on the newest "
+    log(f"Comparing with {len(ref.aos)} PMDco aligned ontologies. Each is merged with yours on the newest "
         f"PMDco version that both are built on or fit (yours: {', '.join(sorted(up_fits, key=version_key)) or 'none'}); "
         f"contradictions, changes to PMDco classes that only the combination causes, equivalences the reasoner derives "
         f"between your classes and theirs, identical labels and shared IRIs are recorded.")
@@ -1163,5 +1253,21 @@ def run(upload: Path, workdir: Path, progress=lambda msg, frac, steps=None: None
                "overlaps_with": [k for k, c in comparisons.items() if c["status"] == "overlap"]}
     log(f"Done after {time.time() - t0:.0f} s.")
     now("Writing the report", 0.99)
+    # ---- uplifting candidates: own terms of the upload that aligned ontologies also define or need
+    homes = homes_of(ref)
+    up_ns = own_namespaces(meta["ontology_iri"], own_entities, own)
+    prefixes = defaultdict(int)
+    for x in own_entities:
+        mm = ID_PREFIX.search(str(x))
+        if mm and any(str(x).startswith(n_) for n_ in up_ns):
+            prefixes[mm.group(1).upper()] += 1
+    homes["upload"] = (max(prefixes, key=prefixes.get) if prefixes else "", up_ns)
+    up = uplift_candidates([("upload", k, c) for k, c in comparisons.items()], homes, ref.pmdco_label_index())
+    uplift = {kind: [x for x in items if "upload" in x["definers"]] for kind, items in up.items()}
+    summary["uplift_candidates"] = len(uplift["candidates"])
+    if uplift["candidates"] or uplift["use_pmdco"]:
+        log(f"Uplifting candidates: {_plural(len(uplift['candidates']), 'own term')} also defined or needed by PMDco "
+            f"aligned ontologies; {len(uplift['use_pmdco'])} with a label PMDco already has.")
     return {"meta": meta, "steps": steps, "versions": results, "comparisons": comparisons, "summary": summary,
+            "uplift": uplift,
             "reference": ref.describe(), "seconds": round(time.time() - t0, 1)}

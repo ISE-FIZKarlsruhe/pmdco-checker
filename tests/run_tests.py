@@ -94,6 +94,8 @@ def check(rep: dict, exp: dict) -> list[str]:
     for k in exp.get("not_compared", []):
         if k not in rep["summary"].get("not_compared", []):
             bad.append(f"expected {k} not to be merged (other PMDco version)")
+    if rep["summary"].get("uplift_candidates", 0) < exp.get("uplift_min", 0):
+        bad.append(f"expected at least {exp['uplift_min']} uplifting candidates, got {rep['summary'].get('uplift_candidates', 0)}")
     if "read_as_contains" in exp and exp["read_as_contains"] not in rep["meta"].get("read_as", ""):
         bad.append(f"read as '{rep['meta'].get('read_as')}', expected '{exp['read_as_contains']}'")
     return bad

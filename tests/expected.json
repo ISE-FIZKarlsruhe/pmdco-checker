@@ -1,5 +1,5 @@
 {
- "_comment": "Expected results per test file. versions: allowed compatibility results per PMDco version (fits, deprecated, does not fit, no pmdco). contradictions: reference ontologies that must (must_include) or must not (none) show a contradiction. compared_with / not_compared: reference ontologies that must (not) be merged with the upload (on a PMDco version both are built on or fit). practices: design-issue keys the best-practices check must report ([] = none). practices_absent: design-issue keys that must not appear.",
+ "_comment": "Expected results per test file. versions: allowed compatibility results per PMDco version (fits, deprecated, does not fit, no pmdco). contradictions: reference ontologies that must (must_include) or must not (none) show a contradiction. compared_with / not_compared: reference ontologies that must (not) be merged with the upload (on a PMDco version both are built on or fit). practices: design-issue keys the best-practices check must report ([] = none). practices_absent: design-issue keys that must not appear. uplift_min: at least this many uplifting candidates in the compatibility report.",
  "01-compatible.ttl": {
   "versions": {
    "3.0.0": [
@@ -360,5 +360,26 @@
   "practices": [
    "own_axioms"
   ]
+ },
+ "20-uplift.ttl": {
+  "versions": {
+   "3.0.0": [
+    "fits",
+    "deprecated"
+   ],
+   "3.1.0": [
+    "fits",
+    "deprecated"
+   ],
+   "3.1.1": [
+    "fits",
+    "deprecated"
+   ],
+   "3.1.2": [
+    "fits",
+    "deprecated"
+   ]
+  },
+  "uplift_min": 2
  }
 }

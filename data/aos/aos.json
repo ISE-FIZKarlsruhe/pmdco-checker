@@ -1,13 +1,13 @@
 {
  "automatce": {
   "label": "Automotive Circular Economy Ontology",
-  "source": "https://raw.githubusercontent.com/materialdigital/automatce/refs/heads/main/automatce-full.owl",
+  "source": "https://github.com/materialdigital/automatce/releases/download/v1.0.0/automatce-full.owl",
   "bundled_pmdco": "3.0.0",
-  "retrieved": "2026-10-19",
-  "own_axioms_on_pmdco": 2,
+  "retrieved": "2026-12-08",
+  "own_axioms_on_pmdco": 1,
   "pmdco_version": "3.0.0",
-  "pmdco_version_basis": "derived",
-  "pmdco_version_by": "Axiom fingerprint of the bundled PMDco copy",
+  "pmdco_version_basis": "declared",
+  "pmdco_version_by": "Header of the PMDco import module",
   "pmdco_results": {
    "3.0.0": "fits",
    "3.1.0": "deprecated",
@@ -20,13 +20,15 @@
    "3.1.0",
    "3.1.1",
    "3.1.2"
-  ]
+  ],
+  "release": "v1.0.0",
+  "release_date": "2026-06-09"
  },
  "cryo": {
   "label": "Crystallography Subdomain Ontology",
   "source": "https://raw.githubusercontent.com/materialdigital/crystallography-subdomain-ontology/refs/heads/main/cryo-full.owl",
   "bundled_pmdco": "undetermined",
-  "retrieved": "2026-10-19",
+  "retrieved": "2026-12-08",
   "own_axioms_on_pmdco": 1,
   "pmdco_version": null,
   "pmdco_version_basis": "range",
@@ -48,13 +50,15 @@
    "3.1.0",
    "3.1.1",
    "3.1.2"
-  ]
+  ],
+  "release": null,
+  "release_date": null
  },
  "cto": {
   "label": "Creep Test Ontology",
-  "source": "https://raw.githubusercontent.com/materialdigital/creep-testing-ontology/refs/heads/main/cto-full.ttl",
+  "source": "https://raw.githubusercontent.com/materialdigital/creep-testing-ontology/1.0.0/cto-full.owl",
   "bundled_pmdco": "3.0.0",
-  "retrieved": "2026-10-19",
+  "retrieved": "2026-12-08",
   "own_axioms_on_pmdco": 1,
   "pmdco_version": "3.0.0",
   "pmdco_version_basis": "declared",
@@ -70,11 +74,13 @@
   ],
   "pmdco_fits": [
    "3.0.0"
-  ]
+  ],
+  "release": "1.0.0",
+  "release_date": "2026-06-24"
  },
  "digitrubber": {
   "label": "DigitRubber Ontology",
-  "source": "https://github.com/TIBHannover/DIGIT-RUBBER/blob/main/digitrubber-full.owl",
+  "source": "https://raw.githubusercontent.com/TIBHannover/DIGIT-RUBBER/v2026-05/digitrubber-full.owl",
   "bundled_pmdco": "3.0.0",
   "retrieved": "2026-11-18",
   "own_axioms_on_pmdco": 11,
@@ -90,11 +96,13 @@
   "pmdco_compatible": [],
   "pmdco_fits": [
    "3.0.0"
-  ]
+  ],
+  "release": "v2026-05",
+  "release_date": "2026-05-18"
  },
  "hto": {
   "label": "Heat Treatment Application Ontology",
-  "source": "https://raw.githubusercontent.com/materialdigital/heat-treatment-application-ontology/refs/heads/main/hto-full.owl",
+  "source": "https://raw.githubusercontent.com/materialdigital/heat-treatment-application-ontology/v3.0.0/hto-full.owl",
   "bundled_pmdco": "3.0.0",
   "retrieved": "2026-10-19",
   "own_axioms_on_pmdco": 10,
@@ -110,7 +118,9 @@
   "pmdco_compatible": [],
   "pmdco_fits": [
    "3.0.0"
-  ]
+  ],
+  "release": "v3.0.0",
+  "release_date": "2026-07-10"
  },
  "log": {
   "label": "Logistics Application Ontology",
@@ -133,13 +143,15 @@
    "3.1.0",
    "3.1.1",
    "3.1.2"
-  ]
+  ],
+  "release": "v1.0.2",
+  "release_date": "2026-04-18"
  },
  "mech": {
   "label": "Mechanical Testing Ontology",
   "source": "https://raw.githubusercontent.com/materialdigital/Mechanical-Testing-Ontology/refs/heads/main/mech-full.owl",
   "bundled_pmdco": "3.1.0 / 3.1.1",
-  "retrieved": "2026-10-19",
+  "retrieved": "2026-12-08",
   "own_axioms_on_pmdco": 81,
   "pmdco_version": "3.1.0 / 3.1.1",
   "pmdco_version_basis": "derived",
@@ -154,7 +166,9 @@
   "pmdco_fits": [
    "3.1.0",
    "3.1.1"
-  ]
+  ],
+  "release": null,
+  "release_date": null
  },
  "micro": {
   "label": "Microstructure Ontology",
@@ -182,11 +196,13 @@
    "3.1.0",
    "3.1.1",
    "3.1.2"
-  ]
+  ],
+  "release": null,
+  "release_date": null
  },
  "tto": {
   "label": "Tensile Test Ontology",
-  "source": "https://raw.githubusercontent.com/materialdigital/tensile-test-ontology/refs/heads/main/tto-full.owl",
+  "source": "https://raw.githubusercontent.com/materialdigital/tensile-test-ontology/v3.0.0/tto-full.owl",
   "bundled_pmdco": "3.0.0",
   "retrieved": "2026-10-19",
   "own_axioms_on_pmdco": 8,
@@ -202,11 +218,13 @@
   "pmdco_compatible": [],
   "pmdco_fits": [
    "3.0.0"
-  ]
+  ],
+  "release": "v3.0.0",
+  "release_date": "2026-04-16"
  },
  "vto": {
   "label": "Vickers Test Ontology",
-  "source": "https://raw.githubusercontent.com/materialdigital/vickers-testing-ontology/refs/heads/main/vto-full.owl",
+  "source": "https://raw.githubusercontent.com/materialdigital/vickers-testing-ontology/v3.0.0/vto-full.owl",
   "bundled_pmdco": "3.0.0-rc1",
   "retrieved": "2026-10-19",
   "own_axioms_on_pmdco": 0,
@@ -226,6 +244,8 @@
   "pmdco_fits": [
    "3.0.0",
    "3.1.2"
-  ]
+  ],
+  "release": "v3.0.0",
+  "release_date": "2025-12-09"
  }
 }

@@ -1,0 +1,13 @@
+@prefix : <https://example.org/pmdco-test/20-uplift/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix pmd: <https://w3id.org/pmd/co/> .
+
+<https://example.org/pmdco-test/20-uplift> a owl:Ontology ;
+  owl:imports <https://w3id.org/pmd/co/3.0.0> ;
+  rdfs:label "Test 20 uplifting candidates"@en ;
+  rdfs:comment "Own classes with labels that PMDco aligned ontologies define as well (engine, raw material) and one that PMDco already has (elongation). Expected (compatibility): uplifting candidates found."@en .
+
+:Engine a owl:Class ; rdfs:label "engine"@en ; rdfs:subClassOf pmd:PMD_0000000 .
+:RawMaterial a owl:Class ; rdfs:label "raw material"@en ; rdfs:subClassOf pmd:PMD_0000000 .
+:Elongation a owl:Class ; rdfs:label "elongation"@en .
