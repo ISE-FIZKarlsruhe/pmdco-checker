@@ -1,0 +1,51 @@
+# Caddy configuration for the PMDco checker (Caddy v2).
+# The app itself sets Content-Security-Policy, X-Content-Type-Options, Referrer-Policy, X-Frame-Options,
+# Strict-Transport-Security and Permissions-Policy, and limits submissions per client address.
+
+{
+	# Only needed for the optional rate_limit block below (plugin, see there).
+	# order rate_limit before reverse_proxy
+}
+
+pmdco-checker.ise.fiz-karlsruhe.de {
+	encode zstd gzip
+
+	# Uploads: the app accepts up to 50 MB (MAX_UPLOAD_MB); refuse larger bodies before they reach it.
+	request_body {
+		max_size 55MB
+	}
+
+	header {
+		# Also set by the app; repeated here so they hold for every response, including proxy errors.
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "no-referrer"
+		# Hide software names and versions.
+		-Server
+		-Via
+	}
+
+	# Optional: rate limit per client address in Caddy as well. Needs Caddy built with the plugin
+	# https://github.com/mholt/caddy-ratelimit (xcaddy build --with github.com/mholt/caddy-ratelimit)
+	# and the "order" line in the global options above.
+	# rate_limit {
+	# 	zone submissions {
+	# 		match {
+	# 			method POST
+	# 		}
+	# 		key {remote_host}
+	# 		events 20
+	# 		window 1m
+	# 	}
+	# }
+
+	reverse_proxy app:8000 {
+		# Caddy sends the client address in X-Forwarded-For. The app trusts it only from the address in
+		# FORWARDED_ALLOW_IPS (Docker: the Caddy container's address, or "*" if port 8000 is not published).
+		transport http {
+			# The reasoner can take several minutes, but requests return immediately (checks run in the
+			# background); the version readability check may take up to about a minute.
+			response_header_timeout 120s
+		}
+	}
+}

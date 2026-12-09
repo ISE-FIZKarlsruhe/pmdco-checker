@@ -219,7 +219,9 @@ def aos_dashboard():
     p = DATA / "aos" / "matrix.json"
     ref = analysis.reference()
     matrix = json.loads(p.read_text()) if p.exists() else {}
-    return aos_html(ref.describe(), matrix, analysis.uplift_from_matrix(ref, matrix))
+    vp = DATA / "aos" / "versions.json"
+    versions = json.loads(vp.read_text()) if vp.exists() else {}
+    return aos_html(ref.describe(), matrix, analysis.uplift_from_matrix(ref, matrix), versions)
 
 
 @app.get("/check", response_class=HTMLResponse)

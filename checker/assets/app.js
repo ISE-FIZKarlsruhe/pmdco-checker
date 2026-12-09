@@ -96,3 +96,15 @@ document.querySelectorAll("button[data-copy]").forEach(function (b) {
     document.getElementById("manual-key").hidden = false;
   }
 })();
+
+// Links to a <details> section (dashboard: versions and pairs in detail) open it.
+(function () {
+  function openTarget() {
+    var id = decodeURIComponent((location.hash || "").slice(1));
+    if (!id || id.indexOf("delete") === 0) return;
+    var el = document.getElementById(id);
+    if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView({ block: "start" }); }
+  }
+  window.addEventListener("hashchange", openTarget);
+  openTarget();
+})();

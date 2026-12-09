@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
+import re
 import subprocess
 import tempfile
 import threading
@@ -46,25 +48,69 @@ def _run_once(path: Path) -> dict:
 
 
 def _run_once_unguarded(path: Path) -> dict:
-    res = {}
-    log = _konclude("consistency", "-i", str(path))
-    res["parse_errors"] = log.count("{error}")
-    res["consistent"] = "is consistent" in log
-    res["unsat"], res["subclass"], res["equivalent"] = [], [], []
-    if res["consistent"]:
-        with tempfile.TemporaryDirectory() as d:
-            out = Path(d) / "cls.owl"
-            _konclude("classification", "-i", str(path), "-o", str(out))
+    """One Konclude classification. It also reports an inconsistent input (log "is inconsistent", output
+    owl:Thing ≡ owl:Nothing), so no separate consistency run is needed."""
+    res = {"unsat": [], "subclass": [], "equivalent": []}
+    with tempfile.TemporaryDirectory() as d:
+        out = Path(d) / "cls.owl"
+        log = _konclude("classification", "-i", str(path), "-o", str(out))
+        res["parse_errors"] = log.count("{error}")
+        inconsistent = "is inconsistent" in log
+        if not inconsistent and out.exists():
             for ax in ET.parse(out).getroot():
                 iris = [c.get("IRI") for c in ax.iter(OWL_NS + "Class")]
                 if ax.tag == OWL_NS + "SubClassOf" and len(iris) == 2:
                     res["subclass"].append(iris)
                 elif ax.tag == OWL_NS + "EquivalentClasses":
                     if NOTHING in iris:
+                        if THING in iris:
+                            inconsistent = True
+                            break
                         res["unsat"] += [i for i in iris if i != NOTHING]
                     else:
                         res["equivalent"].append(iris)
+        elif not out.exists() and not inconsistent:
+            raise RuntimeError("Konclude wrote no classification: " + log[-300:].strip())
+    res["consistent"] = not inconsistent
+    if inconsistent:
+        res["unsat"], res["subclass"], res["equivalent"] = [], [], []
     return res
+
+
+# annotations do not take part in reasoning: they are left out of the reasoner's input (about half of PMDco), and the
+# cache key is computed without them, so changes to labels or definitions do not cause new reasoner runs
+RDF_TYPE = "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>"
+ANNOTATION_PROPERTY = "<http://www.w3.org/2002/07/owl#AnnotationProperty>"
+STANDARD_ANNOTATIONS = {
+    "<http://www.w3.org/2000/01/rdf-schema#label>", "<http://www.w3.org/2000/01/rdf-schema#comment>",
+    "<http://www.w3.org/2000/01/rdf-schema#seeAlso>", "<http://www.w3.org/2000/01/rdf-schema#isDefinedBy>",
+    "<http://www.w3.org/2002/07/owl#versionInfo>", "<http://www.w3.org/2002/07/owl#deprecated>"}
+ANNOTATION_NAMESPACES = ("<http://www.w3.org/2004/02/skos/core#", "<http://purl.org/dc/terms/",
+                         "<http://purl.org/dc/elements/1.1/")
+_TRIPLE = re.compile(r"^(\S+)\s+(<[^>]*>)\s+(.*?)\s*\.\s*$")
+
+
+def reasoning_input(parts: list[Path]) -> str:
+    """The N-Triples of all parts without annotation triples (declared annotation properties and the standard ones)."""
+    texts = [p.read_text(encoding="utf-8") for p in parts]
+    declared = set()
+    for t in texts:
+        for line in t.splitlines():
+            if ANNOTATION_PROPERTY in line and RDF_TYPE in line:
+                m = _TRIPLE.match(line)
+                if m and m.group(2) == RDF_TYPE and m.group(3) == ANNOTATION_PROPERTY:
+                    declared.add(m.group(1))
+    keep = []
+    for t in texts:
+        for line in t.splitlines():
+            m = _TRIPLE.match(line)
+            if m:
+                pred = m.group(2)
+                if pred in declared or pred in STANDARD_ANNOTATIONS or pred.startswith(ANNOTATION_NAMESPACES):
+                    continue
+            if line.strip():
+                keep.append(line)
+    return "\n".join(keep) + "\n"
 
 
 def classify(parts: list[Path], label: str = "", run: int = 1, known_unsat: set | None = None) -> dict:
@@ -72,19 +118,14 @@ def classify(parts: list[Path], label: str = "", run: int = 1, known_unsat: set 
     reported when a second, independent run confirms them. run > 1 requests an independent repetition (own cache
     entry), used to confirm inferred hierarchies. Unsatisfiable classes listed in known_unsat (already established
     for a part of the input) do not trigger a confirmation run."""
-    h = hashlib.sha256()
-    for p in parts:
-        h.update(p.read_bytes())
-    key = h.hexdigest()[:24] + (f"-run{run}" if run > 1 else "")
+    content = reasoning_input(parts)
+    key = "v2-" + hashlib.sha256(content.encode("utf-8")).hexdigest()[:24] + (f"-run{run}" if run > 1 else "")
     cache = CACHE / f"reason-{key}.json"
     if cache.exists():
         return json.loads(cache.read_text())
     with _lock, tempfile.TemporaryDirectory() as d:
         merged = Path(d) / "input.ttl"  # N-Triples is valid Turtle
-        with merged.open("w", encoding="utf-8") as fh:
-            for p in parts:
-                fh.write(p.read_text(encoding="utf-8"))
-                fh.write("\n")
+        merged.write_text(content, encoding="utf-8")
         t0 = time.time()
         res = _run_once(merged)
         res["runs"] = 1
@@ -99,7 +140,9 @@ def classify(parts: list[Path], label: str = "", run: int = 1, known_unsat: set 
         res["hung_runs_restarted"] = res.get("timeouts", 0)
     res["label"] = label
     CACHE.mkdir(parents=True, exist_ok=True)
-    cache.write_text(json.dumps(res))
+    tmp = cache.with_suffix(f".{os.getpid()}.tmp")  # atomic: parallel processes never read a half-written entry
+    tmp.write_text(json.dumps(res))
+    os.replace(tmp, cache)
     return res
 
 

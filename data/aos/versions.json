@@ -1,0 +1,3980 @@
+{
+ "automatce": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 2,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 2,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000848",
+     "label": "DEPRECATED mechanical property",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020131",
+     "label": "DEPRECATED intensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.1": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 2,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000848",
+     "label": "DEPRECATED mechanical property",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020131",
+     "label": "DEPRECATED intensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.2": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 2,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000848",
+     "label": "DEPRECATED mechanical property",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0001044",
+     "label": "DEPRECATED date value specification",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020131",
+     "label": "DEPRECATED intensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  }
+ },
+ "cryo": {
+  "3.0.0": {
+   "status": "does not fit",
+   "consistent": false,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0010100",
+      "label": "elemental semiconductor"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020161",
+      "label": "activity (thermodynamic)"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020210",
+      "label": "elemental crystal"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020213",
+      "label": "grain boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020227",
+      "label": "solute role"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020228",
+      "label": "solvent role"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020229",
+      "label": "solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020230",
+      "label": "solid solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020231",
+      "label": "interstitital solid solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020232",
+      "label": "substitutional solid solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020238",
+      "label": "high angle grain boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020239",
+      "label": "small angle grain boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020240",
+      "label": "twin boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000041",
+      "label": "crystallographic entity in cubic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000047",
+      "label": "bravais lattice triclinic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000048",
+      "label": "bravais lattice monoclinic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000103",
+      "label": "bravais lattice monoclinic base-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000118",
+      "label": "bravais lattice orthorhombic base-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000119",
+      "label": "crystallographic entity in triclinic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000120",
+      "label": "crystallographic entity in monoclinic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000121",
+      "label": "crystallographic entity in orthorhombic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000122",
+      "label": "crystallographic entity in tetragonal system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000123",
+      "label": "crystallographic entity in rhombohedral system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000129",
+      "label": "crystallographic entity in hexagonal system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000131",
+      "label": "bravais lattice orthorhombic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000132",
+      "label": "bravais lattice orthorhombic body-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000133",
+      "label": "bravais lattice orthorhombic face-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000134",
+      "label": "bravais lattice cubic face-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000135",
+      "label": "bravais lattice cubic body-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000136",
+      "label": "bravais lattice cubic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000137",
+      "label": "bravais lattice hexagonal primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000138",
+      "label": "bravais lattice rhombohedral primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000139",
+      "label": "bravais lattice tetragonal primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000140",
+      "label": "bravais lattice tetragonal body-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000379",
+      "label": "cubic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000380",
+      "label": "triclinic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000381",
+      "label": "monoclinic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000382",
+      "label": "orthomombic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000383",
+      "label": "tetragonal crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000384",
+      "label": "rhombohedral crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000385",
+      "label": "hexagonal crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000390",
+      "label": "lattice system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ]
+   ],
+   "caused_by_version_count": 42,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.1": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0010100",
+      "label": "elemental semiconductor"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020161",
+      "label": "activity (thermodynamic)"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020210",
+      "label": "elemental crystal"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020213",
+      "label": "grain boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020227",
+      "label": "solute role"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020228",
+      "label": "solvent role"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020229",
+      "label": "solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020230",
+      "label": "solid solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020231",
+      "label": "interstitital solid solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020232",
+      "label": "substitutional solid solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020238",
+      "label": "high angle grain boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020239",
+      "label": "small angle grain boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020240",
+      "label": "twin boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000041",
+      "label": "crystallographic entity in cubic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000047",
+      "label": "bravais lattice triclinic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000048",
+      "label": "bravais lattice monoclinic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000103",
+      "label": "bravais lattice monoclinic base-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000118",
+      "label": "bravais lattice orthorhombic base-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000119",
+      "label": "crystallographic entity in triclinic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000120",
+      "label": "crystallographic entity in monoclinic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000121",
+      "label": "crystallographic entity in orthorhombic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000122",
+      "label": "crystallographic entity in tetragonal system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000123",
+      "label": "crystallographic entity in rhombohedral system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000129",
+      "label": "crystallographic entity in hexagonal system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000131",
+      "label": "bravais lattice orthorhombic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000132",
+      "label": "bravais lattice orthorhombic body-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000133",
+      "label": "bravais lattice orthorhombic face-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000134",
+      "label": "bravais lattice cubic face-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000135",
+      "label": "bravais lattice cubic body-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000136",
+      "label": "bravais lattice cubic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000137",
+      "label": "bravais lattice hexagonal primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000138",
+      "label": "bravais lattice rhombohedral primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000139",
+      "label": "bravais lattice tetragonal primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000140",
+      "label": "bravais lattice tetragonal body-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000379",
+      "label": "cubic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000380",
+      "label": "triclinic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000381",
+      "label": "monoclinic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000382",
+      "label": "orthomombic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000383",
+      "label": "tetragonal crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000384",
+      "label": "rhombohedral crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000385",
+      "label": "hexagonal crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000390",
+      "label": "lattice system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ]
+   ],
+   "caused_by_version_count": 42,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.2": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0010100",
+      "label": "elemental semiconductor"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020104",
+      "label": "volume fraction"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020161",
+      "label": "activity (thermodynamic)"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020210",
+      "label": "elemental crystal"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020213",
+      "label": "grain boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020227",
+      "label": "solute role"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020228",
+      "label": "solvent role"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020229",
+      "label": "solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020230",
+      "label": "solid solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020231",
+      "label": "interstitital solid solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020232",
+      "label": "substitutional solid solution"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020238",
+      "label": "high angle grain boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020239",
+      "label": "small angle grain boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020240",
+      "label": "twin boundary"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0025036",
+      "label": "area fraction"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0025037",
+      "label": "length fraction"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0025039",
+      "label": "area number density"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0025040",
+      "label": "length number density"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000041",
+      "label": "crystallographic entity in cubic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000047",
+      "label": "bravais lattice triclinic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000048",
+      "label": "bravais lattice monoclinic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000103",
+      "label": "bravais lattice monoclinic base-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000118",
+      "label": "bravais lattice orthorhombic base-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000119",
+      "label": "crystallographic entity in triclinic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000120",
+      "label": "crystallographic entity in monoclinic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000121",
+      "label": "crystallographic entity in orthorhombic system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000122",
+      "label": "crystallographic entity in tetragonal system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000123",
+      "label": "crystallographic entity in rhombohedral system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000129",
+      "label": "crystallographic entity in hexagonal system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000131",
+      "label": "bravais lattice orthorhombic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000132",
+      "label": "bravais lattice orthorhombic body-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000133",
+      "label": "bravais lattice orthorhombic face-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000134",
+      "label": "bravais lattice cubic face-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000135",
+      "label": "bravais lattice cubic body-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000136",
+      "label": "bravais lattice cubic primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000137",
+      "label": "bravais lattice hexagonal primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000138",
+      "label": "bravais lattice rhombohedral primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000139",
+      "label": "bravais lattice tetragonal primitive"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000140",
+      "label": "bravais lattice tetragonal body-centered"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000379",
+      "label": "cubic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000380",
+      "label": "triclinic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000381",
+      "label": "monoclinic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000382",
+      "label": "orthomombic crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000383",
+      "label": "tetragonal crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000384",
+      "label": "rhombohedral crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000385",
+      "label": "hexagonal crystal lattice"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/cryo/CRYO_0000390",
+      "label": "lattice system"
+     },
+     " is unsatisfiable (it can have no instances)"
+    ]
+   ],
+   "caused_by_version_count": 48,
+   "own_problems": 0,
+   "deprecated": []
+  }
+ },
+ "cto": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020050",
+      "label": "portion of silicon"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000000",
+      "label": "material"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020287",
+      "label": "portion of matter in aggregate state"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090000",
+      "label": "semiconductor"
+     }
+    ]
+   ],
+   "caused_by_version_count": 1,
+   "own_problems": 0,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000848",
+     "label": "DEPRECATED mechanical property",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000975",
+     "label": "DEPRECATED test piece role",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.1": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020050",
+      "label": "portion of silicon"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000000",
+      "label": "material"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020287",
+      "label": "portion of matter in aggregate state"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090000",
+      "label": "semiconductor"
+     }
+    ]
+   ],
+   "caused_by_version_count": 1,
+   "own_problems": 0,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000848",
+     "label": "DEPRECATED mechanical property",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000975",
+     "label": "DEPRECATED test piece role",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.2": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020050",
+      "label": "portion of silicon"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000000",
+      "label": "material"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020287",
+      "label": "portion of matter in aggregate state"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090000",
+      "label": "semiconductor"
+     }
+    ]
+   ],
+   "caused_by_version_count": 1,
+   "own_problems": 0,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000848",
+     "label": "DEPRECATED mechanical property",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000975",
+     "label": "DEPRECATED test piece role",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  }
+ },
+ "digitrubber": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 239,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020050",
+      "label": "portion of silicon"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000000",
+      "label": "material"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020287",
+      "label": "portion of matter in aggregate state"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090000",
+      "label": "semiconductor"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020158",
+      "label": "parent phase role"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023003",
+      "label": "property by bearer"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020159",
+      "label": "daughter phase role"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023003",
+      "label": "property by bearer"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020165",
+      "label": "disposition of a phase to transform"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023003",
+      "label": "property by bearer"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0025028",
+      "label": "smelting"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "http://purl.obolibrary.org/obo/OBI_0000011",
+      "label": "obsolete planned process"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0027001",
+      "label": "lamella"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000001",
+      "label": "portion of matter"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0027004",
+      "label": "lath"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000001",
+      "label": "portion of matter"
+     }
+    ]
+   ],
+   "caused_by_version_count": 7,
+   "own_problems": 239,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020131",
+     "label": "DEPRECATED intensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020148",
+     "label": "DEPRECATED extensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.1": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020050",
+      "label": "portion of silicon"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000000",
+      "label": "material"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020287",
+      "label": "portion of matter in aggregate state"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090000",
+      "label": "semiconductor"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020158",
+      "label": "parent phase role"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023003",
+      "label": "property by bearer"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020159",
+      "label": "daughter phase role"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023003",
+      "label": "property by bearer"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020165",
+      "label": "disposition of a phase to transform"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023003",
+      "label": "property by bearer"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0025028",
+      "label": "smelting"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "http://purl.obolibrary.org/obo/OBI_0000011",
+      "label": "obsolete planned process"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0027001",
+      "label": "lamella"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000001",
+      "label": "portion of matter"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0027004",
+      "label": "lath"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000001",
+      "label": "portion of matter"
+     }
+    ]
+   ],
+   "caused_by_version_count": 7,
+   "own_problems": 239,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020131",
+     "label": "DEPRECATED intensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020148",
+     "label": "DEPRECATED extensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.2": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0010034",
+      "label": "curing"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "http://purl.obolibrary.org/obo/OBI_0000011",
+      "label": "obsolete planned process"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020050",
+      "label": "portion of silicon"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000000",
+      "label": "material"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020287",
+      "label": "portion of matter in aggregate state"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090000",
+      "label": "semiconductor"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020158",
+      "label": "parent phase role"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023003",
+      "label": "property by bearer"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020159",
+      "label": "daughter phase role"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023003",
+      "label": "property by bearer"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020165",
+      "label": "disposition of a phase to transform"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023003",
+      "label": "property by bearer"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0025028",
+      "label": "smelting"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "http://purl.obolibrary.org/obo/OBI_0000011",
+      "label": "obsolete planned process"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0027001",
+      "label": "lamella"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000001",
+      "label": "portion of matter"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0027004",
+      "label": "lath"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000001",
+      "label": "portion of matter"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090023",
+      "label": "curing (polymers)"
+     },
+     " gets the new superclass ",
+     {
+      "iri": "http://purl.obolibrary.org/obo/OBI_0000011",
+      "label": "obsolete planned process"
+     }
+    ]
+   ],
+   "caused_by_version_count": 9,
+   "own_problems": 239,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020131",
+     "label": "DEPRECATED intensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020148",
+     "label": "DEPRECATED extensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  }
+ },
+ "glasso": {
+  "3.0.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020252",
+      "label": "growth"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020289",
+      "label": "gas"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020308",
+      "label": "surface property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020311",
+      "label": "classical mechanics property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020312",
+      "label": "electromagnetic property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020318",
+      "label": "intensive property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020335",
+      "label": "characteristic material property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020366",
+      "label": "per mass property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023007",
+      "label": "an object aggregates property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0025024",
+      "label": "growth rate"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0027003",
+      "label": "average lamella thickness"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080075",
+      "label": "optical transmittance"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080077",
+      "label": "optical reflectance"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080080",
+      "label": "thermal diffusivity"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080093",
+      "label": "birefringence"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080114",
+      "label": "refractive index"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080121",
+      "label": "fluid permeability"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080133",
+      "label": "durability"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080134",
+      "label": "wear resistance"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080174",
+      "label": "viscosity"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080196",
+      "label": "thermal expansion coefficient"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080202",
+      "label": "thermal shock resistance"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080204",
+      "label": "water absorption"
+     },
+     " is used as a class, but this version does not contain it"
+    ]
+   ],
+   "caused_by_version_count": 27,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020104",
+      "label": "volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080103",
+      "label": "DEPRECATED volume concentration"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080104",
+      "label": "DEPRECATED volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080105",
+      "label": "DEPRECATED volume mix ratio"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is used as a class, but this version does not contain it"
+    ]
+   ],
+   "caused_by_version_count": 5,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.1": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020104",
+      "label": "volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080103",
+      "label": "DEPRECATED volume concentration"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080104",
+      "label": "DEPRECATED volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080105",
+      "label": "DEPRECATED volume mix ratio"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is used as a class, but this version does not contain it"
+    ]
+   ],
+   "caused_by_version_count": 5,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.2": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": []
+  }
+ },
+ "hto": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 12,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000655",
+      "label": "furnace"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000780",
+      "label": "heat treatment device"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000968",
+      "label": "temperature change device"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000791",
+      "label": "induction furnace"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000780",
+      "label": "heat treatment device"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000968",
+      "label": "temperature change device"
+     }
+    ]
+   ],
+   "caused_by_version_count": 2,
+   "own_problems": 10,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000950",
+     "label": "DEPRECATED stimulating process",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.1": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000655",
+      "label": "furnace"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000780",
+      "label": "heat treatment device"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000968",
+      "label": "temperature change device"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000791",
+      "label": "induction furnace"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000780",
+      "label": "heat treatment device"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000968",
+      "label": "temperature change device"
+     }
+    ]
+   ],
+   "caused_by_version_count": 2,
+   "own_problems": 10,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000950",
+     "label": "DEPRECATED stimulating process",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.2": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000655",
+      "label": "furnace"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000780",
+      "label": "heat treatment device"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000968",
+      "label": "temperature change device"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000791",
+      "label": "induction furnace"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000780",
+      "label": "heat treatment device"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000968",
+      "label": "temperature change device"
+     }
+    ]
+   ],
+   "caused_by_version_count": 2,
+   "own_problems": 10,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000950",
+     "label": "DEPRECATED stimulating process",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  }
+ },
+ "log": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 8,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 8,
+   "deprecated": []
+  },
+  "3.1.1": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 8,
+   "deprecated": []
+  },
+  "3.1.2": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 8,
+   "deprecated": []
+  }
+ },
+ "matsus": {
+  "3.0.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020366",
+      "label": "per mass property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023007",
+      "label": "an object aggregates property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0027003",
+      "label": "average lamella thickness"
+     },
+     " is used as a class, but this version does not contain it"
+    ]
+   ],
+   "caused_by_version_count": 5,
+   "own_problems": 5,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020104",
+      "label": "volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080103",
+      "label": "DEPRECATED volume concentration"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080104",
+      "label": "DEPRECATED volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080105",
+      "label": "DEPRECATED volume mix ratio"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is used as a class, but this version does not contain it"
+    ]
+   ],
+   "caused_by_version_count": 5,
+   "own_problems": 5,
+   "deprecated": []
+  },
+  "3.1.1": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020104",
+      "label": "volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080103",
+      "label": "DEPRECATED volume concentration"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080104",
+      "label": "DEPRECATED volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080105",
+      "label": "DEPRECATED volume mix ratio"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is used as a class, but this version does not contain it"
+    ]
+   ],
+   "caused_by_version_count": 5,
+   "own_problems": 5,
+   "deprecated": []
+  },
+  "3.1.2": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 5,
+   "deprecated": []
+  }
+ },
+ "mech": {
+  "3.0.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020258",
+      "label": "failure"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020307",
+      "label": "bulk property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020308",
+      "label": "surface property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020311",
+      "label": "classical mechanics property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020317",
+      "label": "an objects property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020335",
+      "label": "characteristic material property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020353",
+      "label": "unclassified property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020366",
+      "label": "per mass property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023004",
+      "label": "a portions property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023041",
+      "label": "a sites property"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0025019",
+      "label": "rate"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0060004",
+      "label": "percentage elongation after fracture"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0060010",
+      "label": "extension"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0060018",
+      "label": "percentage reduction of area"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080029",
+      "label": "strain"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080154",
+      "label": "ultimate tensile strength"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080171",
+      "label": "yield stress"
+     },
+     " is used as a class, but this version does not contain it"
+    ]
+   ],
+   "caused_by_version_count": 19,
+   "own_problems": 2,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020104",
+      "label": "volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080103",
+      "label": "DEPRECATED volume concentration"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080104",
+      "label": "DEPRECATED volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080105",
+      "label": "DEPRECATED volume mix ratio"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0060004",
+      "label": "percentage elongation after fracture"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0060010",
+      "label": "extension"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0060018",
+      "label": "percentage reduction of area"
+     },
+     " is used as a class, but this version does not contain it"
+    ]
+   ],
+   "caused_by_version_count": 8,
+   "own_problems": 11,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000950",
+     "label": "DEPRECATED stimulating process",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020006",
+     "label": "OBSOLETE bravais lattice triclinic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020007",
+     "label": "OBSOLETE bravais lattice monoclinic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020008",
+     "label": "OBSOLETE bravais lattice monoclinic base-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020009",
+     "label": "OBSOLETE bravais lattice orthorombic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020010",
+     "label": "OBSOLETE bravais lattice orthorhombic base-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020011",
+     "label": "OBSOLETE bravais lattice orthorhombic body-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020012",
+     "label": "OBSOLETE bravais lattice orthorhombic face-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020013",
+     "label": "OBSOLETE bravais lattice tetragonal primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020014",
+     "label": "OBSOLETE bravais lattice tetragonal body-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020015",
+     "label": "OBSOLETE bravais lattice hexagonal rhombohedral primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020016",
+     "label": "OBSOLETE bravais lattice hexagonal hexagonal primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020017",
+     "label": "OBSOLETE bravais lattice cubic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020018",
+     "label": "OBSOLETE bravais lattice cubic body-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020019",
+     "label": "OBSOLETE bravais lattice cubic face-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020023",
+     "label": "OBSOLETE metallic grain structures",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020027",
+     "label": "OBSOLETE bainite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020097",
+     "label": "OBSOLETE austenite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020099",
+     "label": "OBSOLETE bravais lattice (3D)",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020100",
+     "label": "OBSOLETE ferrite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020107",
+     "label": "OBSOLETE ledeburite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020109",
+     "label": "OBSOLETE pearlite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020110",
+     "label": "DEPRECATED widmanstatten structure",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020111",
+     "label": "OBSOLETE martensite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020116",
+     "label": "DEPRECATED aggregate state value",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020117",
+     "label": "DEPRECATED aggregate state solid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020118",
+     "label": "DEPRECATED aggregate state liquid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020119",
+     "label": "DEPRECATED aggregate state gaseous",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020120",
+     "label": "DEPRECATED aggregate state plasma",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020121",
+     "label": "DEPRECATED aggregate state atom gas",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020122",
+     "label": "DEPRECATED aggregate state supercritical fluid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020123",
+     "label": "DEPRECATED aggregate state mesomorphic",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020124",
+     "label": "DEPRECATED aggregate state suprafluid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020125",
+     "label": "DEPRECATED aggregate state suprasolid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020131",
+     "label": "DEPRECATED intensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020216",
+     "label": "DEPRECATED order scale value",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020217",
+     "label": "DEPRECATED short range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020218",
+     "label": "DEPRECATED medium range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020219",
+     "label": "DEPRECATED long range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020242",
+     "label": "DEPRECATED no range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.1": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020104",
+      "label": "volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080103",
+      "label": "DEPRECATED volume concentration"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080104",
+      "label": "DEPRECATED volume fraction"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0080105",
+      "label": "DEPRECATED volume mix ratio"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020365",
+      "label": "per volume property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023001",
+      "label": "normalized property"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0023002",
+      "label": "facetted property"
+     }
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020271",
+      "label": "volume per mass"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0060004",
+      "label": "percentage elongation after fracture"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0060010",
+      "label": "extension"
+     },
+     " is used as a class, but this version does not contain it"
+    ],
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0060018",
+      "label": "percentage reduction of area"
+     },
+     " is used as a class, but this version does not contain it"
+    ]
+   ],
+   "caused_by_version_count": 8,
+   "own_problems": 11,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000950",
+     "label": "DEPRECATED stimulating process",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020006",
+     "label": "OBSOLETE bravais lattice triclinic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020007",
+     "label": "OBSOLETE bravais lattice monoclinic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020008",
+     "label": "OBSOLETE bravais lattice monoclinic base-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020009",
+     "label": "OBSOLETE bravais lattice orthorombic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020010",
+     "label": "OBSOLETE bravais lattice orthorhombic base-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020011",
+     "label": "OBSOLETE bravais lattice orthorhombic body-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020012",
+     "label": "OBSOLETE bravais lattice orthorhombic face-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020013",
+     "label": "OBSOLETE bravais lattice tetragonal primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020014",
+     "label": "OBSOLETE bravais lattice tetragonal body-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020015",
+     "label": "OBSOLETE bravais lattice hexagonal rhombohedral primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020016",
+     "label": "OBSOLETE bravais lattice hexagonal hexagonal primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020017",
+     "label": "OBSOLETE bravais lattice cubic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020018",
+     "label": "OBSOLETE bravais lattice cubic body-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020019",
+     "label": "OBSOLETE bravais lattice cubic face-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020023",
+     "label": "OBSOLETE metallic grain structures",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020027",
+     "label": "OBSOLETE bainite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020097",
+     "label": "OBSOLETE austenite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020099",
+     "label": "OBSOLETE bravais lattice (3D)",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020100",
+     "label": "OBSOLETE ferrite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020107",
+     "label": "OBSOLETE ledeburite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020109",
+     "label": "OBSOLETE pearlite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020110",
+     "label": "DEPRECATED widmanstatten structure",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020111",
+     "label": "OBSOLETE martensite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020116",
+     "label": "DEPRECATED aggregate state value",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020117",
+     "label": "DEPRECATED aggregate state solid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020118",
+     "label": "DEPRECATED aggregate state liquid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020119",
+     "label": "DEPRECATED aggregate state gaseous",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020120",
+     "label": "DEPRECATED aggregate state plasma",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020121",
+     "label": "DEPRECATED aggregate state atom gas",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020122",
+     "label": "DEPRECATED aggregate state supercritical fluid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020123",
+     "label": "DEPRECATED aggregate state mesomorphic",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020124",
+     "label": "DEPRECATED aggregate state suprafluid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020125",
+     "label": "DEPRECATED aggregate state suprasolid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020131",
+     "label": "DEPRECATED intensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020216",
+     "label": "DEPRECATED order scale value",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020217",
+     "label": "DEPRECATED short range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020218",
+     "label": "DEPRECATED medium range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020219",
+     "label": "DEPRECATED long range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020242",
+     "label": "DEPRECATED no range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.2": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 11,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000950",
+     "label": "DEPRECATED stimulating process",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020006",
+     "label": "OBSOLETE bravais lattice triclinic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020007",
+     "label": "OBSOLETE bravais lattice monoclinic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020008",
+     "label": "OBSOLETE bravais lattice monoclinic base-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020009",
+     "label": "OBSOLETE bravais lattice orthorombic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020010",
+     "label": "OBSOLETE bravais lattice orthorhombic base-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020011",
+     "label": "OBSOLETE bravais lattice orthorhombic body-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020012",
+     "label": "OBSOLETE bravais lattice orthorhombic face-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020013",
+     "label": "OBSOLETE bravais lattice tetragonal primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020014",
+     "label": "OBSOLETE bravais lattice tetragonal body-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020015",
+     "label": "OBSOLETE bravais lattice hexagonal rhombohedral primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020016",
+     "label": "OBSOLETE bravais lattice hexagonal hexagonal primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020017",
+     "label": "OBSOLETE bravais lattice cubic primitive",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020018",
+     "label": "OBSOLETE bravais lattice cubic body-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020019",
+     "label": "OBSOLETE bravais lattice cubic face-centered",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020023",
+     "label": "OBSOLETE metallic grain structures",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020027",
+     "label": "OBSOLETE bainite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020097",
+     "label": "OBSOLETE austenite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020099",
+     "label": "OBSOLETE bravais lattice (3D)",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020100",
+     "label": "OBSOLETE ferrite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020107",
+     "label": "OBSOLETE ledeburite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020109",
+     "label": "OBSOLETE pearlite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020110",
+     "label": "DEPRECATED widmanstatten structure",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020111",
+     "label": "OBSOLETE martensite",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020116",
+     "label": "DEPRECATED aggregate state value",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020117",
+     "label": "DEPRECATED aggregate state solid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020118",
+     "label": "DEPRECATED aggregate state liquid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020119",
+     "label": "DEPRECATED aggregate state gaseous",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020120",
+     "label": "DEPRECATED aggregate state plasma",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020121",
+     "label": "DEPRECATED aggregate state atom gas",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020122",
+     "label": "DEPRECATED aggregate state supercritical fluid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020123",
+     "label": "DEPRECATED aggregate state mesomorphic",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020124",
+     "label": "DEPRECATED aggregate state suprafluid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020125",
+     "label": "DEPRECATED aggregate state suprasolid",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020131",
+     "label": "DEPRECATED intensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020216",
+     "label": "DEPRECATED order scale value",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020217",
+     "label": "DEPRECATED short range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020218",
+     "label": "DEPRECATED medium range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020219",
+     "label": "DEPRECATED long range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020242",
+     "label": "DEPRECATED no range order",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  }
+ },
+ "micro": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020148",
+     "label": "DEPRECATED extensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.1": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020148",
+     "label": "DEPRECATED extensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.2": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020148",
+     "label": "DEPRECATED extensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  }
+ },
+ "mwo": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.1": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.2": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": []
+  }
+ },
+ "ontomat": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 2,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 2,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020148",
+     "label": "DEPRECATED extensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.1": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 2,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020148",
+     "label": "DEPRECATED extensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.2": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 2,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0020148",
+     "label": "DEPRECATED extensive quality",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  }
+ },
+ "tto": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 2,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020050",
+      "label": "portion of silicon"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000000",
+      "label": "material"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020287",
+      "label": "portion of matter in aggregate state"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090000",
+      "label": "semiconductor"
+     }
+    ]
+   ],
+   "caused_by_version_count": 1,
+   "own_problems": 2,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000848",
+     "label": "DEPRECATED mechanical property",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000975",
+     "label": "DEPRECATED test piece role",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.1": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020050",
+      "label": "portion of silicon"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000000",
+      "label": "material"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020287",
+      "label": "portion of matter in aggregate state"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090000",
+      "label": "semiconductor"
+     }
+    ]
+   ],
+   "caused_by_version_count": 1,
+   "own_problems": 2,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000848",
+     "label": "DEPRECATED mechanical property",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000975",
+     "label": "DEPRECATED test piece role",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.2": {
+   "status": "does not fit",
+   "consistent": true,
+   "caused_by_version": [
+    [
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020050",
+      "label": "portion of silicon"
+     },
+     " gets the new superclasses ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0000000",
+      "label": "material"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020287",
+      "label": "portion of matter in aggregate state"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0020293",
+      "label": "solid"
+     },
+     ", ",
+     {
+      "iri": "https://w3id.org/pmd/co/PMD_0090000",
+      "label": "semiconductor"
+     }
+    ]
+   ],
+   "caused_by_version_count": 1,
+   "own_problems": 2,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000848",
+     "label": "DEPRECATED mechanical property",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    },
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000975",
+     "label": "DEPRECATED test piece role",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  }
+ },
+ "vto": {
+  "3.0.0": {
+   "status": "fits",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": []
+  },
+  "3.1.0": {
+   "status": "does not fit",
+   "consistent": false,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000975",
+     "label": "DEPRECATED test piece role",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.1": {
+   "status": "does not fit",
+   "consistent": false,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000975",
+     "label": "DEPRECATED test piece role",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  },
+  "3.1.2": {
+   "status": "deprecated",
+   "consistent": true,
+   "caused_by_version": [],
+   "caused_by_version_count": 0,
+   "own_problems": 0,
+   "deprecated": [
+    {
+     "iri": "https://w3id.org/pmd/co/PMD_0000975",
+     "label": "DEPRECATED test piece role",
+     "replaced_by": null,
+     "replaced_by_label": ""
+    }
+   ]
+  }
+ }
+}

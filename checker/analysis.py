@@ -15,7 +15,7 @@ from rdflib.namespace import DCTERMS, OWL, RDF, RDFS, SKOS
 from .config import CACHE, DATA, PAIR_BASE, PMDCO_ARCHIVE, PMDCO_VERSIONS, UNRELEASED
 from .owl import (BUILTIN, CLASS_OBJ, ENTITY, LIST_PREDS, PMD, REPLACED_BY, declare_missing, entity_kinds,
                   is_pmd, label_of, labels_by_entity, load, logical_keys, pmd_axiom_keys, strip_bundled,
-                  strip_imports, _closure, canon, is_logical, annotation_index, is_assertion, LOGICAL, OBO)
+                  strip_imports, _closure, canon, is_logical, annotation_index, is_assertion, LOGICAL, OBO, write_nt)
 from .reasoner import NOTHING, THING, Hierarchy, classify
 
 RANK = {"incoherent": 5, "broken": 4, "changes core": 3, "no pmdco": 2, "warnings": 2, "compatible": 1, "error": 6}
@@ -65,7 +65,7 @@ def prepare_own(path: Path, ref: "Reference", out_nt: Path, built_on: set | None
     # IRIs in the PMD namespace the file itself declares (before declarations for merely used terms are added)
     self_declared = sorted(str(x) for x in own.subjects(RDF.type, None) if is_pmd(x) and x not in ref.terms)
     added = declare_missing(own, ref.kind_hint)
-    own.serialize(out_nt, format="nt", encoding="utf-8")
+    write_nt(own, out_nt)
     kept_pmd = [k for k in res["kept"] if is_pmd(URIRef(k["term"]))]
     kept_upper = [k for k in res["kept"] if not is_pmd(URIRef(k["term"]))]
     which = ("PMDco " + " / ".join(sorted(built_on)) + ", the version the ontology is built on,") if other is not None \
@@ -104,7 +104,7 @@ class Reference:
             g = Graph().parse(path)
             nt = CACHE / f"pmdco-{v}.nt"
             if not nt.exists():
-                g.serialize(nt, format="nt", encoding="utf-8")
+                write_nt(g, nt)
             kinds = entity_kinds(g)
             self.terms |= {s for s in g.subjects(RDF.type, None) if isinstance(s, URIRef)}
             for t in ENTITY:
@@ -137,6 +137,8 @@ class Reference:
         self.aos = {}
         for name, m in meta.items():
             nt = DATA / "aos" / f"{name}.nt"
+            if not nt.exists():  # newly added, not prepared yet (scripts/build_reference.py creates the file)
+                continue
             g = Graph().parse(nt, format="nt")
             own = {s for s in g.subjects(RDF.type, None) if isinstance(s, URIRef) and s not in self.terms
                    and not is_pmd(s) and not str(s).startswith(BUILTIN)}
@@ -195,7 +197,7 @@ class Reference:
             return None
         nt = CACHE / f"pmdco-{v}.nt"
         if not nt.exists():
-            Graph().parse(src).serialize(nt, format="nt", encoding="utf-8")
+            write_nt(Graph().parse(src), nt)
         return nt
 
     def label(self, iri, *extra) -> str:
@@ -581,7 +583,7 @@ def entailed_by_pmdco(ref, own: Graph, axioms: list, v: str, workdir: Path) -> s
                 if kind in ENTITY:
                     tests.add((x, RDF.type, kind))
         nt = workdir / "entailment-tests.nt"
-        tests.serialize(nt, format="nt", encoding="utf-8")
+        write_nt(tests, nt)
         try:
             T = classify([d["nt"], nt], f"entailment tests on PMDco {v}",
                          known_unsat=set(R.get("unsat", [])) | {str(x) for x in tests.subjects(RDF.type, OWL.Class)

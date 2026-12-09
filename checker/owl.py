@@ -172,6 +172,15 @@ def _gc(g: Graph, b):
                 todo.append(o)
 
 
+def write_nt(g: Graph, path) -> None:
+    """Write g as N-Triples with canonical blank-node names and sorted lines, so the same content always gives the same
+    bytes (the reasoner cache is keyed by the bytes)."""
+    from rdflib.compare import to_canonical_graph
+    lines = to_canonical_graph(g).serialize(format="nt").splitlines()
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(sorted({l for l in lines if l.strip()})) + "\n")
+
+
 def annotation_index(g: Graph, props: set = frozenset()) -> dict:
     """{(subject, predicate): {(value, language)}} for the annotations of PMD terms (everything that is not a
     declaration, logical axiom or assertion)."""

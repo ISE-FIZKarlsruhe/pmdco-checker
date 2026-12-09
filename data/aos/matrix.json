@@ -1,19 +1,19 @@
 {
- "created": "2026-12-07",
+ "created": "2026-12-09",
  "pairs": {
   "automatce|cryo": {
-   "status": "fine",
-   "reason": null,
-   "compared_on": "3.1.2",
-   "upload_via": "fits",
-   "ao_via": "fits",
-   "consistent": true,
+   "status": "not compared",
+   "reason": "no common PMDco version: PMDco version not determinable; yours is built on or fits 3.0.0, 3.1.0, 3.1.1, 3.1.2",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
    "shared_terms": 4,
-   "new_unsat": [],
-   "class_changes": [],
-   "class_change_count": 0,
-   "inferred_equivalences": [],
-   "inferred_equivalence_count": 0,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
@@ -51,7 +51,7 @@
    "upload_via": "built on",
    "ao_via": "built on",
    "consistent": true,
-   "shared_terms": 4,
+   "shared_terms": 5,
    "new_unsat": [],
    "class_changes": [],
    "class_change_count": 0,
@@ -69,22 +69,12 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/log/LOG_1000011",
-     "label": "agent",
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010101",
+     "label": "filler",
      "other": [
       {
-       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000027",
-       "label": "agent"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/log/LOG_1000102",
-     "label": "raw material",
-     "other": [
-      {
-       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000123",
-       "label": "raw material"
+       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000295",
+       "label": "filler"
       }
      ]
     },
@@ -109,17 +99,64 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010101",
-     "label": "filler",
+     "iri": "https://w3id.org/pmd/log/LOG_1000102",
+     "label": "raw material",
      "other": [
       {
-       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000295",
-       "label": "filler"
+       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000123",
+       "label": "raw material"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000011",
+     "label": "agent",
+     "other": [
+      {
+       "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000027",
+       "label": "agent"
       }
      ]
     }
    ],
    "label_duplicate_count": 6
+  },
+  "automatce|glasso": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "built on",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010054",
+     "label": "recycling",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/glass-ontology/GLASSO_0000028",
+       "label": "recycling"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010348",
+     "label": "specific volume",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/glass-ontology/GLASSO_0000024",
+       "label": "specific volume"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 2
   },
   "automatce|hto": {
    "status": "fine",
@@ -144,7 +181,7 @@
    "upload_via": "fits",
    "ao_via": "fits",
    "consistent": true,
-   "shared_terms": 87,
+   "shared_terms": 83,
    "new_unsat": [],
    "class_changes": [],
    "class_change_count": 0,
@@ -164,10 +201,87 @@
    ],
    "label_duplicate_count": 1
   },
+  "automatce|matsus": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "built on",
+   "consistent": true,
+   "shared_terms": 79,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010076",
+     "label": "reusability",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/matsus/MATSUS_0000086",
+       "label": "reusability"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010231",
+     "label": "remanufacturability",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/matsus/MATSUS_0000087",
+       "label": "remanufacturability"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010074",
+     "label": "product quality",
+     "other": [
+      {
+       "iri": "http://w3id.org/dppo/ontology/dpp-info/ProductQuality",
+       "label": "Product quality"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010128",
+     "label": "primary material",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/matsus/MATSUS_0000040",
+       "label": "primary material"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010127",
+     "label": "secondary material",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/matsus/MATSUS_0000003",
+       "label": "secondary material"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010006",
+     "label": "recycled material",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/matsus/MATSUS_0000002",
+       "label": "recycled material"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 6
+  },
   "automatce|mech": {
    "status": "fine",
    "reason": null,
-   "compared_on": "3.1.1",
+   "compared_on": "3.1.2",
    "upload_via": "fits",
    "ao_via": "built on",
    "consistent": true,
@@ -196,6 +310,150 @@
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
+  "automatce|mwo": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 5,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "http://xmlns.com/foaf/0.1/Person",
+     "label": "person",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004",
+       "label": "person"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000054",
+     "label": "agent role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229",
+       "label": "agent role"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000064",
+     "label": "service provider role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000230",
+       "label": "service provider role"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0000019",
+     "label": "material identifier",
+     "other": [
+      {
+       "iri": "http://purls.helmholtz-metadaten.de/mwo/MWO_0001099",
+       "label": "material identifier"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010293",
+     "label": "simulation software",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001048",
+       "label": "simulation software"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000011",
+     "label": "agent",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
+       "label": "agent"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 6
+  },
+  "automatce|ontomat": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0000031",
+     "label": "flexural strength",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/ao/poly/PPO_0001118",
+       "label": "flexural strength"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0000023",
+     "label": "viscosity",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/ao/poly/PPO_0001102",
+       "label": "viscosity"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0000026",
+     "label": "glass transition temperature",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/ao/poly/PPO_0001105",
+       "label": "glass transition temperature"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0000030",
+     "label": "flexural modulus",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/ao/poly/PPO_0001129",
+       "label": "flexural modulus"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/automatce/AUTOMATCE_0010003",
+     "label": "water absorption",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/ao/poly/PPO_0001106",
+       "label": "water absorption"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 5
+  },
   "automatce|tto": {
    "status": "overlap",
    "reason": null,
@@ -210,6 +468,16 @@
    "inferred_equivalences": [],
    "inferred_equivalence_count": 0,
    "label_duplicates": [
+    {
+     "iri": "http://xmlns.com/foaf/0.1/Person",
+     "label": "person",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004",
+       "label": "person"
+      }
+     ]
+    },
     {
      "iri": "https://w3id.org/pmd/log/LOG_1000054",
      "label": "agent role",
@@ -227,16 +495,6 @@
       {
        "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
        "label": "agent"
-      }
-     ]
-    },
-    {
-     "iri": "http://xmlns.com/foaf/0.1/Person",
-     "label": "person",
-     "other": [
-      {
-       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004",
-       "label": "person"
       }
      ]
     }
@@ -271,82 +529,114 @@
    "label_duplicate_count": 1
   },
   "cryo|cto": {
-   "status": "fine",
-   "reason": null,
-   "compared_on": "3.0.0",
-   "upload_via": "fits",
-   "ao_via": "built on",
-   "consistent": true,
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
    "shared_terms": 4,
-   "new_unsat": [],
-   "class_changes": [],
-   "class_change_count": 0,
-   "inferred_equivalences": [],
-   "inferred_equivalence_count": 0,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
   "cryo|digitrubber": {
-   "status": "fine",
-   "reason": null,
-   "compared_on": "3.0.0",
-   "upload_via": "fits",
-   "ao_via": "built on",
-   "consistent": true,
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0-dev, fits 3.0.0; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
    "shared_terms": 8,
-   "new_unsat": [],
-   "class_changes": [],
-   "class_change_count": 0,
-   "inferred_equivalences": [],
-   "inferred_equivalence_count": 0,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "cryo|glasso": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.1.2, fits 3.1.2; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 4,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
   "cryo|hto": {
-   "status": "contradiction",
-   "reason": null,
-   "compared_on": "3.0.0",
-   "upload_via": "fits",
-   "ao_via": "built on",
-   "consistent": false,
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
    "shared_terms": 5,
-   "new_unsat": [],
-   "class_changes": [],
-   "class_change_count": 0,
-   "inferred_equivalences": [],
-   "inferred_equivalence_count": 0,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
   "cryo|log": {
-   "status": "fine",
-   "reason": null,
-   "compared_on": "3.1.2",
-   "upload_via": "fits",
-   "ao_via": "fits",
-   "consistent": true,
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0, 3.1.0, 3.1.1, 3.1.2; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
    "shared_terms": 4,
-   "new_unsat": [],
-   "class_changes": [],
-   "class_change_count": 0,
-   "inferred_equivalences": [],
-   "inferred_equivalence_count": 0,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "cryo|matsus": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.1.1 / 3.1.2, fits 3.1.2; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 4,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
   "cryo|mech": {
-   "status": "fine",
-   "reason": null,
-   "compared_on": "3.1.1",
-   "upload_via": "fits",
-   "ao_via": "built on",
-   "consistent": true,
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.1.2, fits 3.1.2; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
    "shared_terms": 11,
-   "new_unsat": [],
-   "class_changes": [],
-   "class_change_count": 0,
-   "inferred_equivalences": [],
-   "inferred_equivalence_count": 0,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
@@ -354,8 +644,8 @@
    "status": "same ontology",
    "reason": null,
    "compared_on": null,
-   "upload_via": "fits",
-   "ao_via": "fits",
+   "upload_via": null,
+   "ao_via": null,
    "consistent": null,
    "shared_terms": 386,
    "new_unsat": null,
@@ -364,646 +654,6 @@
    "inferred_equivalences": null,
    "inferred_equivalence_count": null,
    "label_duplicates": [
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000377",
-     "label": "-I 4 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000359",
-       "label": "I 4 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000365",
-       "label": "I -4 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000279",
-     "label": "-P 4c 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000241",
-       "label": "P 4c 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000253",
-       "label": "P 4c -2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000221",
-     "label": "-I 2b 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000172",
-       "label": "I 2b 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
-     "label": "-P 4 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
-       "label": "P 4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
-       "label": "P 4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
-       "label": "P -4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
-       "label": "P -4 -2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
-     "label": "I 4 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
-       "label": "I 4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
-       "label": "I -4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
-       "label": "I -4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
-       "label": "-I 4 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000352",
-     "label": "-I 2 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000345",
-       "label": "I 2 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000373",
-     "label": "-F 4 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000357",
-       "label": "F 4 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000364",
-       "label": "F -4 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
-     "label": "P -4 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
-       "label": "P 4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
-       "label": "P 4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
-       "label": "P -4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
-       "label": "-P 4 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000175",
-     "label": "P 2 -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000197",
-       "label": "-P 2 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000275",
-     "label": "-P 4 2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000248",
-       "label": "P 4 -2ab space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000261",
-       "label": "P -4 2ab space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000265",
-       "label": "P -4 -2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000357",
-     "label": "F 4 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000364",
-       "label": "F -4 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000373",
-       "label": "-F 4 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000298",
-     "label": "P 3 2\" space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000304",
-       "label": "P 3 -2\" space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000312",
-       "label": "-P 3 2\" space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000150",
-     "label": "-P 1 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000149",
-       "label": "P 1 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
-     "label": "I -4 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
-       "label": "I 4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
-       "label": "I 4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
-       "label": "I -4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
-       "label": "-I 4 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000213",
-     "label": "-C 2 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000169",
-       "label": "C 2 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000183",
-       "label": "C 2 -2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000155",
-     "label": "P -2yc space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000161",
-       "label": "-P 2yc space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000310",
-     "label": "-P 3 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000297",
-       "label": "P 3 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000305",
-       "label": "P 3 -2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000284",
-     "label": "-P 4n 2n space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000242",
-       "label": "P 4n 2n space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000250",
-       "label": "P 4n -2n space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000288",
-     "label": "-I 4 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000256",
-       "label": "I 4 -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000268",
-       "label": "I -4 -2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000182",
-     "label": "P 2 -2n space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000206",
-       "label": "-P 2 2n space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
-     "label": "P 4 -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
-       "label": "P -4 2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
-       "label": "P -4 -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
-       "label": "-P 4 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000394",
-     "label": "-P 2ybc space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000162",
-       "label": "has Miller indices family under cubic symmetry"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000232",
-     "label": "-P 4c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000225",
-       "label": "P 4c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000354",
-     "label": "-I 2b 2c 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000347",
-       "label": "I 2b 2c 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000249",
-     "label": "P 4c -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000280",
-       "label": "-P 4c 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000378",
-     "label": "-I 4bd 2c 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000362",
-       "label": "I 4bd 2c 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000368",
-       "label": "I -4bd 2c 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000248",
-     "label": "P 4 -2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000261",
-       "label": "P -4 2ab space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000265",
-       "label": "P -4 -2ab space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000275",
-       "label": "-P 4 2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000190",
-     "label": "F 2 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000170",
-       "label": "is cubic"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000217",
-       "label": "-F 2 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000268",
-     "label": "I -4 -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000256",
-       "label": "I 4 -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000288",
-       "label": "-I 4 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000312",
-     "label": "-P 3 2\" space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000298",
-       "label": "P 3 2\" space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000304",
-       "label": "P 3 -2\" space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000348",
-     "label": "-P 2 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000343",
-       "label": "P 2 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000388",
-     "label": "F 2 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000170",
-       "label": "is cubic"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000190",
-       "label": "F 2 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000217",
-       "label": "-F 2 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000342",
-     "label": "-P 6c 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000330",
-       "label": "P 6c 2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000334",
-       "label": "P 6c -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000338",
-       "label": "P -6c -2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000280",
-     "label": "-P 4c 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000249",
-       "label": "P 4c -2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
-     "label": "P -4 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
-       "label": "P 4 -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
-       "label": "P -4 -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
-       "label": "-P 4 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000254",
-     "label": "P 4c -2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000283",
-       "label": "-P 4c 2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000229",
-     "label": "P -4 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000223",
-       "label": "P 4 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000231",
-       "label": "-P 4 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000395",
-     "label": "C 2c 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000168",
-       "label": "denoted by family under cubic symmetry"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000184",
-       "label": "C 2c -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000211",
-       "label": "-C 2c 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000356",
-     "label": "P 4n 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000366",
-       "label": "P -4n 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000371",
-       "label": "-P 4n 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000167",
-     "label": "P 2ac 2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000209",
-       "label": "-P 2ac 2ab space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000399",
-     "label": "has l",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000019",
-       "label": "has l"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000241",
-     "label": "P 4c 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000253",
-       "label": "P 4c -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000279",
-       "label": "-P 4c 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000374",
-     "label": "-F 4a 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000367",
-       "label": "F -4a 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000396",
-     "label": "C -2yc space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000157",
-       "label": "Miller indices family of"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000163",
-       "label": "-C 2yc space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000171",
-     "label": "I 2 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000192",
-       "label": "I 2 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000219",
-       "label": "-I 2 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000153",
-     "label": "C 2y space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000156",
-       "label": "C -2y space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000160",
-       "label": "-C 2y space group"
-      }
-     ]
-    },
     {
      "iri": "https://w3id.org/pmd/cryo/CRYO_0000296",
      "label": "-R 3 space group",
@@ -1015,124 +665,58 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000339",
-     "label": "-P 6 2 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000369",
+     "label": "-P 4 2 3 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000325",
-       "label": "P 6 2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000355",
+       "label": "P 4 2 3 space group"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000331",
-       "label": "P 6 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000335",
-       "label": "P -6 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000337",
-       "label": "P -6 -2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000363",
+       "label": "P -4 2 3 space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000367",
-     "label": "F -4a 2 3 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000307",
+     "label": "P 3 -2c space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000374",
-       "label": "-F 4a 2 3 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000311",
+       "label": "-P 3 2c space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000324",
-     "label": "-P 6c space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000265",
+     "label": "P -4 -2ab space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000321",
-       "label": "P 6c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000333",
-     "label": "P 6c -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000336",
-       "label": "P -6c 2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000248",
+       "label": "P 4 -2ab space group"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000341",
-       "label": "-P 6c 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000203",
-     "label": "-P 2 2ab space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000166",
-       "label": "P 2 2ab space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000261",
+       "label": "P -4 2ab space group"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000180",
-       "label": "P 2 -2ab space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000275",
+       "label": "-P 4 2ab space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000172",
-     "label": "I 2b 2c space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000169",
+     "label": "C 2 2 space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000221",
-       "label": "-I 2b 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000400",
-     "label": "has k",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000018",
-       "label": "has k"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
-     "label": "-P 4 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
-       "label": "P 4 -2c space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000183",
+       "label": "C 2 -2 space group"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
-       "label": "P -4 2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
-       "label": "P -4 -2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000173",
-     "label": "P 2 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000164",
-       "label": "denoted by family"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000195",
-       "label": "-P 2 2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000213",
+       "label": "-C 2 2 space group"
       }
      ]
     },
@@ -1147,264 +731,6 @@
       {
        "iri": "https://w3id.org/pmd/cryo/CRYO_0000235",
        "label": "-I 4 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000335",
-     "label": "P -6 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000325",
-       "label": "P 6 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000331",
-       "label": "P 6 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000337",
-       "label": "P -6 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000339",
-       "label": "-P 6 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000266",
-     "label": "P -4 -2n space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000252",
-       "label": "P 4 -2n space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000262",
-       "label": "P -4 2n space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000276",
-       "label": "-P 4 2n space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000397",
-     "label": "-P 2y space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000151",
-       "label": "P 2y space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000154",
-       "label": "P -2y space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000158",
-       "label": "under symmetry"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000330",
-     "label": "P 6c 2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000334",
-       "label": "P 6c -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000338",
-       "label": "P -6c -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000342",
-       "label": "-P 6c 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000313",
-     "label": "-P 3 2\"c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000306",
-       "label": "P 3 -2\"c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
-     "label": "I -4 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
-       "label": "I 4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
-       "label": "I 4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
-       "label": "I -4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
-       "label": "-I 4 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
-     "label": "P 4 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
-       "label": "P 4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
-       "label": "P -4 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
-       "label": "P -4 -2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
-       "label": "-P 4 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000256",
-     "label": "I 4 -2c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000268",
-       "label": "I -4 -2c space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000288",
-       "label": "-I 4 2c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000321",
-     "label": "P 6c space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000324",
-       "label": "-P 6c space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000355",
-     "label": "P 4 2 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000363",
-       "label": "P -4 2 3 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000369",
-       "label": "-P 4 2 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000250",
-     "label": "P 4n -2n space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000242",
-       "label": "P 4n 2n space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000284",
-       "label": "-P 4n 2n space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000294",
-     "label": "R 3 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000296",
-       "label": "-R 3 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000305",
-     "label": "P 3 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000297",
-       "label": "P 3 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000310",
-       "label": "-P 3 2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000201",
-     "label": "-P 2ac 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000179",
-       "label": "P 2ac -2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000211",
-     "label": "-C 2c 2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000168",
-       "label": "denoted by family under cubic symmetry"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000184",
-       "label": "C 2c -2 space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000160",
-     "label": "-C 2y space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000153",
-       "label": "C 2y space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000156",
-       "label": "C -2y space group"
-      }
-     ]
-    },
-    {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000192",
-     "label": "I 2 -2 space group",
-     "other": [
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000171",
-       "label": "I 2 2 space group"
-      },
-      {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000219",
-       "label": "-I 2 2 space group"
       }
      ]
     },
@@ -1431,6 +757,16 @@
      ]
     },
     {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000201",
+     "label": "-P 2ac 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000179",
+       "label": "P 2ac -2 space group"
+      }
+     ]
+    },
+    {
      "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
      "label": "P 4 2 space group",
      "other": [
@@ -1453,26 +789,680 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000195",
-     "label": "-P 2 2 space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000153",
+     "label": "C 2y space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000156",
+       "label": "C -2y space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000160",
+       "label": "-C 2y space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
+     "label": "P 4 -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
+       "label": "P -4 2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
+       "label": "P -4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
+       "label": "-P 4 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000225",
+     "label": "P 4c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000232",
+       "label": "-P 4c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000159",
+     "label": "-P 2yb space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000152",
+       "label": "has Miller indices family"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000374",
+     "label": "-F 4a 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000367",
+       "label": "F -4a 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000217",
+     "label": "-F 2 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000170",
+       "label": "is cubic"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000190",
+       "label": "F 2 -2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000363",
+     "label": "P -4 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000355",
+       "label": "P 4 2 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000369",
+       "label": "-P 4 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
+     "label": "P 4 -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
+       "label": "P 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
+       "label": "P -4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
+       "label": "P -4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
+       "label": "-P 4 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000266",
+     "label": "P -4 -2n space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000252",
+       "label": "P 4 -2n space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000262",
+       "label": "P -4 2n space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000276",
+       "label": "-P 4 2n space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000343",
+     "label": "P 2 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000348",
+       "label": "-P 2 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
+     "label": "P -4 -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
+       "label": "P 4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
+       "label": "P -4 2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
+       "label": "-P 4 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000283",
+     "label": "-P 4c 2ab space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000254",
+       "label": "P 4c -2ab space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000322",
+     "label": "P -6 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000316",
+       "label": "P 6 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000323",
+       "label": "-P 6 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000325",
+     "label": "P 6 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000331",
+       "label": "P 6 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000335",
+       "label": "P -6 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000337",
+       "label": "P -6 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000339",
+       "label": "-P 6 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000315",
+     "label": "-R 3 2\"c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000309",
+       "label": "R 3 -2\"c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000342",
+     "label": "-P 6c 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000330",
+       "label": "P 6c 2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000334",
+       "label": "P 6c -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000338",
+       "label": "P -6c -2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000232",
+     "label": "-P 4c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000225",
+       "label": "P 4c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
+     "label": "I 4 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
+       "label": "I 4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
+       "label": "I -4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
+       "label": "I -4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
+       "label": "-I 4 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000345",
+     "label": "I 2 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000352",
+       "label": "-I 2 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
+     "label": "I -4 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
+       "label": "I 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
+       "label": "I 4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
+       "label": "I -4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
+       "label": "-I 4 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000377",
+     "label": "-I 4 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000359",
+       "label": "I 4 2 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000365",
+       "label": "I -4 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000354",
+     "label": "-I 2b 2c 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000347",
+       "label": "I 2b 2c 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000347",
+     "label": "I 2b 2c 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000354",
+       "label": "-I 2b 2c 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000203",
+     "label": "-P 2 2ab space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000166",
+       "label": "P 2 2ab space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000180",
+       "label": "P 2 -2ab space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
+     "label": "I -4 -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
+       "label": "I 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
+       "label": "I 4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
+       "label": "I -4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
+       "label": "-I 4 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000197",
+     "label": "-P 2 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000175",
+       "label": "P 2 -2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000399",
+     "label": "has l",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000019",
+       "label": "has l"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000249",
+     "label": "P 4c -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000280",
+       "label": "-P 4c 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000339",
+     "label": "-P 6 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000325",
+       "label": "P 6 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000331",
+       "label": "P 6 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000335",
+       "label": "P -6 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000337",
+       "label": "P -6 -2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000316",
+     "label": "P 6 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000322",
+       "label": "P -6 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000323",
+       "label": "-P 6 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000368",
+     "label": "I -4bd 2c 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000362",
+       "label": "I 4bd 2c 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000378",
+       "label": "-I 4bd 2c 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000355",
+     "label": "P 4 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000363",
+       "label": "P -4 2 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000369",
+       "label": "-P 4 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000173",
+     "label": "P 2 -2 space group",
      "other": [
       {
        "iri": "https://w3id.org/pmd/cryo/CRYO_0000164",
        "label": "denoted by family"
       },
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000173",
-       "label": "P 2 -2 space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000195",
+       "label": "-P 2 2 space group"
       }
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/cryo/CRYO_0000306",
-     "label": "P 3 -2\"c space group",
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000254",
+     "label": "P 4c -2ab space group",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/cryo/CRYO_0000313",
-       "label": "-P 3 2\"c space group"
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000283",
+       "label": "-P 4c 2ab space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000396",
+     "label": "C -2yc space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000157",
+       "label": "Miller indices family of"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000163",
+       "label": "-C 2yc space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000333",
+     "label": "P 6c -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000336",
+       "label": "P -6c 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000341",
+       "label": "-P 6c 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000279",
+     "label": "-P 4c 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000241",
+       "label": "P 4c 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000253",
+       "label": "P 4c -2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000248",
+     "label": "P 4 -2ab space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000261",
+       "label": "P -4 2ab space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000265",
+       "label": "P -4 -2ab space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000275",
+       "label": "-P 4 2ab space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000019",
+     "label": "has Miller index",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000016",
+       "label": "has Miller index"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000260",
+     "label": "P -4 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000251",
+       "label": "P 4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000264",
+       "label": "P -4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000272",
+       "label": "-P 4 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000280",
+     "label": "-P 4c 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000249",
+       "label": "P 4c -2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000350",
+     "label": "-F 2 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000344",
+       "label": "F 2 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000256",
+     "label": "I 4 -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000268",
+       "label": "I -4 -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000288",
+       "label": "-I 4 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000303",
+     "label": "R 3 2\" space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000308",
+       "label": "R 3 -2\" space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000314",
+       "label": "-R 3 2\" space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000150",
+     "label": "-P 1 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000149",
+       "label": "P 1 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000156",
+     "label": "C -2y space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000153",
+       "label": "C 2y space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000160",
+       "label": "-C 2y space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000346",
+     "label": "P 2ac 2ab 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000353",
+       "label": "-P 2ac 2ab 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000394",
+     "label": "-P 2ybc space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000162",
+       "label": "has Miller indices family under cubic symmetry"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000192",
+     "label": "I 2 -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000171",
+       "label": "I 2 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000219",
+       "label": "-I 2 2 space group"
       }
      ]
     },
@@ -1491,6 +1481,50 @@
      ]
     },
     {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000312",
+     "label": "-P 3 2\" space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000298",
+       "label": "P 3 2\" space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000304",
+       "label": "P 3 -2\" space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000311",
+     "label": "-P 3 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000307",
+       "label": "P 3 -2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000179",
+     "label": "P 2ac -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000201",
+       "label": "-P 2ac 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000340",
+     "label": "-P 6 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000332",
+       "label": "P 6 -2c space group"
+      }
+     ]
+    },
+    {
      "iri": "https://w3id.org/pmd/cryo/CRYO_0000185",
      "label": "C 2 -2c space group",
      "other": [
@@ -1499,39 +1533,307 @@
        "label": "-C 2 2c space group"
       }
      ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000287",
+     "label": "-I 4 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000245",
+       "label": "I 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000255",
+       "label": "I 4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000267",
+       "label": "I -4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000269",
+       "label": "I -4 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000219",
+     "label": "-I 2 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000171",
+       "label": "I 2 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000192",
+       "label": "I 2 -2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000373",
+     "label": "-F 4 2 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000357",
+       "label": "F 4 2 3 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000364",
+       "label": "F -4 2 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000276",
+     "label": "-P 4 2n space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000252",
+       "label": "P 4 -2n space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000262",
+       "label": "P -4 2n space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000266",
+       "label": "P -4 -2n space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000271",
+     "label": "-P 4 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000237",
+       "label": "P 4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000247",
+       "label": "P 4 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000259",
+       "label": "P -4 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000263",
+       "label": "P -4 -2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000306",
+     "label": "P 3 -2\"c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000313",
+       "label": "-P 3 2\"c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000229",
+     "label": "P -4 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000223",
+       "label": "P 4 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000231",
+       "label": "-P 4 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000353",
+     "label": "-P 2ac 2ab 3 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000346",
+       "label": "P 2ac 2ab 3 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000313",
+     "label": "-P 3 2\"c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000306",
+       "label": "P 3 -2\"c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000388",
+     "label": "F 2 2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000170",
+       "label": "is cubic"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000190",
+       "label": "F 2 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000217",
+       "label": "-F 2 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000242",
+     "label": "P 4n 2n space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000250",
+       "label": "P 4n -2n space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000284",
+       "label": "-P 4n 2n space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000214",
+     "label": "-C 2 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000185",
+       "label": "C 2 -2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000172",
+     "label": "I 2b 2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000221",
+       "label": "-I 2b 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000331",
+     "label": "P 6 -2 space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000325",
+       "label": "P 6 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000335",
+       "label": "P -6 2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000337",
+       "label": "P -6 -2 space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000339",
+       "label": "-P 6 2 space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000338",
+     "label": "P -6c -2c space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000330",
+       "label": "P 6c 2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000334",
+       "label": "P 6c -2c space group"
+      },
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000342",
+       "label": "-P 6c 2c space group"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/cryo/CRYO_0000161",
+     "label": "-P 2yc space group",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/cryo/CRYO_0000155",
+       "label": "P -2yc space group"
+      }
+     ]
     }
    ],
    "label_duplicate_count": 161
   },
-  "cryo|tto": {
-   "status": "fine",
-   "reason": null,
-   "compared_on": "3.0.0",
-   "upload_via": "fits",
-   "ao_via": "built on",
-   "consistent": true,
+  "cryo|mwo": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0, 3.1.0, 3.1.1, 3.1.2; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
    "shared_terms": 4,
-   "new_unsat": [],
-   "class_changes": [],
-   "class_change_count": 0,
-   "inferred_equivalences": [],
-   "inferred_equivalence_count": 0,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "cryo|ontomat": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0-rc1, fits 3.0.0, 3.1.0, 3.1.1, 3.1.2; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 0,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "cryo|tto": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 4,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
   "cryo|vto": {
-   "status": "fine",
-   "reason": null,
-   "compared_on": "3.1.2",
-   "upload_via": "fits",
-   "ao_via": "fits",
-   "consistent": true,
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0-rc1, fits 3.0.0, 3.1.2; yours fits no tested version and its own version is not known",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
    "shared_terms": 4,
-   "new_unsat": [],
-   "class_changes": [],
-   "class_change_count": 0,
-   "inferred_equivalences": [],
-   "inferred_equivalence_count": 0,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
@@ -1561,6 +1863,22 @@
     }
    ],
    "label_duplicate_count": 1
+  },
+  "cto|glasso": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.1.2, fits 3.1.2; yours is built on or fits 3.0.0",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 4,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
   },
   "cto|hto": {
    "status": "fine",
@@ -1594,14 +1912,30 @@
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
-  "cto|mech": {
+  "cto|matsus": {
    "status": "not compared",
-   "reason": "no common PMDco version: built on PMDco 3.1.0 / 3.1.1, fits 3.1.0, 3.1.1; yours is built on or fits 3.0.0",
+   "reason": "no common PMDco version: built on PMDco 3.1.1 / 3.1.2, fits 3.1.2; yours is built on or fits 3.0.0",
    "compared_on": null,
    "upload_via": null,
    "ao_via": null,
    "consistent": null,
-   "shared_terms": 21,
+   "shared_terms": 4,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "cto|mech": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.1.2, fits 3.1.2; yours is built on or fits 3.0.0",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 8,
    "new_unsat": null,
    "class_changes": null,
    "class_change_count": null,
@@ -1618,6 +1952,49 @@
    "ao_via": "built on",
    "consistent": true,
    "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "cto|mwo": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.0.0",
+   "upload_via": "built on",
+   "ao_via": "built on",
+   "consistent": true,
+   "shared_terms": 31,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/cto/CTO_1000032",
+     "label": "test piece origin",
+     "other": [
+      {
+       "iri": "http://purls.helmholtz-metadaten.de/mwo/MWO_0001044",
+       "label": "test piece origin"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 1
+  },
+  "cto|ontomat": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.0.0",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
    "new_unsat": [],
    "class_changes": [],
    "class_change_count": 0,
@@ -1668,6 +2045,22 @@
     }
    ],
    "label_duplicate_count": 1
+  },
+  "digitrubber|glasso": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.1.2, fits 3.1.2; yours is built on or fits 3.0.0",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 4,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
   },
   "digitrubber|hto": {
    "status": "overlap",
@@ -1725,12 +2118,59 @@
      ]
     },
     {
+     "iri": "http://purl.obolibrary.org/obo/OBI_0000947",
+     "label": "service provider role",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/log/LOG_1000064",
+       "label": "service provider role"
+      }
+     ]
+    },
+    {
      "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000123",
      "label": "raw material",
      "other": [
       {
        "iri": "https://w3id.org/pmd/log/LOG_1000102",
        "label": "raw material"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 3
+  },
+  "digitrubber|matsus": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.1.1 / 3.1.2, fits 3.1.2; yours is built on or fits 3.0.0",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 9,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [
+    {
+     "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000027",
+     "label": "agent",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/log/LOG_1000011",
+       "label": "agent"
+      }
+     ]
+    },
+    {
+     "iri": "http://purl.obolibrary.org/obo/OBI_0000094",
+     "label": "material processing",
+     "other": [
+      {
+       "iri": "http://purl.obolibrary.org/obo/COB_0000110",
+       "label": "material processing"
       }
      ]
     },
@@ -1743,13 +2183,23 @@
        "label": "service provider role"
       }
      ]
+    },
+    {
+     "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000123",
+     "label": "raw material",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/log/LOG_1000102",
+       "label": "raw material"
+      }
+     ]
     }
    ],
-   "label_duplicate_count": 3
+   "label_duplicate_count": 4
   },
   "digitrubber|mech": {
    "status": "not compared",
-   "reason": "no common PMDco version: built on PMDco 3.1.0 / 3.1.1, fits 3.1.0, 3.1.1; yours is built on or fits 3.0.0",
+   "reason": "no common PMDco version: built on PMDco 3.1.2, fits 3.1.2; yours is built on or fits 3.0.0",
    "compared_on": null,
    "upload_via": null,
    "ao_via": null,
@@ -1762,12 +2212,12 @@
    "inferred_equivalence_count": null,
    "label_duplicates": [
     {
-     "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_1000028",
-     "label": "elongation",
+     "iri": "http://purl.obolibrary.org/obo/UO_0000106",
+     "label": "hertz",
      "other": [
       {
-       "iri": "https://w3id.org/pmd/tto/TTO_0000004",
-       "label": "elongation"
+       "iri": "http://qudt.org/vocab/unit/HZ",
+       "label": "Hertz"
       }
      ]
     },
@@ -1780,19 +2230,9 @@
        "label": "motor"
       }
      ]
-    },
-    {
-     "iri": "http://purl.obolibrary.org/obo/UO_0000106",
-     "label": "hertz",
-     "other": [
-      {
-       "iri": "http://qudt.org/vocab/unit/HZ",
-       "label": "Hertz"
-      }
-     ]
     }
    ],
-   "label_duplicate_count": 3
+   "label_duplicate_count": 2
   },
   "digitrubber|micro": {
    "status": "fine",
@@ -1809,6 +2249,110 @@
    "inferred_equivalence_count": 0,
    "label_duplicates": [],
    "label_duplicate_count": 0
+  },
+  "digitrubber|mwo": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.0.0",
+   "upload_via": "built on",
+   "ao_via": "built on",
+   "consistent": true,
+   "shared_terms": 10,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000027",
+     "label": "agent",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
+       "label": "agent"
+      }
+     ]
+    },
+    {
+     "iri": "http://purl.obolibrary.org/obo/APOLLO_SV_00000008",
+     "label": "software development",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000016",
+       "label": "software development"
+      }
+     ]
+    },
+    {
+     "iri": "http://purl.obolibrary.org/obo/OBI_0000272",
+     "label": "protocol",
+     "other": [
+      {
+       "iri": "http://purls.helmholtz-metadaten.de/mwo/MWO_0001220",
+       "label": "protocol"
+      }
+     ]
+    },
+    {
+     "iri": "http://purl.obolibrary.org/obo/OBI_0000947",
+     "label": "service provider role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000230",
+       "label": "service provider role"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 4
+  },
+  "digitrubber|ontomat": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.0.0",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 1,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "http://purl.obolibrary.org/obo/PATO_0000992",
+     "label": "viscosity",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/ao/poly/PPO_0001102",
+       "label": "viscosity"
+      }
+     ]
+    },
+    {
+     "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_000565",
+     "label": "kinematic viscosity",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/ao/poly/PPO_0001104",
+       "label": "kinematic viscosity"
+      }
+     ]
+    },
+    {
+     "iri": "http://purl.obolibrary.org/obo/DIGITRUBBER_1000035",
+     "label": "glass transition temperature",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/ao/poly/PPO_0001105",
+       "label": "glass transition temperature"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 3
   },
   "digitrubber|tto": {
    "status": "overlap",
@@ -1863,6 +2407,161 @@
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
+  "glasso|hto": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0; yours is built on or fits 3.1.2",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 4,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/glass-ontology/GLASSO_0000032",
+     "label": "tempering",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/hto/HTO_0000038",
+       "label": "tempering"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 1
+  },
+  "glasso|log": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "glasso|matsus": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "built on",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "glasso|mech": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "built on",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "glasso|micro": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "glasso|mwo": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "glasso|ontomat": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "glasso|tto": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0; yours is built on or fits 3.1.2",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 4,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "glasso|vto": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
   "hto|log": {
    "status": "fine",
    "reason": null,
@@ -1879,9 +2578,46 @@
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
+  "hto|matsus": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.1.1 / 3.1.2, fits 3.1.2; yours is built on or fits 3.0.0",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 5,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/hto/HTO_0000059",
+     "label": "start time",
+     "other": [
+      {
+       "iri": "http://w3id.org/dppo/ontology/dpp-info/startTime",
+       "label": "start time"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/hto/HTO_0000060",
+     "label": "end time",
+     "other": [
+      {
+       "iri": "http://w3id.org/dppo/ontology/dpp-info/endTime",
+       "label": "end time"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 2
+  },
   "hto|mech": {
    "status": "not compared",
-   "reason": "no common PMDco version: built on PMDco 3.1.0 / 3.1.1, fits 3.1.0, 3.1.1; yours is built on or fits 3.0.0",
+   "reason": "no common PMDco version: built on PMDco 3.1.2, fits 3.1.2; yours is built on or fits 3.0.0",
    "compared_on": null,
    "upload_via": null,
    "ao_via": null,
@@ -1903,6 +2639,47 @@
    "ao_via": "built on",
    "consistent": true,
    "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "hto|mwo": {
+   "status": "contradiction",
+   "reason": null,
+   "compared_on": "3.0.0",
+   "upload_via": "built on",
+   "ao_via": "built on",
+   "consistent": true,
+   "shared_terms": 5,
+   "new_unsat": [
+    {
+     "iri": "https://w3id.org/pmd/hto/HTO_0000030",
+     "label": "heating rate"
+    },
+    {
+     "iri": "https://w3id.org/pmd/hto/HTO_0000031",
+     "label": "cooling rate"
+    }
+   ],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "hto|ontomat": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.0.0",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
    "new_unsat": [],
    "class_changes": [],
    "class_change_count": 0,
@@ -1943,10 +2720,67 @@
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
+  "log|matsus": {
+   "status": "same ontology",
+   "reason": null,
+   "compared_on": null,
+   "upload_via": "fits",
+   "ao_via": "built on",
+   "consistent": null,
+   "shared_terms": 147,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [
+    {
+     "iri": "http://www.w3.org/ns/org#organization",
+     "label": "organization",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/log/LOG_1000050",
+       "label": "organization"
+      }
+     ]
+    },
+    {
+     "iri": "http://xmlns.com/foaf/0.1/Agent",
+     "label": "Agent",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/log/LOG_1000011",
+       "label": "agent"
+      }
+     ]
+    },
+    {
+     "iri": "http://xmlns.com/foaf/0.1/Organization",
+     "label": "Organization",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/log/LOG_1000050",
+       "label": "organization"
+      }
+     ]
+    },
+    {
+     "iri": "http://www.w3.org/ns/org#Organization",
+     "label": "Organization",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/log/LOG_1000050",
+       "label": "organization"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 4
+  },
   "log|mech": {
    "status": "fine",
    "reason": null,
-   "compared_on": "3.1.1",
+   "compared_on": "3.1.2",
    "upload_via": "fits",
    "ao_via": "built on",
    "consistent": true,
@@ -1967,6 +2801,119 @@
    "ao_via": "fits",
    "consistent": true,
    "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "log|mwo": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000054",
+     "label": "agent role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229",
+       "label": "agent role"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000033",
+     "label": "laboratory",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001208",
+       "label": "laboratory"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000064",
+     "label": "service provider role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000230",
+       "label": "service provider role"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000061",
+     "label": "manufacturer role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001060",
+       "label": "manufacturer role"
+      }
+     ]
+    },
+    {
+     "iri": "http://xmlns.com/foaf/0.1/Agent",
+     "label": "Agent",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
+       "label": "agent"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000116",
+     "label": "storage service",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000210",
+       "label": "storage service"
+      }
+     ]
+    },
+    {
+     "iri": "http://xmlns.com/foaf/0.1/Person",
+     "label": "Person",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004",
+       "label": "person"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000011",
+     "label": "agent",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
+       "label": "agent"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 8
+  },
+  "log|ontomat": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
    "new_unsat": [],
    "class_changes": [],
    "class_change_count": 0,
@@ -2000,8 +2947,8 @@
      ]
     },
     {
-     "iri": "https://w3id.org/pmd/log/LOG_1000011",
-     "label": "agent",
+     "iri": "http://xmlns.com/foaf/0.1/Agent",
+     "label": "Agent",
      "other": [
       {
        "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
@@ -2020,8 +2967,8 @@
      ]
     },
     {
-     "iri": "http://xmlns.com/foaf/0.1/Agent",
-     "label": "Agent",
+     "iri": "https://w3id.org/pmd/log/LOG_1000011",
+     "label": "agent",
      "other": [
       {
        "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
@@ -2059,10 +3006,188 @@
    ],
    "label_duplicate_count": 1
   },
+  "matsus|mech": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "built on",
+   "consistent": true,
+   "shared_terms": 5,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "matsus|micro": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "matsus|mwo": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 9,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000116",
+     "label": "storage service",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000210",
+       "label": "storage service"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000061",
+     "label": "manufacturer role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001060",
+       "label": "manufacturer role"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000054",
+     "label": "agent role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229",
+       "label": "agent role"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000064",
+     "label": "service provider role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000230",
+       "label": "service provider role"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000033",
+     "label": "laboratory",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001208",
+       "label": "laboratory"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000011",
+     "label": "agent",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
+       "label": "agent"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 6
+  },
+  "matsus|ontomat": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "matsus|tto": {
+   "status": "not compared",
+   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0; yours is built on or fits 3.1.1, 3.1.2",
+   "compared_on": null,
+   "upload_via": null,
+   "ao_via": null,
+   "consistent": null,
+   "shared_terms": 4,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000054",
+     "label": "agent role",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229",
+       "label": "agent role"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/log/LOG_1000011",
+     "label": "agent",
+     "other": [
+      {
+       "iri": "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
+       "label": "agent"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 2
+  },
+  "matsus|vto": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
   "mech|micro": {
    "status": "overlap",
    "reason": null,
-   "compared_on": "3.1.1",
+   "compared_on": "3.1.2",
    "upload_via": "built on",
    "ao_via": "fits",
    "consistent": true,
@@ -2074,12 +3199,12 @@
    "inferred_equivalence_count": 0,
    "label_duplicates": [
     {
-     "iri": "http://purl.obolibrary.org/obo/UO_0000187",
-     "label": "percent",
+     "iri": "http://qudt.org/vocab/unit/HZ",
+     "label": "Hertz",
      "other": [
       {
-       "iri": "http://qudt.org/vocab/unit/PERCENT",
-       "label": "Percent"
+       "iri": "http://purl.obolibrary.org/obo/UO_0000106",
+       "label": "hertz"
       }
      ]
     },
@@ -2094,26 +3219,58 @@
      ]
     },
     {
-     "iri": "http://qudt.org/vocab/unit/HZ",
-     "label": "Hertz",
+     "iri": "http://purl.obolibrary.org/obo/UO_0000187",
+     "label": "percent",
      "other": [
       {
-       "iri": "http://purl.obolibrary.org/obo/UO_0000106",
-       "label": "hertz"
+       "iri": "http://qudt.org/vocab/unit/PERCENT",
+       "label": "Percent"
       }
      ]
     }
    ],
    "label_duplicate_count": 3
   },
+  "mech|mwo": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 7,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "mech|ontomat": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
   "mech|tto": {
    "status": "not compared",
-   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0; yours is built on or fits 3.1.0, 3.1.1",
+   "reason": "no common PMDco version: built on PMDco 3.0.0, fits 3.0.0; yours is built on or fits 3.1.2",
    "compared_on": null,
    "upload_via": null,
    "ao_via": null,
    "consistent": null,
-   "shared_terms": 49,
+   "shared_terms": 24,
    "new_unsat": null,
    "class_changes": null,
    "class_change_count": null,
@@ -2123,18 +3280,50 @@
    "label_duplicate_count": 0
   },
   "mech|vto": {
-   "status": "not compared",
-   "reason": "no common PMDco version: built on PMDco 3.0.0-rc1, fits 3.0.0, 3.1.2; yours is built on or fits 3.1.0, 3.1.1",
-   "compared_on": null,
-   "upload_via": null,
-   "ao_via": null,
-   "consistent": null,
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "built on",
+   "ao_via": "fits",
+   "consistent": true,
    "shared_terms": 6,
-   "new_unsat": null,
-   "class_changes": null,
-   "class_change_count": null,
-   "inferred_equivalences": null,
-   "inferred_equivalence_count": null,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "micro|mwo": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "micro|ontomat": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
    "label_duplicates": [],
    "label_duplicate_count": 0
   },
@@ -2162,6 +3351,159 @@
    "ao_via": "fits",
    "consistent": true,
    "shared_terms": 4,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "mwo|ontomat": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "http://purls.helmholtz-metadaten.de/mwo/MWO_0001212",
+     "label": "CAS registry number",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/ao/poly/PPO_0000001",
+       "label": "CAS registry number"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 1
+  },
+  "mwo|tto": {
+   "status": "same ontology",
+   "reason": null,
+   "compared_on": null,
+   "upload_via": "built on",
+   "ao_via": "built on",
+   "consistent": null,
+   "shared_terms": 64,
+   "new_unsat": null,
+   "class_changes": null,
+   "class_change_count": null,
+   "inferred_equivalences": null,
+   "inferred_equivalence_count": null,
+   "label_duplicates": [],
+   "label_duplicate_count": 0
+  },
+  "mwo|vto": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 7,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "http://purls.helmholtz-metadaten.de/mwo/MWO_0001206",
+     "label": "operator identification",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/vto/VTO_0001012",
+       "label": "operator identification"
+      }
+     ]
+    },
+    {
+     "iri": "http://purls.helmholtz-metadaten.de/mwo/MWO_0001020",
+     "label": "equation textual entity",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/vto/VTO_0000030",
+       "label": "equation textual entity"
+      }
+     ]
+    },
+    {
+     "iri": "http://purls.helmholtz-metadaten.de/mwo/MWO_0001203",
+     "label": "certified reference material role",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/vto/VTO_0000026",
+       "label": "certified reference material role"
+      }
+     ]
+    },
+    {
+     "iri": "http://purls.helmholtz-metadaten.de/mwo/MWO_0001200",
+     "label": "reporting process",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/vto/VTO_0000023",
+       "label": "reporting process"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 4
+  },
+  "ontomat|tto": {
+   "status": "overlap",
+   "reason": null,
+   "compared_on": "3.0.0",
+   "upload_via": "fits",
+   "ao_via": "built on",
+   "consistent": true,
+   "shared_terms": 0,
+   "new_unsat": [],
+   "class_changes": [],
+   "class_change_count": 0,
+   "inferred_equivalences": [],
+   "inferred_equivalence_count": 0,
+   "label_duplicates": [
+    {
+     "iri": "https://w3id.org/pmd/ao/poly/PPO_0001119",
+     "label": "tensile strength",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/tto/TTO_0000053",
+       "label": "tensile strength"
+      }
+     ]
+    },
+    {
+     "iri": "https://w3id.org/pmd/ao/poly/PPO_0001124",
+     "label": "yield strength",
+     "other": [
+      {
+       "iri": "https://w3id.org/pmd/tto/TTO_0000009",
+       "label": "yield strength"
+      }
+     ]
+    }
+   ],
+   "label_duplicate_count": 2
+  },
+  "ontomat|vto": {
+   "status": "fine",
+   "reason": null,
+   "compared_on": "3.1.2",
+   "upload_via": "fits",
+   "ao_via": "fits",
+   "consistent": true,
+   "shared_terms": 0,
    "new_unsat": [],
    "class_changes": [],
    "class_change_count": 0,

@@ -735,7 +735,38 @@ def uplift_html(u: dict, names: dict, intro: str) -> str:
             + "</section>")
 
 
-def aos_html(ref: dict, matrix: dict, uplift: dict | None = None) -> str:
+def _versions_detail_html(aos: list, versions: dict, vs: list) -> str:
+    """Why each aligned ontology does (not) fit each PMDco version: the problems this version causes, deprecated terms,
+    an inconsistent merge, and its own problems (on every version)."""
+    out = []
+    for a in aos:
+        for v in vs:
+            d = (versions.get(a["id"]) or {}).get(v)
+            if not d:
+                continue
+            st = d.get("status")
+            if not (st in ("does not fit", "deprecated") or d.get("own_problems") or not d.get("consistent", True)):
+                continue
+            n, shown = d.get("caused_by_version_count") or 0, d.get("caused_by_version") or []
+            more = f'<p class="muted">… and {n - len(shown)} more</p>' if n > len(shown) else ""
+            dep = d.get("deprecated") or []
+            own = d.get("own_problems") or 0
+            out.append(f"""<details id="ver-{_e(a["id"])}-{_e(v)}"><summary>{_e(a["label"])} on PMDco {_e(v)}:
+              {_e(LABEL.get(st, st))}</summary>
+              {'' if d.get("consistent", True) else '<p><b>The merge with this PMDco version is inconsistent.</b></p>'}
+              <h3>Problems caused by this version ({n})</h3>{_list(shown, _example, 'none')}{more}
+              <h3>Deprecated terms ({len(dep)})</h3>{_list(dep, lambda t: _term(t) + (f' → {_term({"iri": t["replaced_by"], "label": t["replaced_by_label"]})}' if t.get("replaced_by") else ' <span class=muted>no replacement given</span>'), 'none')}
+              {f'<p class="muted">{own} problem{"s" if own != 1 else ""} occur with this ontology on every PMDco version: its own design issues, which do not count against fitting (see Good practices).</p>' if own else ''}
+            </details>""")
+    if not out:
+        return ""
+    return ('<section id="versions-detail"><h2>Versions in detail</h2><p class="muted">Why an ontology does not fit a '
+            'PMDco version, or fits it only with deprecated terms: the problems this version causes compared with the '
+            'version the ontology is built on. Click a result in the table above to jump here.</p>'
+            f'<div class="card">{"".join(out)}</div></section>')
+
+
+def aos_html(ref: dict, matrix: dict, uplift: dict | None = None, versions: dict | None = None) -> str:
     """Dashboard of the PMDco aligned ontologies: which PMDco versions each fits, and how each pair combines."""
     aos = sorted(ref["aos"], key=lambda a: a["label"])
     ids = [a["id"] for a in aos]
@@ -751,8 +782,16 @@ def aos_html(ref: dict, matrix: dict, uplift: dict | None = None) -> str:
     for a in aos:
         res = a.get("pmdco_results") or {}
         own = {x.strip() for x in str(a.get("pmdco_version") or "").replace("-dev", "").split(" / ")}
+        det = (versions or {}).get(a["id"], {})
+
+        def cell_chip(v):
+            st = res[v]
+            d = det.get(v) or {}
+            if st in ("does not fit", "deprecated") or d.get("own_problems") or not d.get("consistent", True):
+                return f'<a href="#ver-{_e(a["id"])}-{_e(v)}" title="Why?">{_chip(st)}</a>'
+            return _chip(st)
         cells = "".join(
-            f'<td>{_chip(res[v]) if v in res else "<span class=muted>–</span>"}'
+            f'<td>{cell_chip(v) if v in res else "<span class=muted>–</span>"}'
             f'{"<br><span class=muted>built on</span>" if v in own else ""}</td>' for v in vs)
         vrows.append(f'<tr><td class="rowh">{_a(a["source"], _e(a["label"]))} '
                      f'<span class="muted mono">{_e(a["id"])}</span></td><td>{_release(a)}</td>'
@@ -838,6 +877,7 @@ def aos_html(ref: dict, matrix: dict, uplift: dict | None = None) -> str:
       <div class="legend">{legend}</div>
       <div class="tbl"><table class="mx"><thead><tr><th class="rowh"></th>{head}</tr></thead><tbody>{"".join(mrows)}</tbody></table></div>
     </section>
+    {_versions_detail_html(aos, versions or {}, vs)}
     {uplift_html(uplift or {}, {a["id"]: a["label"] for a in aos},
                  '<p class="muted">Terms that several PMDco aligned ontologies define themselves, or that one defines '
                  'and others need as well: candidates to be moved into PMDco. Found through the identical labels and the '

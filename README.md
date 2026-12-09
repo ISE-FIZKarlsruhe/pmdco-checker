@@ -42,6 +42,8 @@ permanent link, and every result page can run the other tools on the same file (
   merged like an upload: contradiction, changes PMDco classes, overlapping terms, no conflict, no common version, one
   includes the other), with the findings per pair. Computed by `scripts/build_reference.py --matrix`
   (`data/aos/matrix.json`, 45 pairs, roughly an hour). It replaces the reference-ontology tables on the other pages.
+  Each result in the version table that is not a plain "fits" links to a short report (problems the version causes,
+  deprecated terms; stored by `--compat` in `data/aos/versions.json`), like the pair results of the matrix.
   The dashboard also lists **uplifting candidates**: terms that several aligned ontologies define as their own (or
   that one defines and others need), found through the identical labels and derived equivalences of the pairwise
   comparisons; candidates to move into PMDco. Labels PMDco already has are listed separately ("use the PMDco term").
